@@ -1,0 +1,6 @@
+11-13 18:54:37.135 TeleVip(18528) org.telegram.plus attached | backend=modern-102 | framework=Vector 2.2 (api 102) | module 1.5.88
+11-13 18:54:37.436 obfuscation: build 22700, resolved 429 symbols in 201 ms - 207 by real name, 222 by fingerprint, 3 refused as ambiguous, 65 not found
+11-13 18:54:37.522 Not in this build: org.telegram.ui.Components.RecyclerListView (only the Telegram 13.2.2 RecyclerView crash guard looks it up; builds that rename the list class skip the guard)
+11-13 18:54:37.561 hook health: 28 resolved, 0 drifted, 0 missing, 3 not in this build (RecyclerListView, SecretMediaViewer#openMedia, SettingsActivity$SettingCell)
+11-13 18:54:47.643 Not in this build: org.telegram.messenger.R$drawable
+(earlier lines rotated out of logcat buffer; transcribed from live capture)

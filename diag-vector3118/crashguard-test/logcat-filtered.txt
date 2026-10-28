@@ -1,0 +1,17 @@
+11-13 18:54:43.415 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.dispatchLayoutStep2(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:39)
+11-13 18:54:43.415 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.dispatchLayout(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:41)
+11-13 18:54:43.415 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.onLayout(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:8)
+11-13 18:54:43.470 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.dispatchLayoutStep2(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:39)
+11-13 18:54:43.470 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.dispatchLayout(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:41)
+11-13 18:54:43.470 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.onLayout(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:8)
+11-13 18:54:43.724 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.dispatchLayoutStep2(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:39)
+11-13 18:54:43.724 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.dispatchLayout(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:41)
+11-13 18:54:43.724 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.onLayout(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:8)
+11-13 18:54:47.643 I/TeleVip (18528): io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus Not in this build: org.telegram.messenger.R$drawable (stripped by some builds; icons are looked up in the resource table)
+11-13 18:54:47.649 I/TeleVip (18528): io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus menu clicks: hooked org.telegram.ui.zk for org.telegram.ui.kp
+11-13 18:55:01.282 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: kept the earlier text of message 191205 in chat -1634417880
+11-13 18:55:01.540 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.dispatchLayoutStep2(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:39)
+11-13 18:55:01.540 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.dispatchLayout(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:41)
+11-13 18:55:01.540 W/ImageView(18528): 	at androidx.recyclerview.widget.RecyclerView.onLayout(r8-map-id-5845aae43631d32089718e28270d24c17c7d5c65c08db59f0a46789bfc4278fe:8)
+11-13 18:55:22.633 I/TeleVip (18528): io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus build identity: pkg=io.github.re_televip.televip cert=044e2c8aade4dbda44a2d9c40826ce1a33821fde51ade86bf0a80cad7d35c0bf
+11-13 18:55:22.643 I/TeleVip (18528): io.github.re_televip.televip: [TeleVip] [Warning] pkgName: org.telegram.plus Active users ping failed: java.net.UnknownHostException: Unable to resolve host "re-televip.scholar30.workers.dev": No address associated with hostname

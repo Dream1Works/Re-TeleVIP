@@ -1,0 +1,1025 @@
+--------- beginning of main
+11-13 19:24:26.468  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:26.469  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:26.469  4580  4580 I ImeTracker: com.android.systemui:ecd39a1a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:26.469  4580  4580 I ImeTracker: com.android.systemui:ecd39a1a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:26.470  4580  4580 I ImeTracker: com.android.systemui:d9a6df8e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:26.470  4580  4580 I ImeTracker: com.android.systemui:d9a6df8e: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:26.471  4580  4580 I ImeTracker: com.android.systemui:b733670: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:26.471  4580  4580 I ImeTracker: com.android.systemui:b733670: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:26.472  4580  4580 I ImeTracker: com.android.systemui:9218c615: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:26.472  4580  4580 I ImeTracker: com.android.systemui:9218c615: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:26.473  4580  4580 I ImeTracker: com.android.systemui:c37f04eb: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:26.473  4580  4580 I ImeTracker: com.android.systemui:c37f04eb: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:26.474  4580  4580 I ImeTracker: com.android.systemui:1f9afd81: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:26.474  4580  4580 I ImeTracker: com.android.systemui:1f9afd81: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:26.475  4580  4580 I ImeTracker: com.android.systemui:2bb92734: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:26.475  4580  4580 I ImeTracker: com.android.systemui:2bb92734: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:26.488  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:26.488  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+--------- beginning of system
+11-13 19:24:26.497  4382  6936 W ActivityTaskManager: callingPackage for (uid=2000, pid=10602) has no WPC
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 265464455; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 265452344; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 266124927; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 265451093; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 265456536; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 255940284; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 236283604; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 263959004; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 264304459; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 264301586; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 254631730; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 273509367; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 263259275; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 174042980; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 174042936; UID 10194; state: DISABLED
+11-13 19:24:26.498  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 181136395; UID 10194; state: DISABLED
+11-13 19:24:26.499  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 194480991; UID 10194; state: ENABLED
+11-13 19:24:26.502  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 184838306; UID 10194; state: DISABLED
+11-13 19:24:26.502  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 185004937; UID 10194; state: DISABLED
+11-13 19:24:26.503  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 197654537; UID 10194; state: ENABLED
+11-13 19:24:26.504  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 205907456; UID 10194; state: ENABLED
+11-13 19:24:26.507  4580  4628 V WindowManagerShell: Transition requested: android.os.BinderProxy@116713c TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=424 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.telegram.plus/org.telegram.ui.LaunchActivity } baseActivity=ComponentInfo{org.telegram.plus/org.telegram.ui.LaunchActivity} topActivity=ComponentInfo{org.telegram.plus/org.telegram.ui.LaunchActivity} origActivity=null realActivity=ComponentInfo{org.telegram.plus/org.telegram.ui.LaunchActivity} numActivities=1 lastActiveTime=199047 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@d76aec5} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{626a01a org.telegram.ui.LaunchActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-13 19:24:26.508  4382  6936 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.telegram.plus/org.telegram.ui.LaunchActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+11-13 19:24:26.508  4382  4402 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10194; state: DISABLED
+11-13 19:24:26.508  4382  4402 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10194; state: DISABLED
+11-13 19:24:26.508  4382  4402 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10194; state: DISABLED
+11-13 19:24:26.508  4382  4402 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10194; state: ENABLED
+11-13 19:24:26.509  4382  4414 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10194; state: ENABLED
+11-13 19:24:26.517  4282  4282 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-13 19:24:26.519  4382  5186 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10194; state: DISABLED
+11-13 19:24:26.519  4382  5186 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10194; state: DISABLED
+11-13 19:24:26.524  5646  5646 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-13 19:24:26.524  5646  5646 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-13 19:24:26.537  4580  4650 D SplashScreenView: Build android.window.SplashScreenView{a4449be V.E...... ......ID 0,0-0,0}
+11-13 19:24:26.537  4580  4650 D SplashScreenView: Icon: view: android.widget.ImageView{47f7a1f V.ED..... ......I. 0,0-0,0 #10204f0 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@476a16c size: 420
+11-13 19:24:26.537  4580  4650 D SplashScreenView: Branding: view: android.view.View{139d335 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+11-13 19:24:26.545  4580  4675 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-13 19:24:26.551  4284  4284 D Zygote  : Forked child process 10606
+11-13 19:24:26.552  4382  4414 I ActivityManager: Start proc 10606:org.telegram.plus/u0a194 for next-top-activity {org.telegram.plus/org.telegram.ui.LaunchActivity}
+11-13 19:24:26.555  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:26.578  4382  4399 V WindowManager: Sent Transition #6 createdAt=11-13 19:24:26.499 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=424 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.telegram.plus/org.telegram.ui.LaunchActivity } baseActivity=ComponentInfo{org.telegram.plus/org.telegram.ui.LaunchActivity} topActivity=ComponentInfo{org.telegram.plus/org.telegram.ui.LaunchActivity} origActivity=null realActivity=ComponentInfo{org.telegram.plus/org.telegram.ui.LaunchActivity} numActivities=1 lastActiveTime=199047 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{f8369ef Task{3bbfaed #424 type=standard A=10194:org.telegram.plus}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{3151cfc org.telegram.ui.LaunchActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-13 19:24:26.579  4580  4628 V WindowManagerShell: onTransitionReady android.os.BinderProxy@116713c: {id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@c2a79e8} m=OPEN f=NONE leash=Surface(name=Task=424)/@0xe285aef sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@aac801} m=TO_BACK f=NONE leash=Surface(name=Task=423)/@0x6bdb9fc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-13 19:24:26.579 10606 10606 I g.telegram.plus: Using CollectorTypeCC GC.
+11-13 19:24:26.579  4580  4628 V WindowManagerShell: Playing animation for (#6)android.os.BinderProxy@116713c@0
+11-13 19:24:26.579  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@ddae9a1
+11-13 19:24:26.579  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@ceab7c6
+11-13 19:24:26.579  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@d12c387
+11-13 19:24:26.579  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@9fa92b4
+11-13 19:24:26.579  4580  4628 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-13 19:24:26.579  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@39b7edd
+11-13 19:24:26.579  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@5ca8a52
+11-13 19:24:26.579  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@ace1123
+11-13 19:24:26.580  4580  4628 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@c2a79e8} m=OPEN f=NONE leash=Surface(name=Task=424)/@0xe285aef sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@aac801} m=TO_BACK f=NONE leash=Surface(name=Task=423)/@0x6bdb9fc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-13 19:24:26.580  4580  4628 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7082620, appThread = android.app.IApplicationThread$Stub$Proxy@6d62bd9, debugName = LauncherToDream }}
+11-13 19:24:26.580  4580  4628 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@d62f99e, appThread = android.app.IApplicationThread$Stub$Proxy@9669c7f, debugName = QuickstepLaunchHome }}
+11-13 19:24:26.580  4580  4628 V WindowManagerShell:  Delegate animation for #6 to null
+11-13 19:24:26.580  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@d99844c
+11-13 19:24:26.580  4580  4628 V WindowManagerShell: start default transition animation, info = {id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@c2a79e8} m=OPEN f=NONE leash=Surface(name=Task=424)/@0xe285aef sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@aac801} m=TO_BACK f=NONE leash=Surface(name=Task=423)/@0x6bdb9fc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-13 19:24:26.581  4580  4628 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@de19a2c animAttr=0x9 type=OPEN isEntrance=false
+11-13 19:24:26.581  4382  4399 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-13 19:24:26.581 10074 10143 D EGL_emulation: app_time_stats: avg=63.06ms min=16.08ms max=78.04ms count=16
+11-13 19:24:26.581  4382  4399 V WindowManager:     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{f8369ef Task{3bbfaed #424 type=standard A=10194:org.telegram.plus}}} m=OPEN f=NONE leash=Surface(name=Task=424)/@0x95293d0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{dea58d3 Task{b573503 #423 type=standard A=10195:tw.nekomimi.nekogram}}} m=TO_BACK f=NONE leash=Surface(name=Task=423)/@0xa8db30d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-13 19:24:26.583  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:26.587  4580  4580 I ImeTracker: com.android.systemui:11201e6b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:26.587  4580  4580 I ImeTracker: com.android.systemui:11201e6b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:26.588  4382  4513 D ConnectivityService: releasing NetworkRequest [ REQUEST id=190, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+11-13 19:24:26.588  4382  4513 I ConnectivityService: Update capabilities for net 100 : -FOREGROUND
+11-13 19:24:26.591  4281  4316 I netd    : networkSetPermissionForNetwork(100, 1) <2.63ms>
+11-13 19:24:26.592 10606 10606 E g.telegram.plus: Not starting debugger since process cannot load the jdwp agent.
+11-13 19:24:26.595  4382  6936 D VectorZygiskBridge: onTransact: action=GET_BINDER, callerUid=10194
+11-13 19:24:26.598  4580  4628 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@6084108 animAttr=0x8 type=OPEN isEntrance=true
+11-13 19:24:26.598  4580  4628 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@d99844c
+11-13 19:24:26.600 10606 10606 W g.telegram.plus: Core platform API violation: Ljava/lang/Class;->accessFlags:I from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:24:26.600 10606 10606 W g.telegram.plus: Core platform API violation: Ljava/lang/reflect/Executable;->artMethod:J from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:24:26.601 10606 10606 W g.telegram.plus: Core platform API violation: Ljava/lang/reflect/Executable;->accessFlags:I from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:24:26.602   389   389 I android.hardware.power-service.example: Power isModeSupported: 6
+11-13 19:24:26.614 10606 10606 W g.telegram.plus: Core platform API violation: Ldalvik/system/BaseDexClassLoader;->pathList:Ldalvik/system/DexPathList; from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:24:26.614 10606 10606 W g.telegram.plus: Core platform API violation: Ldalvik/system/DexPathList;->dexElements:[Ldalvik/system/DexPathList$Element; from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:24:26.614 10606 10606 W g.telegram.plus: Core platform API violation: Ldalvik/system/DexPathList$Element;->dexFile:Ldalvik/system/DexFile; from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:24:26.614 10606 10606 W g.telegram.plus: Core platform API violation: Ldalvik/system/DexFile;->mCookie:Ljava/lang/Object; from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:24:26.622 10606 10606 W BpBinder: Linking to death on org.matrix.vector.ipc.IFrameworkService but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-13 19:24:26.624 10606 10606 V VectorDeopter: Skipping deopt for android.app.Instrumentation#newApplication: android.app.Instrumentation.newApplication [class java.lang.ClassLoader, class android.content.Context]
+11-13 19:24:26.627 10606 10606 V Vector  : Loading Vector/Xposed for org.telegram.plus (UID: 10194)
+11-13 19:24:26.653  4382  4450 D CompatibilityChangeReporter: Compat change id reported: 265195908; UID 10194; state: ENABLED
+11-13 19:24:26.660  5271  5647 I AssistantForeground: (REDACTED) Get launcher package: %s
+11-13 19:24:26.664  4580  4580 W View    : requestLayout() improperly called by com.android.internal.widget.MessagingTextMessage{29cfcaa V.ED..... ......ID 0,0-0,0 #10203b5 android:id/message_text} during layout: running second layout pass
+11-13 19:24:26.668 10606 10606 D VectorModuleManager: Loading module io.github.re_televip.televip
+11-13 19:24:26.670 10074 10187 I TRuntime.CctTransportBackend: Making request to: https://firebaselogging.googleapis.com/v0cc/log/batch?format=json_proto3
+11-13 19:24:26.675  4281 10625 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10195 0}
+11-13 19:24:26.680  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:26.683  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:26.683  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:26.683  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:26.690  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:26.691  4281 10626 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 19:24:26.692  4281 10626 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb400006e972e5d50
+11-13 19:24:26.692  4281 10626 I resolv  : doQuery: rcode=0, ancount=8, return value=272
+11-13 19:24:26.693  4281 10627 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 19:24:26.693  4281 10627 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb400006ee72db1f0
+11-13 19:24:26.694  4281 10627 I resolv  : doQuery: rcode=0, ancount=8, return value=176
+11-13 19:24:26.695 10074 10187 D TrafficStats: tagSocket(209) with statsTag=0xffffffff, statsUid=-1
+11-13 19:24:26.709 10606 10606 W g.telegram.plus: Unsupported class loader
+11-13 19:24:26.711 10606 10606 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-13 19:24:26.712 10606 10606 D VectorModuleManager: Loaded module io.github.re_televip.televip successfully.
+11-13 19:24:26.713 10606 10606 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10194; state: ENABLED
+11-13 19:24:26.713 10606 10606 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10194; state: ENABLED
+11-13 19:24:26.714  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 170503758; UID 10194; state: ENABLED
+11-13 19:24:26.722 10606 10606 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/lib/arm64:/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/base.apk!/lib/arm64-v8a:/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.xxhdpi.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/org.telegram.plus
+11-13 19:24:26.764 10606 10606 W ziparchive: Unable to open '/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.arm64_v8a.dm': No such file or directory
+11-13 19:24:26.764 10606 10606 W ziparchive: Unable to open '/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.arm64_v8a.dm': No such file or directory
+11-13 19:24:26.764 10606 10606 W g.telegram.plus: Entry not found
+11-13 19:24:26.764 10606 10606 W ziparchive: Unable to open '/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.xxhdpi.dm': No such file or directory
+11-13 19:24:26.764 10606 10606 W ziparchive: Unable to open '/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.xxhdpi.dm': No such file or directory
+11-13 19:24:26.765 10606 10606 W g.telegram.plus: Entry not found
+11-13 19:24:26.765 10606 10606 D nativeloader: Configuring clns-7 for other apk /data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/base.apk:/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.arm64_v8a.apk:/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/lib/arm64:/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/base.apk!/lib/arm64-v8a:/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~9TfJ7wgVfW03cmrK7fI-7w==/org.telegram.plus-vVDY4MLu3UKmYespKvv4dw==/split_config.xxhdpi.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/org.telegram.plus
+11-13 19:24:26.767 10606 10606 D VectorLifecycle: dispatchPackageReady g1@76cc85d
+11-13 19:24:26.769 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus attached to org.telegram.plus | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~EbpFyE1hScWqZF75X61Cbg==/io.github.re_televip.televip-CHXnz155LJD-SU8H06qV5w==/base.apk
+11-13 19:24:26.779 10606 10606 V GraphicsEnvironment: Currently set values for:
+11-13 19:24:26.779 10606 10606 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+11-13 19:24:26.779 10606 10606 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+11-13 19:24:26.779 10606 10606 V GraphicsEnvironment: ANGLE GameManagerService for org.telegram.plus: false
+11-13 19:24:26.779 10606 10606 V GraphicsEnvironment: org.telegram.plus is not listed in per-application setting
+11-13 19:24:26.779 10606 10606 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-13 19:24:26.794 10606 10606 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10194; state: ENABLED
+11-13 19:24:26.796 10606 10606 D SessionsDependencies: Dependency to CRASHLYTICS added.
+11-13 19:24:26.798 10606 10606 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+11-13 19:24:26.812 10606 10606 I FirebaseCrashlytics: Initializing Firebase Crashlytics 18.6.2 for org.telegram.plus
+11-13 19:24:26.821 10606 10634 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+11-13 19:24:26.821 10606 10634 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+11-13 19:24:26.824 10606 10606 D SessionsDependencies: Subscriber CRASHLYTICS registered.
+11-13 19:24:26.827 10606 10634 I DynamiteModule: Considering local module com.google.android.gms.measurement.dynamite:100 and remote module com.google.android.gms.measurement.dynamite:90
+11-13 19:24:26.827 10606 10634 I DynamiteModule: Selected local version of com.google.android.gms.measurement.dynamite
+11-13 19:24:26.862 10606 10646 I FA      : App measurement initialized, version: 84002
+11-13 19:24:26.863 10606 10646 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+11-13 19:24:26.863 10606 10646 I FA      : To enable faster debug mode event logging run:
+11-13 19:24:26.863 10606 10646 I FA      :   adb shell setprop debug.firebase.analytics.app org.telegram.plus
+11-13 19:24:26.863 10606 10606 D FirebaseSessions: Initializing Firebase Sessions SDK.
+11-13 19:24:26.871 10606 10606 I FirebaseInitProvider: FirebaseApp initialization successful
+11-13 19:24:26.871 10606 10654 D LifecycleServiceBinder: Binding service to application.
+11-13 19:24:26.872  4382  5186 D CompatibilityChangeReporter: Compat change id reported: 261072174; UID 10194; state: ENABLED
+11-13 19:24:26.877 10606 10606 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+11-13 19:24:26.966 10606 10662 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10194; state: ENABLED
+11-13 19:24:26.975 10606 10642 I FirebaseCrashlytics: Saved version control info
+11-13 19:24:27.061  4580  4675 D EGL_emulation: app_time_stats: avg=23.85ms min=1.05ms max=127.20ms count=33
+11-13 19:24:27.066 10606 10646 I FA      : Tag Manager is not found and thus will not be used
+11-13 19:24:27.068  4382  4896 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10194. pid: 10606
+11-13 19:24:27.078 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus client TelegramPlus is 13.1.1.0 (22620), checked build is 12.8.1.0 (22350) - names are being resolved from the running APK
+11-13 19:24:27.155  4580  4628 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#6)android.os.BinderProxy@116713c@0
+11-13 19:24:27.182  4382  4399 V WindowManager: Finish Transition #6: created at 11-13 19:24:26.499 collect-started=0.045ms request-sent=6.638ms started=10.233ms ready=65.543ms sent=77.389ms finished=682.435ms
+11-13 19:24:27.200  4580  4628 V WindowManagerShell: Track 0 became idle
+11-13 19:24:27.200  4580  4628 V WindowManagerShell: All active transition animations finished
+11-13 19:24:27.200  4580  4628 W Looper  : Slow dispatch took 44ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@c4abe6f m=0
+11-13 19:24:27.236 10606 10683 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+11-13 19:24:27.238 10606 10683 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+11-13 19:24:27.239  4382 10684 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-13 19:24:27.239  4382 10684 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-13 19:24:27.240 10606 10683 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+11-13 19:24:27.260 10606 10663 D FBAudienceNetwork: SDK dex loading time: 344
+11-13 19:24:27.321 10074 10187 I TRuntime.CctTransportBackend: Status Code: 200
+11-13 19:24:27.550 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus obfuscation: build 22620, resolved 447 symbols from the APK in 470 ms - 327 by real name, 120 by fingerprint, 0 refused as ambiguous, 51 not found
+11-13 19:24:27.637  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 10194; state: ENABLED
+11-13 19:24:27.648 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus RecyclerView layout crash guard installed on org.telegram.ui.Components.RecyclerListView (org.telegram.ui.Components.to0)
+11-13 19:24:27.652 10606 10695 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Images/000000000_999999.f
+11-13 19:24:27.665 10606 10695 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Video/000000000_999999.f
+11-13 19:24:27.668 10606 10695 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Audio/000000000_999999.f
+11-13 19:24:27.671 10606 10695 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Documents/000000000_999999.f
+11-13 19:24:27.673 10606 10695 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Files/000000000_999999.f
+11-13 19:24:27.675 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] not in this build (fallback in use): SecretMediaViewer#openMedia
+11-13 19:24:27.676 10606 10695 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Stories/000000000_999999.f
+11-13 19:24:27.677 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus liquid glass: watching power saving's switches (org.telegram.messenger.LiteMode#getValue)
+11-13 19:24:27.678 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus chat glass: clarity follows its slider (lm.d#v)
+11-13 19:24:27.679 10606 10695 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Themes/000000000_999999.f
+11-13 19:24:27.679 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus chat glass: blur follows its slider (jm.c#c, 2)
+11-13 19:24:27.680 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus chat glass: sharp wallpaper follows its switch (ql.e1#b)
+11-13 19:24:27.685 10606 10695 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Images/000000000_999999.f
+11-13 19:24:27.689  4281 10703 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10194 0}
+11-13 19:24:27.689  5282  5684 W MediaProvider: isAppCloneUserPair for user 0: false
+11-13 19:24:27.689 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus update compatibility check: 3 update taps watched
+11-13 19:24:27.690 10606 10606 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus hook health: 33 resolved, 0 drifted, 0 missing, 1 not in this build (fallback in use)
+11-13 19:24:27.690 10606 10606 I TeleVip :   not in this build (covered another way): SecretMediaViewer#openMedia
+11-13 19:24:27.692  4281 10704 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 19:24:27.692  4281 10705 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 19:24:27.692  4281 10705 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb400006ed72e9850
+11-13 19:24:27.692  4281 10705 I resolv  : doQuery: rcode=0, ancount=4, return value=107
+11-13 19:24:27.692  4281 10704 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb400006ee72da850
+11-13 19:24:27.693  4281 10704 I resolv  : doQuery: rcode=0, ancount=4, return value=155
+11-13 19:24:27.694 10606 10702 D TrafficStats: tagSocket(145) with statsTag=0xffffffff, statsUid=-1
+11-13 19:24:27.696  4382  4896 D ConnectivityService: requestNetwork for uid/pid:10194/10606 activeRequest: null callbackRequest: 191 [NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10194 RequestorUid: 10194 RequestorPkg: org.telegram.plus UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+11-13 19:24:27.697  4382  4506 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10194 RequestorUid: 10194 RequestorPkg: org.telegram.plus UnderlyingNetworks: Null] ]
+11-13 19:24:27.697  4382  4506 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10194 RequestorUid: 10194 RequestorPkg: org.telegram.plus UnderlyingNetworks: Null] ]
+11-13 19:24:27.698  4382  4513 D ConnectivityService: NetReassign [192 : null → 101] [c 0] [a 0] [i 1]
+11-13 19:24:27.698  4382  4506 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10194 RequestorUid: 10194 RequestorPkg: org.telegram.plus UnderlyingNetworks: Null] ]
+11-13 19:24:27.698  4382  4506 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10194 RequestorUid: 10194 RequestorPkg: org.telegram.plus UnderlyingNetworks: Null] ]
+11-13 19:24:27.702  5282  6382 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to org.telegram.plus
+11-13 19:24:27.709 10606 10695 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Video/000000000_999999.f
+11-13 19:24:27.715  5282  6382 W MediaProvider: isAppCloneUserPair for user 0: false
+11-13 19:24:27.724  5282  5390 E StorageManager: Failed to open /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Video/000000000_999999.f to set project id.: No such file or directory
+11-13 19:24:27.725  5136 10590 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+11-13 19:24:27.726  5282  5390 W MediaProvider: Failed to update quota type for /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Video/000000000_999999.f
+11-13 19:24:27.726  5282  5390 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Video/000000000_999999.f
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2551)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:882)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:857)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onInsert$0(MediaProvider.java:916)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$fpXVCCb4tNgN0rBFXazZWCUznbc(MediaProvider.java:0)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda1.run(R8$$SyntheticClass:0)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
+11-13 19:24:27.726  5282  5390 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+11-13 19:24:27.729  5282  5693 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to org.telegram.plus
+11-13 19:24:27.742  5136 10553 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+11-13 19:24:27.764  5136  7327 I NetworkScheduler: ignoring stale queue check message
+11-13 19:24:27.909 10074 10084 I komimi.nekogram: JIT allocated 68KB for compiled code of boolean m57.G3(java.util.ArrayList, java.util.ArrayList, java.util.ArrayList, boolean, int)
+11-13 19:24:27.909 10074 10084 I komimi.nekogram: Compiler allocated 11MB to compile boolean m57.G3(java.util.ArrayList, java.util.ArrayList, java.util.ArrayList, boolean, int)
+11-13 19:24:27.929 10606 10670 D CompatibilityChangeReporter: Compat change id reported: 147600208; UID 10194; state: ENABLED
+11-13 19:24:27.930  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 157233955; UID 10194; state: ENABLED
+11-13 19:24:27.949 10606 10606 I PlayCore: UID: [10194]  PID: [10606] AppUpdateService : requestUpdateInfo(org.telegram.plus)
+11-13 19:24:27.952 10606 10649 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10194; state: ENABLED
+11-13 19:24:27.953 10606 10649 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10194; state: ENABLED
+11-13 19:24:27.953  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 271850009; UID 10194; state: ENABLED
+11-13 19:24:27.953  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10194; state: ENABLED
+11-13 19:24:27.953  4382  6936 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10194; state: ENABLED
+11-13 19:24:27.954 10606 10780 I PlayCore: UID: [10194]  PID: [10606] AppUpdateService : Initiate binding to the service.
+11-13 19:24:27.955  4382  6936 W ActivityManager: Unable to start service Intent { act=com.google.android.play.core.install.BIND_UPDATE_SERVICE pkg=com.android.vending } U=0: not found
+11-13 19:24:27.958 10606 10780 I PlayCore: UID: [10194]  PID: [10606] AppUpdateService : Failed to bind to the service.
+11-13 19:24:27.994 10606 10606 W g.telegram.plus: Accessing hidden field Lcom/android/internal/R$styleable;->View:[I (max-target-q, reflection, denied)
+11-13 19:24:27.999 10606 10606 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10194; state: ENABLED
+11-13 19:24:28.001 10606 10606 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10194; state: ENABLED
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.003 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.008 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.026 10606 10606 I PIP_DEBUG: [Activity] onStart
+11-13 19:24:28.032  4382  6936 D ActivityManager: sync unfroze 7255 com.android.chrome for 4
+11-13 19:24:28.032  4382  6936 D ActivityManager: sync unfroze 7720 com.android.chrome:privileged_process0 for 4
+11-13 19:24:28.040 10606 10606 I PIP_DEBUG: [Activity] onResume
+11-13 19:24:28.041 10606 10645 D SessionLifecycleClient: Queued message 1. Queue size 1
+11-13 19:24:28.045 10606 10606 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10194; state: DISABLED
+11-13 19:24:28.046 10606 10606 W OpenGLRenderer: Unknown dataspace 0
+11-13 19:24:28.053 10606 10671 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Images/000000000_999999.f
+11-13 19:24:28.053 10606 10606 D SessionLifecycleService: Service bound to new client on process 10606
+11-13 19:24:28.055 10606 10606 I Choreographer: Skipped 69 frames!  The application may be doing too much work on its main thread.
+11-13 19:24:28.056 10606 10790 D SessionLifecycleService: App has not yet foregrounded. Using previously stored session: null
+11-13 19:24:28.056 10606 10790 D SessionLifecycleService: Client android.os.Messenger@9c4891e bound at 200596. Clients: 1
+11-13 19:24:28.057  4382  4896 D CoreBackPreview: Window{53048c8 u0 org.telegram.plus/org.telegram.ui.LaunchActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1427d47, mPriority=-1, mIsAnimationCallback=false}
+11-13 19:24:28.058  4382  4896 D CoreBackPreview: Window{53048c8 u0 org.telegram.plus/org.telegram.ui.LaunchActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7652974, mPriority=0, mIsAnimationCallback=true}
+11-13 19:24:28.058 10606 10671 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Video/000000000_999999.f
+11-13 19:24:28.062 10606 10671 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Audio/000000000_999999.f
+11-13 19:24:28.066 10606 10671 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Documents/000000000_999999.f
+11-13 19:24:28.069  4282  4874 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10194 pid=10606
+11-13 19:24:28.069  4282  4874 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10194 => denied (250 us)
+11-13 19:24:28.070  4282  4569 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10194 pid=0
+11-13 19:24:28.070  4282  4569 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10194 => denied (281 us)
+11-13 19:24:28.070  4282  4569 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10194 pid=0
+11-13 19:24:28.070  4282  4569 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10194 => denied (261 us)
+11-13 19:24:28.070  4282  4874 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10194 pid=10606
+11-13 19:24:28.070  4282  4874 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10194 => denied (401 us)
+11-13 19:24:28.070  4282  4874 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10194 pid=10606
+11-13 19:24:28.070  4282  4874 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10194 => denied (281 us)
+11-13 19:24:28.070  4282  4569 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10194 pid=0
+11-13 19:24:28.070  4282  4569 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10194 => denied (717 us)
+11-13 19:24:28.073 10606 10606 W View    : requestLayout() improperly called by android.widget.FrameLayout{2a6f132 VFE...C.. ......ID 901,11-1069,179} during layout: running second layout pass
+11-13 19:24:28.076 10606 10679 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-13 19:24:28.076 10606 10679 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-13 19:24:28.078 10606 10671 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Files/000000000_999999.f
+11-13 19:24:28.081 10606 10671 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Telegram Stories/000000000_999999.f
+--------- beginning of kernel
+11-13 19:24:28.087   160   160 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-13 19:24:28.084 10606 10671 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.telegram.plus/files/Telegram/Themes/000000000_999999.f
+11-13 19:24:28.084   161   161 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-13 19:24:28.084 10606 10679 I Gralloc4: mapper 4.x is not supported
+11-13 19:24:28.088 10606 10671 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Images/000000000_999999.f
+11-13 19:24:28.093 10606 10679 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-13 19:24:28.093  5282  6382 W MediaProvider: isAppCloneUserPair for user 0: false
+11-13 19:24:28.095 10606 10606 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+11-13 19:24:28.097  5282  7090 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to org.telegram.plus
+11-13 19:24:28.097  5282  5390 E StorageManager: Failed to open /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Images/000000000_999999.f to set project id.: No such file or directory
+11-13 19:24:28.098  5282  5390 W MediaProvider: Failed to update quota type for /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Images/000000000_999999.f
+11-13 19:24:28.098  5282  5390 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Images/000000000_999999.f
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2551)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:882)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:857)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onInsert$0(MediaProvider.java:916)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$fpXVCCb4tNgN0rBFXazZWCUznbc(MediaProvider.java:0)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda1.run(R8$$SyntheticClass:0)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
+11-13 19:24:28.098  5282  5390 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+11-13 19:24:28.105 10606 10671 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.telegram.plus/cache/000000000_999999_temp.f to /storage/emulated/0/Android/media/org.telegram.plus/Telegram/Telegram Video/000000000_999999.f
+11-13 19:24:28.106  5282  5684 W MediaProvider: isAppCloneUserPair for user 0: false
+11-13 19:24:28.111  5282  6382 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to org.telegram.plus
+11-13 19:24:28.127  5136 10590 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+11-13 19:24:28.140  5136 10593 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+11-13 19:24:28.201  4382  4896 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10194 pid=0
+11-13 19:24:28.201  4382  4896 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10194 => denied (299 us)
+11-13 19:24:28.201  4382  4896 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10194 pid=0
+11-13 19:24:28.201  4382  4896 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10194 => denied (126 us)
+11-13 19:24:28.202  4382  4896 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10194 pid=0
+11-13 19:24:28.202  4382  4896 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10194 => denied (49 us)
+11-13 19:24:28.214  4382  4399 I ActivityTaskManager: Displayed org.telegram.plus/org.telegram.ui.LaunchActivity for user 0: +1s708ms
+11-13 19:24:28.221 10606 10619 I OpenGLRenderer: Davey! duration=1317ms; Flags=1, FrameTimelineVsyncId=123033, IntendedVsync=199441900197, Vsync=200591900151, InputEventId=0, HandleInputStart=200597738011, AnimationStart=200597738136, PerformTraversalsStart=200597864844, DrawStart=200634703886, FrameDeadline=199458566863, FrameInterval=200597373553, FrameStartTime=16666666, SyncQueued=200697841928, SyncStart=200698064136, IssueDrawCommandsStart=200698818720, SwapBuffers=200720847553, FrameCompleted=200759206928, DequeueBufferDuration=2500, QueueBufferDuration=339833, GpuCompleted=200759206928, SwapBuffersCompleted=200741562845, DisplayPresentTime=0, CommandSubmissionCompleted=200720847553, 
+11-13 19:24:28.233 10606 10606 D SessionLifecycleClient: Connected to SessionLifecycleService. Queue size 1
+11-13 19:24:28.235 10606 10658 D SessionLifecycleClient: Sending lifecycle 1 to service
+11-13 19:24:28.236 10606 10790 D SessionLifecycleService: Activity foregrounding at 200776.
+11-13 19:24:28.236 10606 10790 D SessionLifecycleService: Cold start detected.
+11-13 19:24:28.238 10606 10790 D SessionLifecycleService: Generated new session 04de85ab8284489f94beaea1faf84a0a
+11-13 19:24:28.238 10606 10790 D SessionLifecycleService: Broadcasting new session: SessionDetails(sessionId=04de85ab8284489f94beaea1faf84a0a, firstSessionId=04de85ab8284489f94beaea1faf84a0a, sessionIndex=0, sessionStartTimestampUs=1794587068238000)
+11-13 19:24:28.238 10606 10654 D SessionFirelogPublisher: Data Collection is enabled for at least one Subscriber
+11-13 19:24:28.242 10606 10659 D EventGDTLogger: Session Event: {"eventType":1,"sessionData":{"sessionId":"04de85ab8284489f94beaea1faf84a0a","firstSessionId":"04de85ab8284489f94beaea1faf84a0a","sessionIndex":0,"eventTimestampUs":1794587068238000,"dataCollectionStatus":{"performance":1,"crashlytics":2,"sessionSamplingRate":1.0},"firebaseInstallationId":"czK5To-2Tgajn8gVvwhp9y"},"applicationInfo":{"appId":"1:326898382893:android:886877e0f96deb9e","deviceModel":"sdk_gphone64_arm64","sessionSdkVersion":"1.2.1","osVersion":"14","logEnvironment":3,"androidAppInfo":{"packageName":"org.telegram.plus","versionName":"13.1.1.0","appBuildVersion":"22620","deviceManufacturer":"Google","currentProcessDetails":{"processName":"org.telegram.plus","pid":10606,"importance":100,"defaultProcess":true},"appProcessDetails":[{"processName":"org.telegram.plus","pid":10606,"importance":100,"defaultProcess":true}]}}}
+11-13 19:24:28.242 10606 10659 D SessionFirelogPublisher: Successfully logged Session Start event: 04de85ab8284489f94beaea1faf84a0a
+11-13 19:24:28.243  4580  4675 D EGL_emulation: app_time_stats: avg=393.96ms min=31.82ms max=1014.79ms count=3
+11-13 19:24:28.256 10606 10702 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus suspend updates: weekly client check list fetched
+11-13 19:24:28.280  4382  4896 D CompatibilityChangeReporter: Compat change id reported: 214016041; UID 10194; state: ENABLED
+11-13 19:24:28.280  4382  4896 I ImeTracker: org.telegram.plus:ffa60d32: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-13 19:24:28.280  4382  4896 I ImeTracker: org.telegram.plus:ffa60d32: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-13 19:24:28.283  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+11-13 19:24:28.287  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+11-13 19:24:28.287  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=org.telegram.plus fieldId=0 fieldName=null extras=null}, false)
+11-13 19:24:28.287  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+11-13 19:24:28.287 10606 10606 D SessionLifecycleClient: Session update received: 04de85ab8284489f94beaea1faf84a0a
+11-13 19:24:28.288 10606 10659 D SessionLifecycleClient: Notified CRASHLYTICS of new session 04de85ab8284489f94beaea1faf84a0a
+11-13 19:24:28.290  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+11-13 19:24:28.306  4281 10801 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10194 0}
+11-13 19:24:28.307  5136 10593 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 580848]
+11-13 19:24:28.309  4281 10803 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 19:24:28.310  4281 10802 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 19:24:28.313  5136 10553 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 320853]
+11-13 19:24:28.322  5136 10593 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 580863]
+11-13 19:24:28.358  4281 10803 I resolv  : res_nsend: used send_dg 189 terrno: 0
+11-13 19:24:28.358  4281 10803 I resolv  : doQuery: rcode=0, ancount=8, return value=189
+11-13 19:24:28.363  4281 10802 I resolv  : res_nsend: used send_dg 285 terrno: 0
+11-13 19:24:28.363  4281 10802 I resolv  : doQuery: rcode=0, ancount=8, return value=285
+11-13 19:24:28.364 10606 10639 D TrafficStats: tagSocket(260) with statsTag=0xffffffff, statsUid=-1
+11-13 19:24:28.386  4281 10805 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10194 0}
+11-13 19:24:28.386  4281 10807 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 19:24:28.387  4281 10806 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 19:24:28.440  5136 10587 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 580982]
+11-13 19:24:28.444  5136 10553 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 320985]
+11-13 19:24:28.445  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:28.476  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:28.477  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {40f8070d-d36b-420c-88b1-5ec7cc6751c7}
+11-13 19:24:28.485  4281 10807 I resolv  : res_nsend: used send_dg 181 terrno: 0
+11-13 19:24:28.485  4281 10806 I resolv  : res_nsend: used send_dg 277 terrno: 0
+11-13 19:24:28.485  4281 10807 I resolv  : doQuery: rcode=0, ancount=8, return value=181
+11-13 19:24:28.485  4281 10806 I resolv  : doQuery: rcode=0, ancount=8, return value=277
+11-13 19:24:28.486 10606 10640 D TrafficStats: tagSocket(264) with statsTag=0xffffffff, statsUid=-1
+11-13 19:24:28.489  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:28.505  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:28.509  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {40f8070d-d36b-420c-88b1-5ec7cc6751c7}
+11-13 19:24:28.509  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:28.510  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {e30bcf6b-0aef-4c95-a25a-00866e6d635e}
+11-13 19:24:28.514  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:28.515  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {e30bcf6b-0aef-4c95-a25a-00866e6d635e}
+11-13 19:24:28.515  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:28.516  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {86449879-0075-41ab-95be-a5eef84bd2b5}
+11-13 19:24:28.521  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:28.522  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {86449879-0075-41ab-95be-a5eef84bd2b5}
+11-13 19:24:28.522  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:28.522  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {5ceeb4f1-3903-401e-9e56-36b6e5374a62}
+11-13 19:24:28.523  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {44f1a7b7-2a2b-426a-8789-87fc214e75fd}
+11-13 19:24:28.526  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:28.527  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:28.527 10074 10120 I FA      : Application backgrounded at: timestamp_millis: 1794587066525
+11-13 19:24:28.533  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:28.539  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:28.546  5136  5506 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+11-13 19:24:28.547  5136  5506 I FontLog : Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+11-13 19:24:28.548  5136  5506 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+11-13 19:24:28.548  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:28.549  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {305c3f1e-c158-4075-844c-e45fce0cea2e}
+11-13 19:24:28.549  5136  5506 I FontLog : Pulling font file for id = 17, cache size = 11 [CONTEXT service_id=132 ]
+11-13 19:24:28.550  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {de45d8ed-b1d3-4308-8455-b64e3bc0cecf}
+11-13 19:24:28.557  5136  5506 I FontLog : Pulling font file for id = 17, cache size = 11 [CONTEXT service_id=132 ]
+11-13 19:24:28.565  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:28.566  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {165ce355-4c9f-43c8-aaed-8a1ff3242cb6}
+11-13 19:24:28.571  5136 10587 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 581112]
+11-13 19:24:28.574  4382  6936 W InputManager-JNI: Input channel object 'eea58e9 Splash Screen org.telegram.plus (client)' was disposed without first being removed with the input manager!
+11-13 19:24:28.576  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {165ce355-4c9f-43c8-aaed-8a1ff3242cb6}
+11-13 19:24:28.576  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:28.577  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {20fd152b-8693-45de-84d8-9284c043a72f}
+11-13 19:24:28.579  5136 10584 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 321118]
+11-13 19:24:28.581  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {20fd152b-8693-45de-84d8-9284c043a72f}
+11-13 19:24:28.582  5136 10587 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 581123]
+11-13 19:24:28.608  4382  7356 D ActivityManager: sync unfroze 7968 com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 for 1
+11-13 19:24:28.639  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:28.639  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:28.648  5136 10587 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 581189]
+11-13 19:24:28.656  5136 10590 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 321197]
+11-13 19:24:28.676 10606 10615 W g.telegram.plus: Cleared Reference was only reachable from finalizer (only reported once)
+11-13 19:24:28.677  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:28.677  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:28.693  4580  4580 I ImeTracker: com.android.systemui:89a61c42: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.693  4580  4580 I ImeTracker: com.android.systemui:89a61c42: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.694  4580  4580 I ImeTracker: com.android.systemui:bd39c9b4: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.694  4580  4580 I ImeTracker: com.android.systemui:bd39c9b4: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.695  4580  4580 I ImeTracker: com.android.systemui:262a7c53: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.695  4580  4580 I ImeTracker: com.android.systemui:262a7c53: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.696  4580  4580 I ImeTracker: com.android.systemui:c7983f6b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.696  4580  4580 I ImeTracker: com.android.systemui:c7983f6b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.696  4580  4580 I ImeTracker: com.android.systemui:6f6d5cca: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.696  4580  4580 I ImeTracker: com.android.systemui:6f6d5cca: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.697  4580  4580 I ImeTracker: com.android.systemui:76d3c33e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.697  4580  4580 I ImeTracker: com.android.systemui:76d3c33e: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.698  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:28.698  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:28.698  4580  4580 I ImeTracker: com.android.systemui:92e27e39: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.698  4580  4580 I ImeTracker: com.android.systemui:92e27e39: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.711  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:28.712  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:28.715  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:28.715  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:28.722  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:28.722  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:28.723  4580  4580 I ImeTracker: com.android.systemui:6a51d0a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.723  4580  4580 I ImeTracker: com.android.systemui:6a51d0a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.724  4580  4580 I ImeTracker: com.android.systemui:c0b194fc: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.724  4580  4580 I ImeTracker: com.android.systemui:c0b194fc: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.725  4580  4580 I ImeTracker: com.android.systemui:7df8405c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.725  4580  4580 I ImeTracker: com.android.systemui:7df8405c: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.725  4580  4580 I ImeTracker: com.android.systemui:6f6c215: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.725  4580  4580 I ImeTracker: com.android.systemui:6f6c215: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.726  4580  4580 I ImeTracker: com.android.systemui:646f08f0: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.727  4580  4580 I ImeTracker: com.android.systemui:646f08f0: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.727  4580  4580 I ImeTracker: com.android.systemui:e25aeae3: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.727  4580  4580 I ImeTracker: com.android.systemui:e25aeae3: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.728  4580  4580 I ImeTracker: com.android.systemui:d54da5fd: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.728  4580  4580 I ImeTracker: com.android.systemui:d54da5fd: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.729  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:28.729  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:28.730  4580  4580 I ImeTracker: com.android.systemui:5eb97468: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:28.730  4580  4580 I ImeTracker: com.android.systemui:5eb97468: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:28.734  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:28.736  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:28.742  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:28.742  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:28.743  4580  4580 W View    : requestLayout() improperly called by com.android.internal.widget.MessagingTextMessage{e0c3a92 I.ED..... ......ID 0,0-744,104 #10203b5 android:id/message_text} during layout: running second layout pass
+11-13 19:24:28.758  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:28.758  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:28.758  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:28.759  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:28.772  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:29.162 10606 10793 D EGL_emulation: app_time_stats: avg=15.91ms min=1.02ms max=23.08ms count=62
+11-13 19:24:29.254 10606 10679 D EGL_emulation: app_time_stats: avg=3.22ms min=1.01ms max=51.95ms count=60
+11-13 19:24:30.010  4382  5319 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-13 19:24:30.168 10606 10793 D EGL_emulation: app_time_stats: avg=16.75ms min=15.13ms max=18.47ms count=60
+11-13 19:24:30.271 10606 10679 D EGL_emulation: app_time_stats: avg=1.51ms min=0.87ms max=2.55ms count=61
+11-13 19:24:31.178 10606 10793 D EGL_emulation: app_time_stats: avg=16.56ms min=15.17ms max=19.31ms count=61
+11-13 19:24:31.271 10606 10679 D EGL_emulation: app_time_stats: avg=1.64ms min=1.02ms max=7.13ms count=60
+11-13 19:24:31.404  4382  5384 D OomAdjuster: Not killing cached processes
+11-13 19:24:31.406  4382  4450 D CompatibilityChangeReporter: Compat change id reported: 265195908; UID 10195; state: ENABLED
+11-13 19:24:32.148  5391  5989 I A       : (REDACTED) GMSCore Auth returned %d accounts.
+11-13 19:24:32.148  5391  5989 I A       : (REDACTED) GoogleOwnersProvider returned %d accounts.
+11-13 19:24:32.193 10606 10793 D EGL_emulation: app_time_stats: avg=16.36ms min=14.76ms max=18.30ms count=62
+11-13 19:24:32.288 10606 10679 D EGL_emulation: app_time_stats: avg=1.47ms min=0.90ms max=2.31ms count=61
+11-13 19:24:32.640  5391  5875 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=92708037-fd22-447d-94c4-06e61cc16219, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.google.android.libraries.search.suggest.sources.completeserver.CompleteServerZeroPrefixWorker, tiktok_account_work, account_id_1 } ]
+11-13 19:24:33.205 10606 10793 D EGL_emulation: app_time_stats: avg=16.57ms min=14.64ms max=24.05ms count=61
+11-13 19:24:33.246  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 585788]
+11-13 19:24:33.286  5427  5600 I nu.gpu.nagram: JIT allocated 65KB for compiled code of void org.telegram.messenger.MessagesStorage.putMessagesInternal(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.287  5427  5600 I nu.gpu.nagram: Compiler allocated 20MB to compile void org.telegram.messenger.MessagesStorage.putMessagesInternal(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.294  5136 10590 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 325818]
+11-13 19:24:33.302  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 585844]
+11-13 19:24:33.304 10606 10679 D EGL_emulation: app_time_stats: avg=1.55ms min=0.94ms max=2.58ms count=61
+11-13 19:24:33.306 10074 10084 I komimi.nekogram: JIT allocated 71KB for compiled code of void g87.g1(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.307 10074 10084 I komimi.nekogram: Compiler allocated 21MB to compile void g87.g1(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.330  5576  5706 I arsx.cherrygram: JIT allocated 68KB for compiled code of void org.telegram.messenger.ࡶ.Θ(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.330  5576  5706 I arsx.cherrygram: Compiler allocated 20MB to compile void org.telegram.messenger.ࡶ.Θ(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.335  5464  5608 I orkgram.classic: JIT allocated 69KB for compiled code of void org.telegram.messenger.MessagesStorage.putMessagesInternal(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.336  5464  5608 I orkgram.classic: Compiler allocated 21MB to compile void org.telegram.messenger.MessagesStorage.putMessagesInternal(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.357  5633  5780 I extalone.nagram: JIT allocated 70KB for compiled code of void org.telegram.messenger.vs.k1(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.358  5633  5780 I extalone.nagram: Compiler allocated 21MB to compile void org.telegram.messenger.vs.k1(java.util.ArrayList, boolean, boolean, int, boolean, int, long)
+11-13 19:24:33.505  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 586047]
+11-13 19:24:33.509  5136 10590 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 326050]
+11-13 19:24:33.514  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 586056]
+11-13 19:24:33.520  5136 10590 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 326061]
+11-13 19:24:33.531  5136 10590 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 586072]
+11-13 19:24:33.588  5136 10590 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 586130]
+11-13 19:24:33.596  5136 10584 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 326135]
+11-13 19:24:33.823 10606 10832 D ProfileInstaller: Installing profile for org.telegram.plus
+11-13 19:24:34.215 10606 10793 D EGL_emulation: app_time_stats: avg=16.54ms min=14.82ms max=20.32ms count=61
+11-13 19:24:34.305 10606 10679 D EGL_emulation: app_time_stats: avg=1.49ms min=0.84ms max=2.48ms count=60
+11-13 19:24:34.536  4580  4580 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-13 19:24:35.225 10606 10793 D EGL_emulation: app_time_stats: avg=16.27ms min=15.31ms max=17.90ms count=62
+11-13 19:24:35.321 10606 10679 D EGL_emulation: app_time_stats: avg=1.59ms min=1.10ms max=2.90ms count=61
+11-13 19:24:36.227 10606 10793 D EGL_emulation: app_time_stats: avg=16.42ms min=14.78ms max=18.87ms count=61
+11-13 19:24:36.323 10606 10679 D EGL_emulation: app_time_stats: avg=1.61ms min=1.02ms max=3.12ms count=60
+11-13 19:24:36.459  4580  4580 I ImeTracker: com.android.systemui:cdb1bb0: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.459  4580  4580 I ImeTracker: com.android.systemui:cdb1bb0: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.460  4580  4580 I ImeTracker: com.android.systemui:1a32a3b2: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.460  4580  4580 I ImeTracker: com.android.systemui:1a32a3b2: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.460  4580  4580 I ImeTracker: com.android.systemui:8d2ce361: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.461  4580  4580 I ImeTracker: com.android.systemui:8d2ce361: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.462  4580  4580 I ImeTracker: com.android.systemui:12fe6c65: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.462  4580  4580 I ImeTracker: com.android.systemui:12fe6c65: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.462  4580  4580 I ImeTracker: com.android.systemui:e4320eeb: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.463  4580  4580 I ImeTracker: com.android.systemui:e4320eeb: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.463  4580  4580 I ImeTracker: com.android.systemui:d4502b32: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.463  4580  4580 I ImeTracker: com.android.systemui:d4502b32: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.464  4580  4580 I ImeTracker: com.android.systemui:191e9c67: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.464  4580  4580 I ImeTracker: com.android.systemui:191e9c67: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.470  4580  4580 I ImeTracker: com.android.systemui:96bd9abf: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.470  4580  4580 I ImeTracker: com.android.systemui:96bd9abf: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.471  4580  4580 I ImeTracker: com.android.systemui:e2369534: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.471  4580  4580 I ImeTracker: com.android.systemui:e2369534: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.472  4580  4580 I ImeTracker: com.android.systemui:f36b50c9: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.472  4580  4580 I ImeTracker: com.android.systemui:f36b50c9: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.473  4580  4580 I ImeTracker: com.android.systemui:7713330a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.473  4580  4580 I ImeTracker: com.android.systemui:7713330a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.474  4580  4580 I ImeTracker: com.android.systemui:ab3da07b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.474  4580  4580 I ImeTracker: com.android.systemui:ab3da07b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.474  4580  4580 I ImeTracker: com.android.systemui:83d48964: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.474  4580  4580 I ImeTracker: com.android.systemui:83d48964: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.475  4580  4580 I ImeTracker: com.android.systemui:66a88054: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.475  4580  4580 I ImeTracker: com.android.systemui:66a88054: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.479  4580  4580 I ImeTracker: com.android.systemui:929beb0d: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.479  4580  4580 I ImeTracker: com.android.systemui:929beb0d: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.480  4580  4580 I ImeTracker: com.android.systemui:6d08bf89: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.480  4580  4580 I ImeTracker: com.android.systemui:6d08bf89: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.481  4580  4580 I ImeTracker: com.android.systemui:5d8e7bd2: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.481  4580  4580 I ImeTracker: com.android.systemui:5d8e7bd2: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.481  4580  4580 I ImeTracker: com.android.systemui:be811a1c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.481  4580  4580 I ImeTracker: com.android.systemui:be811a1c: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.482  4580  4580 I ImeTracker: com.android.systemui:59a6cf46: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.482  4580  4580 I ImeTracker: com.android.systemui:59a6cf46: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.483  4580  4580 I ImeTracker: com.android.systemui:a9b0f05c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.483  4580  4580 I ImeTracker: com.android.systemui:a9b0f05c: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.484  4580  4580 I ImeTracker: com.android.systemui:74598d7: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:36.484  4580  4580 I ImeTracker: com.android.systemui:74598d7: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:36.507  4382  4402 W ActivityTaskManager: Launch timeout has expired, giving up wake lock!
+11-13 19:24:36.515  4580  4675 D EGL_emulation: app_time_stats: avg=299.50ms min=1.18ms max=7408.79ms count=27
+11-13 19:24:36.516  4382  4402 D OomAdjuster: Not killing cached processes
+11-13 19:24:36.516  4382  4402 W ProcessStats: Tracking association SourceState{f604986 com.google.android.gms/10128 BTop #4597} whose proc state 2 is better than process ProcessState{b345ecc com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 4 (411 skipped)
+11-13 19:24:37.153  4382  7353 D CompatibilityChangeReporter: Compat change id reported: 261072174; UID 10195; state: ENABLED
+11-13 19:24:37.172  5136 10584 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 589714]
+11-13 19:24:37.177  5136 10590 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 329718]
+11-13 19:24:37.186  5136 10584 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 589728]
+11-13 19:24:37.193  5136 10587 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 589734]
+11-13 19:24:37.197  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 329738]
+11-13 19:24:37.228 10606 10793 D EGL_emulation: app_time_stats: avg=16.67ms min=15.62ms max=18.30ms count=60
+11-13 19:24:37.271  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 589812]
+11-13 19:24:37.276  5136 10587 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 329815]
+11-13 19:24:37.281  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 589822]
+11-13 19:24:37.337 10606 10679 D EGL_emulation: app_time_stats: avg=1.60ms min=1.04ms max=2.80ms count=61
+11-13 19:24:37.349  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 589890]
+11-13 19:24:37.358  5136 10584 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 329898]
+11-13 19:24:37.536  5136 10585 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+11-13 19:24:37.971 10074 10166 E BitmapFactory: Unable to decode stream: java.io.FileNotFoundException: /storage/emulated/0/Android/data/tw.nekomimi.nekogram/cache/-6321046349444486934_97.jpg: open failed: ENOENT (No such file or directory)
+11-13 19:24:37.974 10074 10166 E BitmapFactory: Unable to decode stream: java.io.FileNotFoundException: /storage/emulated/0/Android/data/tw.nekomimi.nekogram/cache/-3821832341919213497_97.jpg: open failed: ENOENT (No such file or directory)
+11-13 19:24:38.057  5576  6871 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.072  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.073  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {ae655086-9e14-4beb-b383-aa3421aef292}
+11-13 19:24:38.077 10074 10166 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.078  5427  6659 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.078  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.080  5633  7195 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.088  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {ae655086-9e14-4beb-b383-aa3421aef292}
+11-13 19:24:38.088  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.089  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {43717157-61c7-4d7e-8217-45053f34b0ac}
+11-13 19:24:38.093 10074 10166 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.098  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {43717157-61c7-4d7e-8217-45053f34b0ac}
+11-13 19:24:38.099  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.103  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {b7bb7d5b-615e-408c-bdc7-68b8d7785e9f}
+11-13 19:24:38.108  5576  6871 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.111  5427  6659 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.121  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {b7bb7d5b-615e-408c-bdc7-68b8d7785e9f}
+11-13 19:24:38.123  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.124  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {2d0772ca-edff-451c-aee5-2d02c3d2f7cc}
+11-13 19:24:38.131 10074 10166 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.132  5633  7195 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.142  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {2d0772ca-edff-451c-aee5-2d02c3d2f7cc}
+11-13 19:24:38.142  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.142  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.146  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {fff8a9ad-5cd4-4be0-b407-d1c6952c77ca}
+11-13 19:24:38.155  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:38.155  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:38.157 10074 10166 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.173  5427  6659 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.180  5576  6871 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.190  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {fff8a9ad-5cd4-4be0-b407-d1c6952c77ca}
+11-13 19:24:38.191  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.192  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {843022fd-88f2-4cd1-8af8-a59650984844}
+11-13 19:24:38.194  5633  7195 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.195  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:38.200  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.204  5427  6659 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.211  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.212  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {843022fd-88f2-4cd1-8af8-a59650984844}
+11-13 19:24:38.212  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {ed6a00e7-13ed-48a1-8fa2-e9f35ecc2efd}
+11-13 19:24:38.219  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {ed6a00e7-13ed-48a1-8fa2-e9f35ecc2efd}
+11-13 19:24:38.219  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.222  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {356a1579-6bb4-496c-ad0d-61eda9d9dc03}
+11-13 19:24:38.224  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {356a1579-6bb4-496c-ad0d-61eda9d9dc03}
+11-13 19:24:38.225 10074 10166 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.226  5576  6871 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.237 10606 10793 D EGL_emulation: app_time_stats: avg=16.28ms min=13.51ms max=18.78ms count=62
+11-13 19:24:38.239  5633  7195 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.247  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.247  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.264  5576  6871 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.264 10074 10166 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.265  5427  6659 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.265  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.271  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.272  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.272  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.275  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {22bfb8d9-1fe2-48d9-b621-845dadbb7a48}
+11-13 19:24:38.281  4382  4382 W debug_low_async_space_locked: 12 callbacks suppressed
+11-13 19:24:38.280  4382  4382 E IPCThreadState: Process seems to be sending too many oneway calls.
+11-13 19:24:38.280  4382  4382 W IPCThreadState: CallStack::getCurrentInternal not linked, returning null
+11-13 19:24:38.280  4382  4382 W oneway spamming: CallStack::logStackInternal not linked
+11-13 19:24:38.281  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.284  4382  4382 I binder_alloc: 5261: pid 4382 spamming oneway? 9 buffers allocated for a total size of 436992
+11-13 19:24:38.284  4571  4571 I binder_alloc: 5261: pid 4382 spamming oneway? 9 buffers allocated for a total size of 437376
+11-13 19:24:38.285  4571  4571 I binder_alloc: 5261: pid 4382 spamming oneway? 10 buffers allocated for a total size of 437728
+11-13 19:24:38.284  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.284  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.288  4382  4391 I system_server: NativeAlloc concurrent copying GC freed 465061(17MB) AllocSpace objects, 76(3284KB) LOS objects, 41% free, 34MB/58MB, paused 39us,43us total 188.661ms
+11-13 19:24:38.288  5427  6659 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.289  4580  4580 I ImeTracker: com.android.systemui:d7257aa1: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.289  5576  6871 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.292  5427  6659 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.292  5633  7195 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.293  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {22bfb8d9-1fe2-48d9-b621-845dadbb7a48}
+11-13 19:24:38.293  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.296  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.296  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.296  4580  4580 I ImeTracker: com.android.systemui:d7257aa1: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.297  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.297  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.297  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {989e2a5a-0c67-4371-a4bc-041a3cbd0410}
+11-13 19:24:38.298  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.298  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.298  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.298  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.301  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.301  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.301  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.301  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.304  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.304  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.307  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {989e2a5a-0c67-4371-a4bc-041a3cbd0410}
+11-13 19:24:38.307  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {da694be6-dcf1-4ca7-b103-ede5f35ce92b}
+11-13 19:24:38.307  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.308  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {18fe1ca4-e927-4839-9b01-cdc0475543e7}
+11-13 19:24:38.309  4382  4392 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+11-13 19:24:38.309  4382  4392 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-13 19:24:38.321  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.321  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.323  4580  4580 I ImeTracker: com.android.systemui:8635ec86: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.323  4580  4580 I ImeTracker: com.android.systemui:8635ec86: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.324  5633  7195 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.325  4580  4580 I ImeTracker: com.android.systemui:3400ce7e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.325  4580  4580 I ImeTracker: com.android.systemui:3400ce7e: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.327  5576  6871 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.328  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.328  4580  4580 I ImeTracker: com.android.systemui:a92d23b8: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.328  4580  4580 I ImeTracker: com.android.systemui:a92d23b8: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.331 10074 10166 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.335  5464  6764 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.336  5633  7195 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:24:38.338 10606 10679 D EGL_emulation: app_time_stats: avg=1.52ms min=0.89ms max=3.19ms count=60
+11-13 19:24:38.338  4580  4580 I ImeTracker: com.android.systemui:e7c27140: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.342  4580  4580 I ImeTracker: com.android.systemui:e7c27140: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.346  4580  4580 I ImeTracker: com.android.systemui:307388c2: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.347  4580  4580 I ImeTracker: com.android.systemui:307388c2: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.348  4580  4580 I ImeTracker: com.android.systemui:4f1a28ec: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.348  4580  4580 I ImeTracker: com.android.systemui:4f1a28ec: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.348  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.349  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {db87425a-1c1a-444f-985c-161cab505cd8}
+11-13 19:24:38.356  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.356  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.358  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {db87425a-1c1a-444f-985c-161cab505cd8}
+11-13 19:24:38.361  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.362  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {080db857-ffde-45a1-86ee-c7c0c2a04fe4}
+11-13 19:24:38.362  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.362  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.364  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.364  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {080db857-ffde-45a1-86ee-c7c0c2a04fe4}
+11-13 19:24:38.365  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {92e31a95-c5ee-4c57-8b80-d15f5c0bf886}
+11-13 19:24:38.366  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:38.366  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:38.366  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:38.366  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:38.366  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:24:38.369  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {92e31a95-c5ee-4c57-8b80-d15f5c0bf886}
+11-13 19:24:38.369  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.369  4382  4392 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.wm.EmbeddedWindowController$$ExternalSyntheticLambda0
+11-13 19:24:38.369  4382  4392 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-13 19:24:38.371  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {7f8f4323-8e4c-47b7-bfeb-97b42eac75dc}
+11-13 19:24:38.371  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.371  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.373  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.373  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {7f8f4323-8e4c-47b7-bfeb-97b42eac75dc}
+11-13 19:24:38.374  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {1d894c3b-657c-42a2-88c4-06e242fab0dd}
+11-13 19:24:38.375  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {1d894c3b-657c-42a2-88c4-06e242fab0dd}
+11-13 19:24:38.376  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.376  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {a6bede4f-6201-48e8-a378-c983acbafd43}
+11-13 19:24:38.377  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {3123b522-30ce-4dca-b93a-cca12e33091a}
+11-13 19:24:38.379  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.379  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.380  4382  4571 D ActivityManager: sync unfroze 5251 com.google.process.gservices for 7
+11-13 19:24:38.381  4580  4675 D EGL_emulation: app_time_stats: avg=143.55ms min=7.21ms max=1676.33ms count=13
+11-13 19:24:38.382  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.382  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.382  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.382  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.383  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.383  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.383  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.385  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.385  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.385  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.388  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.389  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.392  4580  4580 I ImeTracker: com.android.systemui:569bede9: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.392  4580  4580 I ImeTracker: com.android.systemui:569bede9: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.393  4580  4580 I ImeTracker: com.android.systemui:91eed402: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.393  4580  4580 I ImeTracker: com.android.systemui:91eed402: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.394  4580  4580 I ImeTracker: com.android.systemui:e807fb8: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.394  4580  4580 I ImeTracker: com.android.systemui:e807fb8: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.394  4580  4580 I ImeTracker: com.android.systemui:96244a1b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.394  4580  4580 I ImeTracker: com.android.systemui:96244a1b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.395  4580  4580 I ImeTracker: com.android.systemui:afc0f5c5: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.395  4580  4580 I ImeTracker: com.android.systemui:afc0f5c5: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.395  4580  4580 I ImeTracker: com.android.systemui:2b3a5ec7: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.395  4580  4580 I ImeTracker: com.android.systemui:2b3a5ec7: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.395  4580  4580 I ImeTracker: com.android.systemui:f5a60ebd: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.395  4580  4580 I ImeTracker: com.android.systemui:f5a60ebd: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.397  4580  4580 I ImeTracker: com.android.systemui:4b932a0d: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.397  4580  4580 I ImeTracker: com.android.systemui:4b932a0d: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.398  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.398  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.400  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.400  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.405  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.405  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.405  4580  4580 I ImeTracker: com.android.systemui:1525e0e0: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.405  4580  4580 I ImeTracker: com.android.systemui:1525e0e0: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.408  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.409  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {d759e922-0c65-4fab-8b2a-64f97d40d754}
+11-13 19:24:38.410  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {1cc13a21-20c6-4b69-96ac-feee22ee73b6}
+11-13 19:24:38.410  4580  4580 I ImeTracker: com.android.systemui:b58b3e19: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.410  4580  4580 I ImeTracker: com.android.systemui:b58b3e19: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.411  4580  4580 I ImeTracker: com.android.systemui:c5cb1a6a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.411  4580  4580 I ImeTracker: com.android.systemui:c5cb1a6a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.411  4580  4580 I ImeTracker: com.android.systemui:94884c54: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.411  4580  4580 I ImeTracker: com.android.systemui:94884c54: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.412  4580  4580 I ImeTracker: com.android.systemui:811500c4: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.412  4580  4580 I ImeTracker: com.android.systemui:811500c4: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.412  4580  4580 I ImeTracker: com.android.systemui:24515da8: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.412  4580  4580 I ImeTracker: com.android.systemui:24515da8: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.413  4580  4580 I ImeTracker: com.android.systemui:e5d1719: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.413  4580  4580 I ImeTracker: com.android.systemui:e5d1719: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.413  4580  4580 I ImeTracker: com.android.systemui:2b34807f: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.413  4580  4580 I ImeTracker: com.android.systemui:2b34807f: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.415  4281 10842 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10128 0}
+11-13 19:24:38.415  4281 10844 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 19:24:38.419  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.419  4281 10843 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 19:24:38.419  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {f0630c79-50fa-4b8d-bad1-35905e948098}
+11-13 19:24:38.421  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {fac0d917-ce60-49af-9936-312d46c6bb9c}
+11-13 19:24:38.427  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.427  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.430  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.431  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.431  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.431  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.431  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.431  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.432  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.443  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {6d39f65d-f07e-4b00-986f-343f7152ddc6}
+11-13 19:24:38.444  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.444  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {be4b29a7-9e6c-48e2-ae64-5ff12307ea15}
+11-13 19:24:38.452  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.452  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.456  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.459  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.459  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.460  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.460  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.461  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.461  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.465  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.466  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {26063129-fc42-41af-8efa-0d25a7fc9496}
+11-13 19:24:38.471  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {26063129-fc42-41af-8efa-0d25a7fc9496}
+11-13 19:24:38.474  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.474  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {7d138fd1-473b-44b8-83c5-8e7313f9a39f}
+11-13 19:24:38.475  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {9a8cf2cb-2d0a-423d-8f5b-7e000a0491a4}
+11-13 19:24:38.484  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {44f1a7b7-2a2b-426a-8789-87fc214e75fd}
+11-13 19:24:38.486  4281 10843 I resolv  : res_nsend: used send_dg 65 terrno: 0
+11-13 19:24:38.486  4281 10843 I resolv  : doQuery: rcode=0, ancount=1, return value=65
+11-13 19:24:38.487  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.489  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {8c2289e4-5a35-4408-86ba-4a25c78e34c1}
+11-13 19:24:38.491  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.491  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.491  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.491  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.491  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.491  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.492  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.492  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.492  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.492  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.493  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.493  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.495  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.495  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.497  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.497  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.500  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.500  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.505  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.506  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.506  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.507  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.507  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.507  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {0ddaf4fc-1b8f-4ff7-bf16-49a6d3dc7a43}
+11-13 19:24:38.508  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {0bb3da34-43fa-47c2-a399-273a348813fa}
+11-13 19:24:38.510   177 10787 I keystore2: system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+11-13 19:24:38.521  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.522  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {b8b4e795-7f60-40ee-ac57-8305cdb1a5cb}
+11-13 19:24:38.525  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {b8b4e795-7f60-40ee-ac57-8305cdb1a5cb}
+11-13 19:24:38.525  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.526  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {755d7cb4-7c70-422c-958f-fadc75f7960e}
+11-13 19:24:38.529  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.529  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.530  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.531  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {755d7cb4-7c70-422c-958f-fadc75f7960e}
+11-13 19:24:38.531  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.532  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.543  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.544  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.544  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.545  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {2e3b66dc-d5ff-490a-a3ef-c52f8e461098}
+11-13 19:24:38.545  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.545  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.548  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.549  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.549  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.549  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {2e3b66dc-d5ff-490a-a3ef-c52f8e461098}
+11-13 19:24:38.549  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {2578fc06-f66b-49f5-9df1-7963f3ce33d9}
+11-13 19:24:38.550  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {4314f3a7-47b0-4745-afb6-298dd4f3edec}
+11-13 19:24:38.558  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.558  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.559  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.559  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.562  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=211102, downTime=211102, deviceId=-1, source=0x1002, displayId=0, eventId=-24980878 }
+11-13 19:24:38.562  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.562  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.564  4281 10844 I resolv  : res_nsend: used send_dg 53 terrno: 0
+11-13 19:24:38.564  4281 10844 I resolv  : doQuery: rcode=0, ancount=1, return value=53
+11-13 19:24:38.567  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:24:38.567  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:24:38.569  5646 10841 D TrafficStats: tagSocket(124) with statsTag=0x20003300, statsUid=10194
+11-13 19:24:38.574  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.574  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {de45d8ed-b1d3-4308-8455-b64e3bc0cecf}
+11-13 19:24:38.576  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {323fb630-c612-40fa-a0e0-f04a2d006812}
+11-13 19:24:38.576  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.581  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.582  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.583  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.583  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.587  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.588  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.589  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.589  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.591  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.592  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {fac87158-538b-46d6-ba01-d4b8bfb88a49}
+11-13 19:24:38.593  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.594  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.594  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:24:38.596  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {fac87158-538b-46d6-ba01-d4b8bfb88a49}
+11-13 19:24:38.596  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.597  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {d2acaf9c-bfe9-4859-8ca5-2427d03ca5b3}
+11-13 19:24:38.600  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {d2acaf9c-bfe9-4859-8ca5-2427d03ca5b3}
+11-13 19:24:38.605  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.606  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {7c31fdc1-8005-42d6-ad7f-49cfc2a414c7}
+11-13 19:24:38.607  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.607  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.608  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {7c31fdc1-8005-42d6-ad7f-49cfc2a414c7}
+11-13 19:24:38.610  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.611  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {02b32ab8-d4a4-4b40-97a6-f436ed9f56c3}
+11-13 19:24:38.613  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {02b32ab8-d4a4-4b40-97a6-f436ed9f56c3}
+11-13 19:24:38.613  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.614  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {ac2a16b2-833b-4ce2-b155-b92f4fd277ff}
+11-13 19:24:38.617  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {ac2a16b2-833b-4ce2-b155-b92f4fd277ff}
+11-13 19:24:38.619  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:24:38.623  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {842a0f6d-e885-4656-96b1-861b62dd4ae4}
+11-13 19:24:38.625  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {842a0f6d-e885-4656-96b1-861b62dd4ae4}
+11-13 19:24:38.644  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.644  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.672  4580  4580 I ImeTracker: com.android.systemui:a0c7bf56: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.672  4580  4580 I ImeTracker: com.android.systemui:a0c7bf56: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.673  4580  4580 I ImeTracker: com.android.systemui:9ae4fddc: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.673  4580  4580 I ImeTracker: com.android.systemui:9ae4fddc: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.674  4580  4580 I ImeTracker: com.android.systemui:afaf82ad: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.674  4580  4580 I ImeTracker: com.android.systemui:afaf82ad: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.675  4580  4580 I ImeTracker: com.android.systemui:8be9a299: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.675  4580  4580 I ImeTracker: com.android.systemui:8be9a299: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.675  4580  4580 I ImeTracker: com.android.systemui:cbf0f36c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.676  4580  4580 I ImeTracker: com.android.systemui:cbf0f36c: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.676  4580  4580 I ImeTracker: com.android.systemui:1d43026a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.676  4580  4580 I ImeTracker: com.android.systemui:1d43026a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.677  4580  4580 I ImeTracker: com.android.systemui:b54e0caf: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:24:38.677  4580  4580 I ImeTracker: com.android.systemui:b54e0caf: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:24:38.819  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=211359, downTime=211102, deviceId=-1, source=0x1002, displayId=0, eventId=-430495567 }
+11-13 19:24:38.940  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.941  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.941  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.941  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.942  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.943  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.943  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.943  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.944  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.944  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.944  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.945  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.945  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.945  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.945  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.946  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.972  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.973  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.973  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.974  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.975  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.976  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.977  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.977  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.978  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.979  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.987  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.987  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.988  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.988  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.989  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:38.989  4580  4662 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+11-13 19:24:39.248 10606 10793 D EGL_emulation: app_time_stats: avg=16.21ms min=14.65ms max=18.35ms count=62
+11-13 19:24:39.355 10606 10679 D EGL_emulation: app_time_stats: avg=1.50ms min=0.88ms max=3.01ms count=61
+11-13 19:24:39.873  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=212413, downTime=212413, deviceId=-1, source=0x1002, displayId=0, eventId=-247189634 }
+11-13 19:24:40.038  5646  9695 W FA-SVC  : Storing bundle outside of the max uploading time span. appId, now, timestamp: tw.nekomimi.nekogram, 1794587080038, 1791477764502
+11-13 19:24:40.136  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=212677, downTime=212413, deviceId=-1, source=0x1002, displayId=0, eventId=-1037176959 }
+11-13 19:24:40.250 10606 10793 D EGL_emulation: app_time_stats: avg=16.42ms min=15.48ms max=17.74ms count=61
+11-13 19:24:40.370 10606 10679 D EGL_emulation: app_time_stats: avg=1.52ms min=0.84ms max=2.92ms count=61
+11-13 19:24:41.182  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=213723, downTime=213723, deviceId=-1, source=0x1002, displayId=0, eventId=-418955783 }
+11-13 19:24:41.261 10606 10793 D EGL_emulation: app_time_stats: avg=16.57ms min=15.61ms max=19.65ms count=61
+11-13 19:24:41.372 10606 10679 D EGL_emulation: app_time_stats: avg=1.50ms min=0.81ms max=2.36ms count=60
+11-13 19:24:41.394  4382  4401 I DropBoxManagerService: add tag=system_app_strictmode isTagEnabled=true flags=0x2
+11-13 19:24:41.436  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=213976, downTime=213723, deviceId=-1, source=0x1002, displayId=0, eventId=-35326016 }
+11-13 19:24:41.555  4382  7333 D OomAdjuster: Not killing cached processes
+11-13 19:24:42.238  5646  5646 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-13 19:24:42.263 10606 10793 D EGL_emulation: app_time_stats: avg=16.42ms min=15.20ms max=19.55ms count=61
+11-13 19:24:42.387 10606 10679 D EGL_emulation: app_time_stats: avg=1.52ms min=0.99ms max=2.97ms count=61
+11-13 19:24:42.481  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=215022, downTime=215022, deviceId=-1, source=0x1002, displayId=0, eventId=-251667565 }
+11-13 19:24:42.735  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=215276, downTime=215022, deviceId=-1, source=0x1002, displayId=0, eventId=-583513595 }
+11-13 19:24:43.276 10606 10793 D EGL_emulation: app_time_stats: avg=16.59ms min=15.60ms max=17.46ms count=61
+11-13 19:24:43.388 10606 10679 D EGL_emulation: app_time_stats: avg=1.56ms min=1.16ms max=2.35ms count=60
+11-13 19:24:43.783  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=216323, downTime=216323, deviceId=-1, source=0x1002, displayId=0, eventId=-300945610 }
+11-13 19:24:44.036  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=216576, downTime=216323, deviceId=-1, source=0x1002, displayId=0, eventId=-924869441 }
+11-13 19:24:44.279 10606 10793 D EGL_emulation: app_time_stats: avg=16.42ms min=14.80ms max=18.35ms count=61
+11-13 19:24:44.405 10606 10679 D EGL_emulation: app_time_stats: avg=1.61ms min=1.18ms max=2.96ms count=61
+11-13 19:24:44.537  4580  4580 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-13 19:24:45.075  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 597616]
+11-13 19:24:45.078  5136 10586 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 337619]
+11-13 19:24:45.082  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=217623, downTime=217623, deviceId=-1, source=0x1002, displayId=0, eventId=-828484855 }
+11-13 19:24:45.084  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 597626]
+11-13 19:24:45.133  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 597674]
+11-13 19:24:45.138  5136 10584 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 337679]
+11-13 19:24:45.142  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 597684]
+11-13 19:24:45.154  5136 10584 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 337693]
+11-13 19:24:45.159  5136 10590 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 597700]
+11-13 19:24:45.184  5136 10585 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 597725]
+11-13 19:24:45.189  5136 10590 I AlarmManager: setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 337729]
+11-13 19:24:45.284 10606 10793 D EGL_emulation: app_time_stats: avg=16.47ms min=8.26ms max=27.25ms count=61
+11-13 19:24:45.335  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=217876, downTime=217623, deviceId=-1, source=0x1002, displayId=0, eventId=-72325631 }
+11-13 19:24:45.405 10606 10679 D EGL_emulation: app_time_stats: avg=1.57ms min=0.88ms max=2.86ms count=60
+11-13 19:24:46.298 10606 10793 D EGL_emulation: app_time_stats: avg=16.62ms min=15.55ms max=19.03ms count=61
+11-13 19:24:46.429 10606 10679 D EGL_emulation: app_time_stats: avg=1.51ms min=0.87ms max=2.24ms count=58

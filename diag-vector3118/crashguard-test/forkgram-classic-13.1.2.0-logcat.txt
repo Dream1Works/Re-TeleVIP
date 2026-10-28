@@ -1,0 +1,473 @@
+--------- beginning of kernel
+11-13 19:25:27.586   156   156 W logd    : Skipping entries from slow reader, pid 4294, fd 16, from LogBuffer::Prune()
+11-13 19:25:27.586   156   156 W logd    : Skipping entries from slow reader, pid 447, fd 14, from LogBuffer::Prune()
+11-13 19:25:27.593  4651  4651 I binder  : undelivered transaction 461665, process died.
+--------- beginning of system
+11-13 19:25:27.591  4382  4655 V ActivityManager: Got obituary of 5464:org.forkgram.classic
+--------- beginning of main
+11-13 19:25:27.591  4382  4395 I ImeTracker: org.forkgram.classic:2f4a596: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+11-13 19:25:27.592  4382  4395 I ImeTracker: org.forkgram.classic:2f4a596: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-13 19:25:27.592  4382  7353 I MediaSessionStack: removeSession | record: org.forkgram.classic/TelegramMediaSession (userId=0)
+11-13 19:25:27.593  4382  4513 D ConnectivityService: releasing NetworkRequest [ REQUEST id=104, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10193 RequestorUid: 10193 RequestorPkg: org.forkgram.classic UnderlyingNetworks: Null] ] (release request)
+11-13 19:25:27.593  4382  4571 I WindowManager: WIN DEATH: Window{cc9ac9c u0 org.forkgram.classic/org.telegram.ui.LaunchActivity}
+11-13 19:25:27.593  4382  4571 W InputManager-JNI: Input channel object 'cc9ac9c org.forkgram.classic/org.telegram.ui.LaunchActivity (client)' was disposed without first being removed with the input manager!
+11-13 19:25:27.595  4284  4284 I Zygote  : Process 5464 exited due to signal 9 (Killed)
+11-13 19:25:27.600  4382  7333 D ActivityManager: sync unfroze 7255 com.android.chrome for 4
+11-13 19:25:27.600  4382  7333 D ActivityManager: sync unfroze 7720 com.android.chrome:privileged_process0 for 4
+11-13 19:25:27.604  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:27.605 10606 10606 I PIP_DEBUG: [Activity] onResume
+11-13 19:25:27.605 10606 10645 D SessionLifecycleClient: Sending lifecycle 1 to service
+11-13 19:25:27.605  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:27.606 10606 10790 D SessionLifecycleService: Activity foregrounding at 260146.
+11-13 19:25:27.618  4754  5041 D BtGatt.ScanManager: uid 10128 isForeground true scanMode 1
+11-13 19:25:27.618  4754  5041 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+11-13 19:25:27.620  4382  7353 W ProcessStats: Tracking association SourceState{ee004fc com.google.android.gms/10128 BTop #4867} whose proc state 2 is better than process ProcessState{b345ecc com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 4 (43 skipped)
+11-13 19:25:27.623 10606 10679 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-13 19:25:27.625  5646  5646 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-13 19:25:27.625  5646  5646 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-13 19:25:27.625 10606 10793 D EGL_emulation: app_time_stats: avg=16.52ms min=13.74ms max=19.74ms count=61
+11-13 19:25:27.625  4382  7333 W ActivityTaskManager: callingPackage for (uid=2000, pid=11005) has no WPC
+11-13 19:25:27.635  4580  4580 I ImeTracker: com.android.systemui:bc15ba56: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:27.635  4580  4580 I ImeTracker: com.android.systemui:bc15ba56: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:27.636  4580  4580 I ImeTracker: com.android.systemui:c0b3b0f1: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:27.637  4580  4580 I ImeTracker: com.android.systemui:c0b3b0f1: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:27.637  4580  4580 I ImeTracker: com.android.systemui:dd90a46d: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:27.637  4580  4580 I ImeTracker: com.android.systemui:dd90a46d: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:27.638  4580  4580 I ImeTracker: com.android.systemui:a3825271: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:27.638  4580  4580 I ImeTracker: com.android.systemui:a3825271: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:27.639  4580  4580 I ImeTracker: com.android.systemui:2a5536a5: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:27.639  4580  4580 I ImeTracker: com.android.systemui:2a5536a5: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:27.642  4382  7333 I ActivityTaskManager: Add Task{dd665d1 #425 type=standard A=10193:org.forkgram.classic} to hidden list because adding Task{722eaa3 #426 type=standard A=10193:org.forkgram.classic}
+11-13 19:25:27.642  4580  4650 D SplashScreenView: Build android.window.SplashScreenView{2a43096 V.E...... ......ID 0,0-0,0}
+11-13 19:25:27.642  4580  4650 D SplashScreenView: Icon: view: null drawable: null size: 0
+11-13 19:25:27.642  4580  4650 D SplashScreenView: Branding: view: android.view.View{ba9417 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+11-13 19:25:27.644  4382  7333 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.forkgram.classic/org.telegram.ui.LaunchActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+11-13 19:25:27.644  4382  4402 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10193; state: DISABLED
+11-13 19:25:27.644  4382  4402 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10193; state: DISABLED
+11-13 19:25:27.644  4382  4402 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10193; state: DISABLED
+11-13 19:25:27.644  4382  4402 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10193; state: ENABLED
+11-13 19:25:27.645  4382  4414 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10193; state: ENABLED
+11-13 19:25:27.649 10606 10679 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-13 19:25:27.653  4754  4754 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 7
+11-13 19:25:27.654  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+11-13 19:25:27.656  4580  4675 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-13 19:25:27.658  4754  4754 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+11-13 19:25:27.658  4754  4754 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=29229, actions=2616839, custom actions=[], active item id=-1, error=null}
+11-13 19:25:27.658  4754  4754 D AvrcpTargetJni: sendMediaUpdateNative
+11-13 19:25:27.659  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:25:27.660  4754  4754 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=0 :  queue=0
+11-13 19:25:27.660  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: momo.gram
+11-13 19:25:27.660  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: xyz.nextalone.nagram
+11-13 19:25:27.660  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:25:27.660  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: org.telegram.messenger.web
+11-13 19:25:27.660  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: nu.gpu.nagram
+11-13 19:25:27.660  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: org.telegram.messenger
+11-13 19:25:27.661  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: uz.unnarsx.cherrygram
+11-13 19:25:27.661  4754  4754 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 7
+11-13 19:25:27.661  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+11-13 19:25:27.662  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:25:27.662  4754  4754 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+11-13 19:25:27.662  4754  4754 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=29229, actions=2616839, custom actions=[], active item id=-1, error=null}
+11-13 19:25:27.662  4754  4754 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+11-13 19:25:27.662  4754  4754 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+11-13 19:25:27.663  4754  4754 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+11-13 19:25:27.663  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: momo.gram
+11-13 19:25:27.663  4284  4284 D Zygote  : Forked child process 11010
+11-13 19:25:27.664  4382  4414 I ActivityManager: Start proc 11010:org.forkgram.classic/u0a193 for next-top-activity {org.forkgram.classic/org.telegram.ui.LaunchActivity}
+11-13 19:25:27.664  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: xyz.nextalone.nagram
+11-13 19:25:27.664  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: org.telegram.messenger.web
+11-13 19:25:27.664  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: nu.gpu.nagram
+11-13 19:25:27.664  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: org.telegram.messenger
+11-13 19:25:27.664  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:25:27.664  4754  4754 D MediaPlayerList: onActiveSessionsChanged: controller: uz.unnarsx.cherrygram
+11-13 19:25:27.666  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:25:27.686 10606 10606 I PIP_DEBUG: [Activity] onPictureInPictureRequested
+11-13 19:25:27.686 10606 10606 I PIP_DEBUG: [Activity] onUserLeaveHint
+11-13 19:25:27.687 10606 10606 I PIP_DEBUG: [Activity] onPause
+11-13 19:25:27.688 10606 10659 D SessionLifecycleClient: Sending lifecycle 2 to service
+11-13 19:25:27.688 10606 10790 D SessionLifecycleService: Activity backgrounding at 260229
+11-13 19:25:27.688 11010 11010 I orkgram.classic: Using CollectorTypeCC GC.
+11-13 19:25:27.694 11010 11010 E orkgram.classic: Not starting debugger since process cannot load the jdwp agent.
+11-13 19:25:27.698  4382  7276 D VectorZygiskBridge: onTransact: action=GET_BINDER, callerUid=10193
+11-13 19:25:27.705 11010 11010 W orkgram.classic: Core platform API violation: Ljava/lang/Class;->accessFlags:I from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:25:27.705 11010 11010 W orkgram.classic: Core platform API violation: Ljava/lang/reflect/Executable;->artMethod:J from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:25:27.705 11010 11010 W orkgram.classic: Core platform API violation: Ljava/lang/reflect/Executable;->accessFlags:I from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:25:27.712 11010 11010 W orkgram.classic: Core platform API violation: Ldalvik/system/BaseDexClassLoader;->pathList:Ldalvik/system/DexPathList; from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:25:27.712 11010 11010 W orkgram.classic: Core platform API violation: Ldalvik/system/DexPathList;->dexElements:[Ldalvik/system/DexPathList$Element; from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:25:27.712 11010 11010 W orkgram.classic: Core platform API violation: Ldalvik/system/DexPathList$Element;->dexFile:Ldalvik/system/DexFile; from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:25:27.712 11010 11010 W orkgram.classic: Core platform API violation: Ldalvik/system/DexFile;->mCookie:Ljava/lang/Object; from Lcom/android/internal/os/Zygote; using JNI
+11-13 19:25:27.718 11010 11010 W BpBinder: Linking to death on org.matrix.vector.ipc.IFrameworkService but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-13 19:25:27.719 11010 11010 V VectorDeopter: Skipping deopt for android.app.Instrumentation#newApplication: android.app.Instrumentation.newApplication [class java.lang.ClassLoader, class android.content.Context]
+11-13 19:25:27.720 11010 11010 V Vector  : Loading Vector/Xposed for org.forkgram.classic (UID: 10193)
+11-13 19:25:27.743  4382  4450 D CompatibilityChangeReporter: Compat change id reported: 265195908; UID 10193; state: ENABLED
+11-13 19:25:27.749  4382  4399 V WindowManager: Sent Transition #8 createdAt=11-13 19:25:27.519 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=425 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=org.forkgram.classic/org.telegram.ui.LaunchActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{org.forkgram.classic/org.telegram.ui.LaunchActivity} numActivities=0 lastActiveTime=226352 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ce8a71a Task{dd665d1 #425 type=standard A=10193:org.forkgram.classic}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-13 19:25:27.749  4382  4399 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-13 19:25:27.749  4382  4399 V WindowManager:     info={id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6eef10b Task{722eaa3 #426 type=standard A=10193:org.forkgram.classic}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=426)/@0x3ab5285 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{ce8a71a Task{dd665d1 #425 type=standard A=10193:org.forkgram.classic}}} m=CLOSE f=NONE leash=Surface(name=Task=425)/@0xda1603c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-13 19:25:27.749  4382  4403 W WindowManager: Failed to deliver inset control state change to w=Window{cc9ac9c u0 org.forkgram.classic/org.telegram.ui.LaunchActivity EXITING}
+11-13 19:25:27.749  4382  4403 W WindowManager: android.os.DeadObjectException
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:479)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:3802)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$3(InsetsStateController.java:343)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.InsetsStateController.$r8$lambda$8yykPRG1GyNq_J17QvL9d5xANMc(InsetsStateController.java:0)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:294)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacementNoTrace(RootWindowContainer.java:811)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacement(RootWindowContainer.java:756)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop(WindowSurfacePlacer.java:177)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:126)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:115)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer$Traverser.run(WindowSurfacePlacer.java:57)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at android.os.Handler.handleCallback(Handler.java:958)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at android.os.Looper.loopOnce(Looper.java:205)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at android.os.Looper.loop(Looper.java:294)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+11-13 19:25:27.749  4382  4403 W WindowManager: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+11-13 19:25:27.750  4580  4628 V WindowManagerShell: onTransitionReady android.os.BinderProxy@4071539: {id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@2632e93} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=426)/@0x45e1064 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@51dced0} m=CLOSE f=NONE leash=Surface(name=Task=425)/@0x663a2cd sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-13 19:25:27.750  4580  4628 V WindowManagerShell: Playing animation for (#8)android.os.BinderProxy@4071539@0
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@ddae9a1
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@ceab7c6
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@d12c387
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@9fa92b4
+11-13 19:25:27.750  4580  4628 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@39b7edd
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@5ca8a52
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@ace1123
+11-13 19:25:27.750  4580  4628 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@2632e93} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=426)/@0x45e1064 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@51dced0} m=CLOSE f=NONE leash=Surface(name=Task=425)/@0x663a2cd sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7082620, appThread = android.app.IApplicationThread$Stub$Proxy@6d62bd9, debugName = LauncherToDream }}
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@d62f99e, appThread = android.app.IApplicationThread$Stub$Proxy@9669c7f, debugName = QuickstepLaunchHome }}
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  Delegate animation for #8 to null
+11-13 19:25:27.750  4580  4628 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@d99844c
+11-13 19:25:27.750  4580  4628 V WindowManagerShell: start default transition animation, info = {id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@2632e93} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=426)/@0x45e1064 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@51dced0} m=CLOSE f=NONE leash=Surface(name=Task=425)/@0x663a2cd sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-13 19:25:27.752  4580  4628 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@48820ef animAttr=0xb type=CLOSE isEntrance=false
+11-13 19:25:27.753  4580  4628 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@8bf5e85 animAttr=0xa type=CLOSE isEntrance=true
+11-13 19:25:27.753  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:27.754  4580  4628 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@d99844c
+11-13 19:25:27.758  4580  4675 D EGL_emulation: app_time_stats: avg=27701.08ms min=27701.08ms max=27701.08ms count=1
+11-13 19:25:27.758  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:27.759 11010 11010 D VectorModuleManager: Loading module io.github.re_televip.televip
+11-13 19:25:27.767  5271  5636 I AssistantForeground: (REDACTED) Get launcher package: %s
+11-13 19:25:27.777  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:27.777  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:27.778  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:27.802 11010 11010 W orkgram.classic: Unsupported class loader
+11-13 19:25:27.807 11010 11010 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-13 19:25:27.808 11010 11010 D VectorModuleManager: Loaded module io.github.re_televip.televip successfully.
+11-13 19:25:27.809 11010 11010 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10193; state: ENABLED
+11-13 19:25:27.809 11010 11010 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10193; state: ENABLED
+11-13 19:25:27.811  4382  7276 D CompatibilityChangeReporter: Compat change id reported: 170503758; UID 10193; state: ENABLED
+11-13 19:25:27.823 11010 11010 D nativeloader: Configuring clns-6 for other apk /data/app/~~FB-V94R5uJ19lk9sYB18uw==/org.forkgram.classic-r1mpAq3ukHOS_r5IZme09w==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~FB-V94R5uJ19lk9sYB18uw==/org.forkgram.classic-r1mpAq3ukHOS_r5IZme09w==/lib/arm64:/data/app/~~FB-V94R5uJ19lk9sYB18uw==/org.forkgram.classic-r1mpAq3ukHOS_r5IZme09w==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/org.forkgram.classic
+11-13 19:25:27.826 11010 11010 D VectorLifecycle: dispatchPackageReady g1@76cc85d
+11-13 19:25:27.828 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic attached to org.forkgram.classic | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~EbpFyE1hScWqZF75X61Cbg==/io.github.re_televip.televip-CHXnz155LJD-SU8H06qV5w==/base.apk
+11-13 19:25:27.838 11010 11010 V GraphicsEnvironment: Currently set values for:
+11-13 19:25:27.838 11010 11010 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+11-13 19:25:27.838 11010 11010 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+11-13 19:25:27.839 11010 11010 V GraphicsEnvironment: ANGLE GameManagerService for org.forkgram.classic: false
+11-13 19:25:27.839 11010 11010 V GraphicsEnvironment: org.forkgram.classic is not listed in per-application setting
+11-13 19:25:27.839 11010 11010 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-13 19:25:27.889  4382  7276 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10193. pid: 11010
+11-13 19:25:27.898 11010 11036 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+11-13 19:25:27.899 11010 11036 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+11-13 19:25:27.902 11010 11036 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+11-13 19:25:27.920 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic client ForkgramClassic is 13.1.2.0 (723908), checked build is 12.10.8.0 (709208) - names are being resolved from the running APK
+11-13 19:25:28.271  4580  4628 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#8)android.os.BinderProxy@4071539@0
+11-13 19:25:28.272  4382  4399 V WindowManager: Finish Transition #8: created at 11-13 19:25:27.519 collect-started=0.031ms request-sent=0.1ms started=4.453ms ready=219.931ms sent=228.923ms finished=752.88ms
+11-13 19:25:28.274  4382  7353 W WindowManager: Exception thrown during dispatchAppVisibility Window{cc9ac9c u0 org.forkgram.classic/org.telegram.ui.LaunchActivity EXITING}
+11-13 19:25:28.274  4382  7353 W WindowManager: android.os.DeadObjectException
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at android.view.IWindow$Stub$Proxy.dispatchAppVisibility(IWindow.java:546)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.WindowState.sendAppVisibilityToClients(WindowState.java:3271)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.WindowContainer.sendAppVisibilityToClients(WindowContainer.java:1221)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.WindowToken.setClientVisible(WindowToken.java:409)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.ActivityRecord.setClientVisible(ActivityRecord.java:6946)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.ActivityRecord.postApplyAnimation(ActivityRecord.java:5637)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.ActivityRecord.commitVisibility(ActivityRecord.java:5580)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.Transition.finishTransition(Transition.java:1151)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:868)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:396)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:286)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:181)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+11-13 19:25:28.274  4382  7353 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+11-13 19:25:28.274  4382  7353 I Process : Sending signal. PID: 5464 SIG: 9
+11-13 19:25:28.278  4382  7353 W WindowManager: Failed to deliver inset control state change to w=Window{cc9ac9c u0 org.forkgram.classic/org.telegram.ui.LaunchActivity EXITING}
+11-13 19:25:28.278  4382  7353 W WindowManager: android.os.DeadObjectException
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:479)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:3802)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$3(InsetsStateController.java:343)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.InsetsStateController.$r8$lambda$8yykPRG1GyNq_J17QvL9d5xANMc(InsetsStateController.java:0)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:294)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacementNoTrace(RootWindowContainer.java:811)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacement(RootWindowContainer.java:756)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop(WindowSurfacePlacer.java:177)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:126)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:115)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowState.setupWindowForRemoveOnExit(WindowState.java:2538)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowState.removeIfPossible(WindowState.java:2498)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowToken.removeAllWindowsIfPossible(WindowToken.java:249)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.ActivityRecord.removeIfPossible(ActivityRecord.java:4259)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.ActivityRecord.handleCompleteDeferredRemoval(ActivityRecord.java:4266)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.TaskFragment.handleCompleteDeferredRemoval(TaskFragment.java:2844)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.DisplayContent.handleCompleteDeferredRemoval(DisplayContent.java:3382)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.Transition.finishTransition(Transition.java:1322)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:868)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:396)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:286)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:181)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+11-13 19:25:28.278  4382  7353 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+11-13 19:25:28.279  4382  4402 W ActivityManager: setHasOverlayUi called on unknown pid: 5464
+11-13 19:25:28.280  4580  4628 V WindowManagerShell: Track 0 became idle
+11-13 19:25:28.280  4580  4628 V WindowManagerShell: All active transition animations finished
+11-13 19:25:28.301  4282  4282 E BpTransactionCompletedListener: Failed to transact (-32)
+11-13 19:25:28.342 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic obfuscation: build 723908, resolved 484 symbols from the APK in 421 ms - 328 by real name, 156 by fingerprint, 4 refused as ambiguous, 10 not found
+11-13 19:25:28.379  4382  7353 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 10193; state: ENABLED
+11-13 19:25:28.397 11010 11055 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.forkgram.classic/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.forkgram.classic/files/Telegram/Telegram Images/000000000_999999.f
+11-13 19:25:28.412 11010 11055 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.forkgram.classic/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.forkgram.classic/files/Telegram/Telegram Video/000000000_999999.f
+11-13 19:25:28.421 11010 11055 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.forkgram.classic/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.forkgram.classic/files/Telegram/Telegram Audio/000000000_999999.f
+11-13 19:25:28.423 11010 11055 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.forkgram.classic/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.forkgram.classic/files/Telegram/Telegram Documents/000000000_999999.f
+11-13 19:25:28.424 11010 11055 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.forkgram.classic/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.forkgram.classic/files/Telegram/Telegram Files/000000000_999999.f
+11-13 19:25:28.427 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic RecyclerView layout crash guard installed on org.telegram.ui.Components.RecyclerListView (org.telegram.ui.Components.sb1)
+11-13 19:25:28.429  4382  7353 D ConnectivityService: requestNetwork for uid/pid:10193/11010 activeRequest: null callbackRequest: 193 [NetworkRequest [ REQUEST id=194, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10193 RequestorUid: 10193 RequestorPkg: org.forkgram.classic UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+11-13 19:25:28.430 11010 11055 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.forkgram.classic/cache/000000000_999999_temp.f to /storage/emulated/0/Android/data/org.forkgram.classic/files/Telegram/Telegram Stories/000000000_999999.f
+11-13 19:25:28.431  4382  4506 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=194, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10193 RequestorUid: 10193 RequestorPkg: org.forkgram.classic UnderlyingNetworks: Null] ]
+11-13 19:25:28.431  4382  4506 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=194, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10193 RequestorUid: 10193 RequestorPkg: org.forkgram.classic UnderlyingNetworks: Null] ]
+11-13 19:25:28.431  4382  4506 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=194, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10193 RequestorUid: 10193 RequestorPkg: org.forkgram.classic UnderlyingNetworks: Null] ]
+11-13 19:25:28.431  4382  4506 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=194, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10193 RequestorUid: 10193 RequestorPkg: org.forkgram.classic UnderlyingNetworks: Null] ]
+11-13 19:25:28.431  4382  4513 D ConnectivityService: NetReassign [194 : null → 101] [c 0] [a 1] [i 1]
+11-13 19:25:28.432 11010 11055 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.forkgram.classic/cache/000000000_999999_temp.f to /storage/emulated/0/Android/media/org.forkgram.classic/Telegram/Telegram Images/000000000_999999.f
+11-13 19:25:28.437  5282  5693 W MediaProvider: isAppCloneUserPair for user 0: false
+11-13 19:25:28.442  5282  6382 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to org.forkgram.classic
+11-13 19:25:28.445 11010 11055 V ActivityThread: Recovering failed rename /storage/emulated/0/Android/data/org.forkgram.classic/cache/000000000_999999_temp.f to /storage/emulated/0/Android/media/org.forkgram.classic/Telegram/Telegram Video/000000000_999999.f
+11-13 19:25:28.447  5282  6382 W MediaProvider: isAppCloneUserPair for user 0: false
+11-13 19:25:28.455  5282  5684 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to org.forkgram.classic
+11-13 19:25:28.465  5136 11064 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 261 [CONTEXT service_id=218 ]
+11-13 19:25:28.475  5136 11065 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 261 [CONTEXT service_id=218 ]
+11-13 19:25:28.489 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic liquid glass: watching power saving's switches (org.telegram.messenger.LiteMode#getValue)
+11-13 19:25:28.489 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic chat glass: clarity follows its slider (z9.b#T)
+11-13 19:25:28.490 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic chat glass: blur follows its slider (x9.e$a#e, 2)
+11-13 19:25:28.490 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic chat glass: sharp wallpaper follows its switch (ea.g#f)
+11-13 19:25:28.505 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic update compatibility check: 4 update taps watched
+11-13 19:25:28.506 11010 11010 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic hook health: 32 resolved, 0 drifted, 0 missing, 0 not in this build (fallback in use)
+11-13 19:25:28.507  4281 11067 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10193 0}
+11-13 19:25:28.508  4281 11068 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 19:25:28.508  4281 11068 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb400006ee72da850
+11-13 19:25:28.508  4281 11068 I resolv  : doQuery: rcode=0, ancount=4, return value=155
+11-13 19:25:28.508  4281 11069 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 19:25:28.508  4281 11069 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb400006ed72e9850
+11-13 19:25:28.508  4281 11069 I resolv  : doQuery: rcode=0, ancount=4, return value=107
+11-13 19:25:28.510 11010 11066 D TrafficStats: tagSocket(282) with statsTag=0xffffffff, statsUid=-1
+11-13 19:25:28.527 11010 11041 D CompatibilityChangeReporter: Compat change id reported: 147600208; UID 10193; state: ENABLED
+11-13 19:25:28.528  4382  7353 D CompatibilityChangeReporter: Compat change id reported: 157233955; UID 10193; state: ENABLED
+11-13 19:25:28.559 11010 11010 W orkgram.classic: Accessing hidden field Lcom/android/internal/R$styleable;->View:[I (max-target-q, reflection, denied)
+11-13 19:25:28.605 11010 11010 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10193; state: ENABLED
+11-13 19:25:28.612 11010 11010 W orkgram.classic: Accessing hidden field Landroid/view/View;->mScrollY:I (max-target-p, reflection, denied)
+11-13 19:25:28.612 11010 11010 W orkgram.classic: Accessing hidden field Landroid/widget/Editor;->mShowCursor:J (max-target-p, reflection, denied)
+11-13 19:25:28.625 10606 10793 D EGL_emulation: app_time_stats: avg=16.40ms min=14.79ms max=19.08ms count=61
+11-13 19:25:28.631 11010 11010 D CompatibilityChangeReporter: Compat change id reported: 149924527; UID 10193; state: ENABLED
+11-13 19:25:28.631 11010 11010 D CompatibilityChangeReporter: Compat change id reported: 132649864; UID 10193; state: DISABLED
+11-13 19:25:28.670 11010 11010 I PIP_DEBUG: [Activity] onStart
+11-13 19:25:28.673 11010 11010 I PIP_DEBUG: [Activity] onResume
+11-13 19:25:28.676 11010 11010 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10193; state: DISABLED
+11-13 19:25:28.677 11010 11010 W OpenGLRenderer: Unknown dataspace 0
+11-13 19:25:28.680 11010 11010 I Choreographer: Skipped 49 frames!  The application may be doing too much work on its main thread.
+11-13 19:25:28.681  4382  7353 D CoreBackPreview: Window{5fe769 u0 org.forkgram.classic/org.telegram.ui.LaunchActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@708e11c, mPriority=-1, mIsAnimationCallback=false}
+11-13 19:25:28.681  4382  7276 D CoreBackPreview: Window{5fe769 u0 org.forkgram.classic/org.telegram.ui.LaunchActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b069125, mPriority=0, mIsAnimationCallback=true}
+11-13 19:25:28.699 11010 11034 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-13 19:25:28.699 11010 11034 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-13 19:25:28.706 10606 10679 D EGL_emulation: app_time_stats: avg=2.23ms min=1.02ms max=18.56ms count=63
+11-13 19:25:28.709   161   161 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-13 19:25:28.709 11010 11034 I Gralloc4: mapper 4.x is not supported
+11-13 19:25:28.712   160   160 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-13 19:25:28.714 11010 11034 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-13 19:25:28.810 11010 11010 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10193; state: ENABLED
+11-13 19:25:28.810 11010 11010 D TFOSS   : Starting push service...
+11-13 19:25:28.811  4382  6155 I ActivityManager: Background started FGS: Allowed [callingPackage: org.forkgram.classic; callingUid: 10193; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=org.forkgram.classic/org.telegram.messenger.NotificationsService }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+11-13 19:25:28.815  4382  4399 I ActivityTaskManager: Displayed org.forkgram.classic/org.telegram.ui.LaunchActivity for user 0: +1s186ms
+11-13 19:25:28.820 11010 11025 I OpenGLRenderer: Davey! duration=966ms; Flags=1, FrameTimelineVsyncId=206396, IntendedVsync=260391897759, Vsync=261208564393, InputEventId=0, HandleInputStart=261222310540, AnimationStart=261222310957, PerformTraversalsStart=261222489832, DrawStart=261255916998, FrameDeadline=260408564425, FrameInterval=261222046082, FrameStartTime=16666666, SyncQueued=261259684540, SyncStart=261260316832, IssueDrawCommandsStart=261261821665, SwapBuffers=261335337832, FrameCompleted=261359093873, DequeueBufferDuration=5333, QueueBufferDuration=307208, GpuCompleted=261359093873, SwapBuffersCompleted=261349450832, DisplayPresentTime=60641210202026204, CommandSubmissionCompleted=261335337832, 
+11-13 19:25:28.828  4580  4675 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-13 19:25:28.844  4580  4675 D EGL_emulation: app_time_stats: avg=56.54ms min=1.42ms max=840.36ms count=16
+11-13 19:25:28.860 11010 11098 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-13 19:25:28.861 11010 11098 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-13 19:25:28.896  4382  4396 D CompatibilityChangeReporter: Compat change id reported: 170668199; UID 10193; state: ENABLED
+11-13 19:25:28.899  4382  7353 D CompatibilityChangeReporter: Compat change id reported: 214016041; UID 10193; state: ENABLED
+11-13 19:25:28.899  4382  7353 I ImeTracker: org.forkgram.classic:248749a0: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-13 19:25:28.899  4382  7353 I ImeTracker: org.forkgram.classic:248749a0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-13 19:25:28.909  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+11-13 19:25:28.912  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+11-13 19:25:28.912  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=org.forkgram.classic fieldId=0 fieldName=null extras=null}, false)
+11-13 19:25:28.912  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+11-13 19:25:28.912  5164  5164 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+11-13 19:25:28.920 11010 11066 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic suspend updates: weekly client check list fetched
+11-13 19:25:28.947 11010 11040 W Forkgram Classic: Failed to resolve update channel, falling back to GitHub
+11-13 19:25:28.949  4281 11103 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10193 0}
+11-13 19:25:28.950  4281 11105 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 19:25:28.950  4281 11105 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb400006f472db4d0
+11-13 19:25:28.950  4281 11105 I resolv  : doQuery: rcode=0, ancount=1, return value=48
+11-13 19:25:28.950  4281 11104 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 19:25:28.950  4281 11104 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb400006ed72e9a90
+11-13 19:25:28.950  4281 11104 I resolv  : doQuery: rcode=0, ancount=0, return value=97
+11-13 19:25:28.958 11010 11102 D TrafficStats: tagSocket(340) with statsTag=0xffffffff, statsUid=-1
+11-13 19:25:29.011 11010 11018 I orkgram.classic: JIT allocated 51KB for compiled code of void org.telegram.ui.Cells.x2.onDraw(android.graphics.Canvas)
+11-13 19:25:29.011 11010 11018 I orkgram.classic: Compiler allocated 6358KB to compile void org.telegram.ui.Cells.x2.onDraw(android.graphics.Canvas)
+11-13 19:25:29.093  4382  6155 W InputManager-JNI: Input channel object '80e24b8 Splash Screen org.forkgram.classic (client)' was disposed without first being removed with the input manager!
+11-13 19:25:29.099 11010 11010 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10193; state: ENABLED
+11-13 19:25:29.106 11010 11058 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:25:29.112  4382  7353 D CoreBackPreview: Window{c0976be u0 org.forkgram.classic/org.telegram.ui.LaunchActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3f62d58, mPriority=-1, mIsAnimationCallback=false}
+11-13 19:25:29.123 10606 10606 I PIP_DEBUG: [Activity] onStop
+11-13 19:25:29.129 11010 11034 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-13 19:25:29.130  4382  6155 I ActivityManager: PendingStartActivityUids startActivity to updateOomAdj delay:1499ms, uid:10194
+11-13 19:25:29.138  4754  5041 D BtGatt.ScanManager: uid 10128 isForeground true scanMode 1
+11-13 19:25:29.138  4754  5041 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+11-13 19:25:29.155  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:25:29.156  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {14ea77cd-244f-43e2-8e84-1d6736a566fa}
+11-13 19:25:29.161  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {14ea77cd-244f-43e2-8e84-1d6736a566fa}
+11-13 19:25:29.163 11010 11058 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:25:29.190  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:25:29.191  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {4747723a-5198-4671-bb92-3802b33ea2a4}
+11-13 19:25:29.192 11010 11102 W Forkgram Classic: HTTP error 404
+11-13 19:25:29.198 11010 11058 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:25:29.204  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {4747723a-5198-4671-bb92-3802b33ea2a4}
+11-13 19:25:29.209  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:25:29.209  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:25:29.221 11010 11010 W Forkgram Classic: Connection error.
+11-13 19:25:29.240  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:25:29.241  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {5cce2554-0df8-488b-89fc-9763da438752}
+11-13 19:25:29.249  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {5cce2554-0df8-488b-89fc-9763da438752}
+11-13 19:25:29.250 11010 11058 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:25:29.293  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:25:29.295  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {89e9e780-33af-459f-b6da-14e1b6720951}
+11-13 19:25:29.295  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {86d5fb2a-a507-4654-a40a-b032d4ddb9e4}
+11-13 19:25:29.303 11010 11058 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:25:29.322  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:25:29.323  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {d86e665d-f344-4ba1-bd44-a1befa22a595}
+11-13 19:25:29.323  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:25:29.324  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {7fb16f73-9b07-4ccc-bcdd-1dcd249dd8c6}
+11-13 19:25:29.331 11010 11058 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:25:29.345  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:25:29.347  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:25:29.348  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {09939c63-58b3-44bd-93cb-75729d8fc73c}
+11-13 19:25:29.351  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {09939c63-58b3-44bd-93cb-75729d8fc73c}
+11-13 19:25:29.354  4382  4382 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+11-13 19:25:29.358 11010 11058 W Notification: Bubbles work best with icons of TYPE_URI or TYPE_URI_ADAPTIVE_BITMAP. In the future, using an icon of this type will be required.
+11-13 19:25:29.358  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:25:29.358  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:25:29.364  4382  4412 W NotificationHistory: Attempted to remove conversation for locked/gone/disabled user 0
+11-13 19:25:29.365  5261  6112 D androidtc: Initializing SystemTextClassifier, type = System
+11-13 19:25:29.366  5261  5261 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {56d36e37-8850-415b-90e4-b37e444455c4}
+11-13 19:25:29.373  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:29.373  5261  5261 I AiAiTextClassifier: onDestroyTextClassificationSession = TextClassificationSessionId {56d36e37-8850-415b-90e4-b37e444455c4}
+11-13 19:25:29.380 11010 11018 I orkgram.classic: JIT allocated 53KB for compiled code of void org.telegram.messenger.NotificationsController.showExtraNotifications(w.l$e, java.lang.String, long, long, java.lang.String, long[], int, android.net.Uri, int, boolean, boolean, boolean, int)
+11-13 19:25:29.380 11010 11018 I orkgram.classic: Compiler allocated 9319KB to compile void org.telegram.messenger.NotificationsController.showExtraNotifications(w.l$e, java.lang.String, long, long, java.lang.String, long[], int, android.net.Uri, int, boolean, boolean, boolean, int)
+11-13 19:25:29.391  4382  4382 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+11-13 19:25:29.392  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:25:29.392  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:25:29.422  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:29.439  4382  4382 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+11-13 19:25:29.440  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:25:29.440  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:25:29.469  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:29.485  4382  4382 W InputManager-JNI: Input channel object 'e62821a Toast (client)' was disposed without first being removed with the input manager!
+11-13 19:25:29.494  4382  4382 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+11-13 19:25:29.496  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:25:29.496  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:25:29.506  4580  4675 D EGL_emulation: app_time_stats: avg=3813.86ms min=0.77ms max=144531.02ms count=38
+11-13 19:25:29.524  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:29.524  4382  4382 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+11-13 19:25:29.526  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:25:29.526  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:25:29.547  4382  4382 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+11-13 19:25:29.549  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:25:29.549  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:25:29.554  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:29.565  4382  4382 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+11-13 19:25:29.569  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:25:29.569  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:25:29.572  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:29.590  4580  4662 D PeopleSpaceWidgetMgr: No app widget ids returned
+11-13 19:25:29.639 10606 10793 D EGL_emulation: app_time_stats: avg=16.34ms min=13.92ms max=18.94ms count=62
+11-13 19:25:29.690 10606 10646 I FA      : Application backgrounded at: timestamp_millis: 1794587127688
+11-13 19:25:29.784 11010 11019 W orkgram.classic: Cleared Reference was only reachable from finalizer (only reported once)
+11-13 19:25:29.927  4580  4675 D EGL_emulation: app_time_stats: avg=60.14ms min=9.89ms max=281.73ms count=18
+11-13 19:25:29.954  4580  4580 I ImeTracker: com.android.systemui:62a60b56: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:29.954  4580  4580 I ImeTracker: com.android.systemui:62a60b56: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:29.959  4580  4580 I ImeTracker: com.android.systemui:7820349a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:29.959  4580  4580 I ImeTracker: com.android.systemui:7820349a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:29.960  4580  4580 I ImeTracker: com.android.systemui:cbe2789f: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:29.960  4580  4580 I ImeTracker: com.android.systemui:cbe2789f: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:29.962  4580  4580 I ImeTracker: com.android.systemui:4a870de7: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:29.963  4580  4580 I ImeTracker: com.android.systemui:4a870de7: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:29.964  4580  4580 I ImeTracker: com.android.systemui:1a342873: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:29.964  4580  4580 I ImeTracker: com.android.systemui:1a342873: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:29.965  4580  4580 I ImeTracker: com.android.systemui:cd02a4eb: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:29.965  4580  4580 I ImeTracker: com.android.systemui:cd02a4eb: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:29.966  4580  4580 I ImeTracker: com.android.systemui:3b94198c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+11-13 19:25:29.966  4580  4580 I ImeTracker: com.android.systemui:3b94198c: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+11-13 19:25:30.169 11010 11034 D EGL_emulation: app_time_stats: avg=16.30ms min=9.46ms max=23.79ms count=62
+11-13 19:25:30.521  4580  4675 D EGL_emulation: app_time_stats: avg=12.60ms min=0.63ms max=98.44ms count=54
+11-13 19:25:30.649 10606 10793 D EGL_emulation: app_time_stats: avg=16.29ms min=15.02ms max=17.30ms count=62
+11-13 19:25:31.099 11010 11034 D EGL_emulation: app_time_stats: avg=101.94ms min=7.25ms max=1594.61ms count=22
+11-13 19:25:31.517  4382  4458 D ActivityManager: freezing 10074 tw.nekomimi.nekogram
+11-13 19:25:31.519  4382  4458 D ActivityManager: freezing 10249 tw.nekomimi.nekogram:widgets:org.telegram.utils.twidget.WidgetEngineService
+11-13 19:25:31.519  4382  4458 D ActivityManager: freezing 5251 com.google.process.gservices
+11-13 19:25:31.527  4382  5319 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-13 19:25:31.662 10606 10793 D EGL_emulation: app_time_stats: avg=16.59ms min=15.59ms max=17.50ms count=61
+11-13 19:25:31.865  4382  4458 D ActivityManager: freezing 5576 uz.unnarsx.cherrygram
+11-13 19:25:31.866  4382  4458 D ActivityManager: freezing 5633 xyz.nextalone.nagram
+11-13 19:25:32.677 10606 10793 D EGL_emulation: app_time_stats: avg=16.36ms min=15.59ms max=17.31ms count=62
+11-13 19:25:33.687 10606 10793 D EGL_emulation: app_time_stats: avg=16.29ms min=15.77ms max=17.89ms count=62
+11-13 19:25:34.340 11010 11117 D ProfileInstaller: Skipping profile installation for org.forkgram.classic
+11-13 19:25:34.553  4580  4580 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-13 19:25:34.700 10606 10793 D EGL_emulation: app_time_stats: avg=16.32ms min=14.85ms max=18.08ms count=62
+11-13 19:25:35.704 10606 10793 D EGL_emulation: app_time_stats: avg=16.43ms min=15.12ms max=18.03ms count=61
+11-13 19:25:36.707 10606 10793 D EGL_emulation: app_time_stats: avg=16.43ms min=15.52ms max=17.60ms count=61
+11-13 19:25:37.604  4580  4580 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-13 19:25:37.708 10606 10793 D EGL_emulation: app_time_stats: avg=16.40ms min=15.11ms max=17.71ms count=61
+11-13 19:25:37.720  4382  4395 D OomAdjuster: Not killing cached processes
+11-13 19:25:37.720  5646  5646 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-13 19:25:38.716 10606 10793 D EGL_emulation: app_time_stats: avg=16.21ms min=14.90ms max=17.51ms count=62
+11-13 19:25:39.105  4382  4382 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+11-13 19:25:39.108  5261  5811 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+11-13 19:25:39.108  5261  5811 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+11-13 19:25:39.151  4382  4458 D ActivityManager: freezing 7255 com.android.chrome
+11-13 19:25:39.152  4382  4458 D ActivityManager: freezing 7720 com.android.chrome:privileged_process0
+11-13 19:25:39.152  4382  4458 D ActivityManager: freezing 10606 org.telegram.plus
+11-13 19:25:39.164   177 11089 I keystore2: system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+11-13 19:25:39.168  4580  4675 D EGL_emulation: app_time_stats: avg=513.39ms min=14.85ms max=8863.53ms count=18
+11-13 19:25:39.729  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=272269, downTime=272269, deviceId=-1, source=0x1002, displayId=0, eventId=-1064779841 }
+11-13 19:25:39.985  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=272526, downTime=272269, deviceId=-1, source=0x1002, displayId=0, eventId=-36159920 }
+11-13 19:25:40.605  4580  4580 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-13 19:25:41.046  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=273587, downTime=273587, deviceId=-1, source=0x1002, displayId=0, eventId=-1051923524 }
+11-13 19:25:41.304  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=273845, downTime=273587, deviceId=-1, source=0x1002, displayId=0, eventId=-363575003 }
+11-13 19:25:41.692  4382  4401 I DropBoxManagerService: add tag=system_app_strictmode isTagEnabled=true flags=0x2
+11-13 19:25:42.363  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=274903, downTime=274903, deviceId=-1, source=0x1002, displayId=0, eventId=-1017569326 }
+11-13 19:25:42.619  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=275160, downTime=274903, deviceId=-1, source=0x1002, displayId=0, eventId=-959988628 }
+11-13 19:25:43.479  4382  7276 D OomAdjuster: Not killing cached processes
+11-13 19:25:43.681  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=276222, downTime=276222, deviceId=-1, source=0x1002, displayId=0, eventId=-747421032 }
+11-13 19:25:43.935  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=276476, downTime=276222, deviceId=-1, source=0x1002, displayId=0, eventId=-683042442 }
+11-13 19:25:44.553  4580  4580 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-13 19:25:44.847  4281 11144 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10128 0}
+11-13 19:25:44.848  4281 11146 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 19:25:44.848  4281 11145 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 19:25:44.894  4281 11145 I resolv  : res_nsend: used send_dg 269 terrno: 0
+11-13 19:25:44.895  4281 11146 I resolv  : res_nsend: used send_dg 173 terrno: 0
+11-13 19:25:44.895  4281 11145 I resolv  : doQuery: rcode=0, ancount=8, return value=269
+11-13 19:25:44.895  4281 11146 I resolv  : doQuery: rcode=0, ancount=8, return value=173
+11-13 19:25:44.995  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=277536, downTime=277536, deviceId=-1, source=0x1002, displayId=0, eventId=-796635409 }
+11-13 19:25:45.252  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=277792, downTime=277536, deviceId=-1, source=0x1002, displayId=0, eventId=-964913875 }
+11-13 19:25:46.316  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=700.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=278857, downTime=278857, deviceId=-1, source=0x1002, displayId=0, eventId=-613752160 }
+11-13 19:25:46.571  4798  4798 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1800.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=279112, downTime=278857, deviceId=-1, source=0x1002, displayId=0, eventId=-391905481 }
+11-13 19:25:47.673   154   154 I logd    : logdr: UID=2000 GID=2000 PID=11159 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

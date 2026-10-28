@@ -1,0 +1,37 @@
+==== org.telegram.messenger (user 0)
+(a) full flags 0x4c220f: OK
+(c) uid=10406 processName=org.telegram.messenger sourceDir=/data/app/~~u_6f-gSySpTwQPOASRnXLA==/org.telegram.messenger-aANWyxCJYBvuNTq54B7pgQ==/base.apk exists=true
+(c) splitSourceDirs=[/data/app/~~u_6f-gSySpTwQPOASRnXLA==/org.telegram.messenger-aANWyxCJYBvuNTq54B7pgQ==/split_config.arm64_v8a.apk, /data/app/~~u_6f-gSySpTwQPOASRnXLA==/org.telegram.messenger-aANWyxCJYBvuNTq54B7pgQ==/split_config.xxhdpi.apk]
+(e) counts: activities=27 services=32 (isolated=1) receivers=26 providers=6 
+(e) processes: [org.telegram.messenger]
+(d) isPackageAvailable=true
+==== org.telegram.plus (user 0)
+(a) full flags 0x4c220f: OK
+(c) uid=10401 processName=org.telegram.plus sourceDir=/data/app/~~FtNt2ZDfs2fjIvZ6eXODVA==/org.telegram.plus-CfHR5VElXkxmN0i-ThsgYQ==/base.apk exists=true
+(c) splitSourceDirs=[/data/app/~~FtNt2ZDfs2fjIvZ6eXODVA==/org.telegram.plus-CfHR5VElXkxmN0i-ThsgYQ==/split_config.arm64_v8a.apk, /data/app/~~FtNt2ZDfs2fjIvZ6eXODVA==/org.telegram.plus-CfHR5VElXkxmN0i-ThsgYQ==/split_config.xxhdpi.apk]
+(e) counts: activities=42 services=38 (isolated=1) receivers=35 providers=10 
+(e) processes: [org.telegram.plus, org.telegram.plus:plus, org.telegram.plus:safe]
+(d) isPackageAvailable=true
+==== tw.nekomimi.nekogram (user 0)
+(a) full flags 0x4c220f: OK
+(c) uid=10398 processName=tw.nekomimi.nekogram sourceDir=/data/app/~~fVJ5b7VZ2oHkPLlelA4tyg==/tw.nekomimi.nekogram-OBRrl2p_rYQe73F41Ha5KQ==/base.apk exists=true
+(c) splitSourceDirs=[/data/app/~~fVJ5b7VZ2oHkPLlelA4tyg==/tw.nekomimi.nekogram-OBRrl2p_rYQe73F41Ha5KQ==/split_config.ar.apk, /data/app/~~fVJ5b7VZ2oHkPLlelA4tyg==/tw.nekomimi.nekogram-OBRrl2p_rYQe73F41Ha5KQ==/split_config.arm64_v8a.apk, /data/app/~~fVJ5b7VZ2oHkPLlelA4tyg==/tw.nekomimi.nekogram-OBRrl2p_rYQe73F41Ha5KQ==/split_config.en.apk, /data/app/~~fVJ5b7VZ2oHkPLlelA4tyg==/tw.nekomimi.nekogram-OBRrl2p_rYQe73F41Ha5KQ==/split_config.xxhdpi.apk]
+(e) counts: activities=31 services=31 (isolated=1) receivers=27 providers=7 
+(e) processes: [tw.nekomimi.nekogram]
+(d) isPackageAvailable=true
+==== org.telegram.messenger.web (user 0)
+(a) full flags 0x4c220f: NULL
+(b) base 0x4c2200: NULL
+(b) base|activities: NULL
+(b) base|services: NULL
+(b) base|receivers: NULL
+(b) base|providers: NULL
+(d) isPackageAvailable=false
+==== org.thunderdog.challegram (user 0)
+(a) full flags 0x4c220f: NULL
+(b) base 0x4c2200: NULL
+(b) base|activities: NULL
+(b) base|services: NULL
+(b) base|receivers: NULL
+(b) base|providers: NULL
+(d) isPackageAvailable=false

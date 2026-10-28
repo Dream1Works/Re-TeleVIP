@@ -1,0 +1,6 @@
+== tw.nekomimi.nekogram
+    versionCode=73030 minSdk=32 targetSdk=36
+    versionName=13.2.2
+== org.telegram.plus
+    versionCode=22700 minSdk=23 targetSdk=36
+    versionName=13.2.2.0

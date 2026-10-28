@@ -1,0 +1,176 @@
+=== scope change Fri Nov 13 14:56:03 UTC 2026 ===
+Missing required parameter: 'MODULE_PKG'
+Usage: vector-cli scope add [--json] MODULE_PKG [<arg1>...]
+Append apps to scope (format: pkg/user_id)
+      MODULE_PKG
+      [<arg1>...]
+      --json        Output structured JSON for scripting
+--- before
+APP_PACKAGE           USER_ID
+-----------------------------
+org.telegram.plus     0      
+tw.nekomimi.nekogram  0      
+--- add (owner-approved Fri Nov 13 14:57:23 UTC 2026)
+Successfully appended 1 apps to io.github.re_televip.televip scope.
+--- after
+APP_PACKAGE             USER_ID
+-------------------------------
+org.telegram.messenger  0      
+org.telegram.plus       0      
+tw.nekomimi.nekogram    0      
+date: Max 1 argument (see "date --help")
+--- phone time before launch: 
+  bash arg: -p
+  bash arg: org.telegram.messenger
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, org.telegram.messenger, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.telegram.messenger"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.telegram.messenger"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=19ms (0ms mobile, 0ms wifi, 19ms not connected)
+--- pid
+7505
+--- logcat (since 17:57:20)
+11-13 17:57:23.828 I/adbd    (32203): adbd service requested 'shell,v2,raw:su -c /data/adb/lspd/cli scope add io.github.re_televip.televip org.telegram.messenger/0'
+11-13 17:57:24.144 D/AndroidRuntime( 7415): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+11-13 17:57:24.152 I/AndroidRuntime( 7415): Using default boot image
+11-13 17:57:24.152 I/AndroidRuntime( 7415): Leaving lock profiling enabled
+11-13 17:57:24.354 D/AndroidRuntime( 7415): Calling main entry org.matrix.vector.daemon.Cli
+11-13 17:57:24.455 I/AndroidRuntime( 7415): VM exiting with result code 0.
+11-13 17:57:24.557 I/adbd    (32203): adbd service requested 'shell,v2,raw:su -c /data/adb/lspd/cli scope ls io.github.re_televip.televip'
+11-13 17:57:24.798 D/AndroidRuntime( 7429): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+11-13 17:57:24.803 I/AndroidRuntime( 7429): Using default boot image
+11-13 17:57:24.803 I/AndroidRuntime( 7429): Leaving lock profiling enabled
+11-13 17:57:24.882 D/AndroidRuntime( 7429): Calling main entry org.matrix.vector.daemon.Cli
+11-13 17:57:24.914 I/AndroidRuntime( 7429): VM exiting with result code 0.
+11-13 17:57:26.363 I/VectorLegacyBridge(32702): [WAEX][BootloaderSpoofer] keybox refresh rejected: java.lang.IllegalArgumentException: Keybox is empty
+11-13 17:57:26.363 I/VectorLegacyBridge(32702): [WAEX][BootloaderSpoofer] keybox refresh rejected: java.lang.IllegalArgumentException: Keybox is empty
+11-13 17:57:31.892 D/ActivityManager( 1880): sync unfroze 30293 org.telegram.messenger:widgets:org.telegram.utils.twidget.WidgetEngineService for 5
+11-13 17:57:31.933 I/ActivityManager( 1880): Killing 30293:org.telegram.messenger:widgets:org.telegram.utils.twidget.WidgetEngineService/u0a406i114 (adj 0): isolated not needed
+11-13 17:57:32.131 D/AndroidRuntime( 7459): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+11-13 17:57:32.136 I/AndroidRuntime( 7459): Using default boot image
+11-13 17:57:32.136 I/AndroidRuntime( 7459): Leaving lock profiling enabled
+11-13 17:57:32.212 D/AndroidRuntime( 7459): Calling main entry com.android.commands.monkey.Monkey
+11-13 17:57:32.319 I/AndroidRuntime( 7459): VM exiting with result code 0.
+11-13 17:57:32.875 I/Finsky  ( 9044): [277] org.telegram.messenger: Account determined from installer data - [8J4u4qfJD0LGsX_ltM9ejt5P1LtsRXDPWXBIfRnsM5E]
+11-13 17:57:32.876 I/Finsky  ( 9044): [277] Billing preferred account via installer for org.telegram.messenger: [8J4u4qfJD0LGsX_ltM9ejt5P1LtsRXDPWXBIfRnsM5E]
+11-13 17:57:32.883 I/Finsky  ( 9044): [277] org.telegram.messenger: Account determined from installer data - [8J4u4qfJD0LGsX_ltM9ejt5P1LtsRXDPWXBIfRnsM5E]
+11-13 17:57:32.883 I/Finsky  ( 9044): [277] Billing preferred account via installer for org.telegram.messenger: [8J4u4qfJD0LGsX_ltM9ejt5P1LtsRXDPWXBIfRnsM5E]
+11-13 17:57:32.972 I/ImeTracker( 1880): org.telegram.messenger:a03b04c9: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+11-13 17:57:32.978 I/ImeTracker( 7505): org.telegram.messenger:a03b04c9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-13 17:57:32.983 I/ImeTracker( 1880): org.telegram.messenger:25b7c64a: onRequestHide at ORIGIN_SERVER reason HIDE_SOFT_INPUT fromUser false userId 0 displayId 0
+11-13 17:57:32.983 I/ImeTracker( 1880): org.telegram.messenger:25b7c64a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-13 17:57:35.712 I/ActivityManager( 1880): Start proc 7630:org.telegram.messenger:widgets:org.telegram.utils.twidget.WidgetEngineService/u0i118 for bound-service {org.telegram.messenger/org.telegram.utils.twidget.WidgetEngineService}
+11-13 17:57:35.743 I/Zygote  ( 7630): Process 7630 created for org.telegram.messenger:widgets:org.telegram.utils.twidget.WidgetEngineService
+--- lspd modules log tail
+[ 2026-11-13T13:17:07.257    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved pinned-map -> X.0dV#A09[class X.0dV, boolean]:Map
+[ 2026-11-13T13:17:07.258    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved premium-gate -> X.1Q3#A01[class X.1Q3, interface java.util.Set]:boolean
+[ 2026-11-13T13:17:07.258    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved trim-excess -> X.3ZX#run[]:void
+[ 2026-11-13T13:17:07.259    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved pin-selected -> X.3Zh#run[]:void
+[ 2026-11-13T13:17:07.259    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved pin-sync-handler -> X.DsX#A02[class X.DsX, interface java.util.List]:void
+[ 2026-11-13T13:17:07.430    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onCreateOptionsMenu on com.whatsapp.home.ui.HomeActivityKt
+[ 2026-11-13T13:17:07.431    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onPrepareOptionsMenu on com.whatsapp.home.ui.HomeActivityKt
+[ 2026-11-13T13:17:07.432    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onPostResume on X.0ro
+[ 2026-11-13T13:17:07.432    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onOptionsItemSelected on com.whatsapp.home.ui.HomeActivityKt
+[ 2026-11-13T13:17:07.432    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onMenuItemSelected on X.0Ia
+[ 2026-11-13T13:17:08.073    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][MediaQuality] Installed ProcessImageQuality constructor hook: X.9lK
+[ 2026-11-13T13:17:08.219    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][MediaQuality] Image encoder quality method not found
+[ 2026-11-13T13:17:08.762    10346: 10328: 10328 I/VectorLegacyBridge ] [WAEX][PropsOverride] Central resolver unavailable; installing fallback getters
+[ 2026-11-13T17:50:00.074    10346: 32702: 32702 V/VectorLegacyBridge ] Loading legacy module com.waenhancer from /data/app/~~fNoN7fW2YDgmFtczaxFcxg==/com.waenhancer-aud6QrF6W-QN7ZZXir5WNg==/base.apk
+[ 2026-11-13T17:50:00.118    10346: 32702: 32702 V/VectorLegacyBridge ]   Loading class com.waenhancer.xposed.MainHook
+[ 2026-11-13T17:50:00.374    10389: 32752: 32752 V/VectorLegacyBridge ] Loading legacy module com.waenhancer from /data/app/~~fNoN7fW2YDgmFtczaxFcxg==/com.waenhancer-aud6QrF6W-QN7ZZXir5WNg==/base.apk
+[ 2026-11-13T17:50:00.399    10389: 32752: 32752 V/VectorLegacyBridge ]   Loading class com.waenhancer.xposed.MainHook
+[ 2026-11-13T17:50:00.565    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][CustomAbProps] Custom overrides disabled
+[ 2026-11-13T17:50:00.646    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX] Triggering target initialization with context: com.whatsapp.AppShell
+[ 2026-11-13T17:50:01.687    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][CustomAbProps] Custom overrides disabled
+[ 2026-11-13T17:50:04.710    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][AntiRevoke] AndroidX Fragment.onResume hook failed: NoSuchMethodError
+[ 2026-11-13T17:50:04.756    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][ChatLimits] Installing pinned-chat compatibility hooks; enabled=false
+[ 2026-11-13T17:50:04.756    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved set-pin -> X.0dV#A04[class X.0DO, long, boolean]:Long
+[ 2026-11-13T17:50:04.757    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved pinned-map -> X.0dV#A09[class X.0dV, boolean]:Map
+[ 2026-11-13T17:50:04.757    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved premium-gate -> X.1Q3#A01[class X.1Q3, interface java.util.Set]:boolean
+[ 2026-11-13T17:50:04.757    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved trim-excess -> X.3ZX#run[]:void
+[ 2026-11-13T17:50:04.758    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved pin-selected -> X.3Zh#run[]:void
+[ 2026-11-13T17:50:04.758    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][ChatLimits] Resolved pin-sync-handler -> X.DsX#A02[class X.DsX, interface java.util.List]:void
+[ 2026-11-13T17:50:04.878    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onCreateOptionsMenu on com.whatsapp.home.ui.HomeActivityKt
+[ 2026-11-13T17:50:04.878    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onPrepareOptionsMenu on com.whatsapp.home.ui.HomeActivityKt
+[ 2026-11-13T17:50:04.879    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onPostResume on X.0ro
+[ 2026-11-13T17:50:04.880    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onOptionsItemSelected on com.whatsapp.home.ui.HomeActivityKt
+[ 2026-11-13T17:50:04.880    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][HomeHeader] Hooked onMenuItemSelected on X.0Ia
+[ 2026-11-13T17:50:05.655    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][MediaQuality] Installed ProcessImageQuality constructor hook: X.9lK
+[ 2026-11-13T17:50:05.736    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][MediaQuality] Image encoder quality method not found
+[ 2026-11-13T17:50:06.180    10346: 32702: 32702 I/VectorLegacyBridge ] [WAEX][PropsOverride] Central resolver unavailable; installing fallback getters
+[ 2026-11-13T17:53:16.181    10389:  2030:  2030 V/VectorLegacyBridge ] Loading legacy module com.waenhancer from /data/app/~~fNoN7fW2YDgmFtczaxFcxg==/com.waenhancer-aud6QrF6W-QN7ZZXir5WNg==/base.apk
+[ 2026-11-13T17:53:16.206    10389:  2030:  2030 V/VectorLegacyBridge ]   Loading class com.waenhancer.xposed.MainHook
+--- lspd verbose (Telegram uid 10406)
+/system/bin/sh: telegram.messenger: inaccessible or not found
+--- verbose: Vector load lines for telegram apps
+[ 2026-11-11T11:48:11.591        0:  1571:  1755 W/VectorConfigCache ] PackageParser failed for /data/app/~~NJYQQM0qfFBKwUBPju_ZYA==/com.keshav.capturesposed-3dhTKNqR3V4P20SUugE7JA==/base.apk, using fallback ApplicationInfo
+[ 2026-11-11T11:48:11.676        0:  1571:  1755 W/VectorConfigCache ] PackageParser failed for /data/app/~~raLb79zjcsQdOp2VkwqB5g==/io.github.auag0.hidemocklocation-Yjsq4ysZ3vdheKo_fDuCHg==/base.apk, using fallback ApplicationInfo
+[ 2026-11-11T11:48:11.682        0:  1571:  1755 W/VectorConfigCache ] PackageParser failed for /data/app/~~8bQ2E07VuodDzT5ie2TryA==/io.github.i2B4G10.NoLockQS-ELr1Gaay6wVy3yql5Dkmcg==/base.apk, using fallback ApplicationInfo
+[ 2026-11-11T11:48:12.172        0:  1571:  1755 W/VectorConfigCache ] PackageParser failed for /data/app/~~MO7Zc1_ChOm_yCCLbClf-A==/com.tsng.hidemyapplist-Lu2e_ZCpeXyYpO2xy4SjrQ==/base.apk, using fallback ApplicationInfo
+[ 2026-11-11T11:48:12.436        0:  1571:  1755 W/VectorConfigCache ] PackageParser failed for /data/app/~~NJYQQM0qfFBKwUBPju_ZYA==/com.keshav.capturesposed-3dhTKNqR3V4P20SUugE7JA==/base.apk, using fallback ApplicationInfo
+[ 2026-11-11T11:48:12.517        0:  1571:  1755 W/VectorConfigCache ] PackageParser failed for /data/app/~~raLb79zjcsQdOp2VkwqB5g==/io.github.auag0.hidemocklocation-Yjsq4ysZ3vdheKo_fDuCHg==/base.apk, using fallback ApplicationInfo
+[ 2026-11-11T11:48:12.519        0:  1571:  1755 W/VectorConfigCache ] PackageParser failed for /data/app/~~8bQ2E07VuodDzT5ie2TryA==/io.github.i2B4G10.NoLockQS-ELr1Gaay6wVy3yql5Dkmcg==/base.apk, using fallback ApplicationInfo
+[ 2026-11-11T11:48:13.067        0:  1571:  1755 W/VectorConfigCache ] PackageParser failed for /data/app/~~MO7Zc1_ChOm_yCCLbClf-A==/com.tsng.hidemyapplist-Lu2e_ZCpeXyYpO2xy4SjrQ==/base.apk, using fallback ApplicationInfo
+[ 2026-11-13T17:50:00.069    10346: 32702: 32702 V/Vector          ] Loading Vector/Xposed for com.whatsapp (UID: 10346)
+[ 2026-11-13T17:50:00.368    10389: 32752: 32752 V/Vector          ] Loading Vector/Xposed for com.waenhancer (UID: 10389)
+[ 2026-11-13T17:53:16.176    10389:  2030:  2030 V/Vector          ] Loading Vector/Xposed for com.waenhancer (UID: 10389)
+--- logcat TeleVip anywhere
+11-13 17:57:23.828 I/adbd    (32203): adbd service requested 'shell,v2,raw:su -c /data/adb/lspd/cli scope add io.github.re_televip.televip org.telegram.messenger/0'
+11-13 17:57:24.557 I/adbd    (32203): adbd service requested 'shell,v2,raw:su -c /data/adb/lspd/cli scope ls io.github.re_televip.televip'
+--- logcat pid 7505 Vector/Xposed
+--- cli status
+Framework Version: 2.2
+Version Code: 3118
+API Version: 102
+Enabled Modules: 9
+Status Notification: false
+--- injection check via /proc/<pid>/maps (read-only)
+org.telegram.messenger pid=7505 started=2026-11-13 17:57:32
+/system/bin/sh: re_televip: inaccessible or not found
+/system/bin/sh: lspd: inaccessible or not found
+/system/bin/sh: lsplant: inaccessible or not found
+/system/bin/sh: vector: inaccessible or not found
+/system/bin/sh: /memfd:: inaccessible or not found
+org.telegram.plus pid= started=
+tw.nekomimi.nekogram pid=21968 started=2026-11-13 17:55:00
+/system/bin/sh: re_televip: inaccessible or not found
+/system/bin/sh: vector: inaccessible or not found
+/system/bin/sh: lspd: inaccessible or not found
+/system/bin/sh: lsplant: inaccessible or not found
+/system/bin/sh: /memfd:: inaccessible or not found
+com.whatsapp pid=32702 started=2026-11-13 17:55:07
+/system/bin/sh: re_televip: inaccessible or not found
+/system/bin/sh: vector: inaccessible or not found
+/system/bin/sh: lspd: inaccessible or not found
+/system/bin/sh: lsplant: inaccessible or not found
+/system/bin/sh: /memfd:: inaccessible or not found
+--- maps (Telegram 7505, Nekogram 21968, WhatsApp 32702)
+pid 7505:
+      1 /dev/__properties__/u:object_r:use_memfd_prop:s0
+      3 /memfd:jit-cache
+      2 /memfd:jit-zygote-cache
+      1 [anon:InternalMmapVector]
+      1 [anon:dalvik-Concurrent
+pid 21968:
+      1 /dev/__properties__/u:object_r:use_memfd_prop:s0
+      2 /memfd:
+      3 /memfd:jit-cache
+      2 /memfd:jit-zygote-cache
+      1 [anon:InternalMmapVector]
+      1 [anon:dalvik-Concurrent
+pid 32702:
+      1 /dev/__properties__/u:object_r:use_memfd_prop:s0
+      2 /memfd:
+      2 /memfd:distract
+      3 /memfd:jit-cache
+      2 /memfd:jit-zygote-cache
+      1 [anon:InternalMmapVector]
+      1 [anon:dalvik-Concurrent

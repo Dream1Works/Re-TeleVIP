@@ -1,0 +1,179 @@
+11-21 16:27:52.480  1728  1728 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:27:52.864  1728  1728 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger attached to org.telegram.messenger | backend=modern-102 | framework=LSPatch 1.2 (api 102) | modulePath=/data/user/0/org.telegram.messenger/cache/lspatch/io.github.re_televip.televip/1284098118.apk
+11-21 16:27:52.951  1758  1758 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:27:53.410  1758  1758 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web attached to org.telegram.messenger.web | backend=modern-102 | framework=LSPatch 1.2 (api 102) | modulePath=/data/user/0/org.telegram.messenger.web/cache/lspatch/io.github.re_televip.televip/1284098118.apk
+11-21 16:27:59.919  1433  1448 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/TeleVip-1.5.86-release.apk. Uid: 10146
+11-21 16:27:59.924  1433  1448 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/TeleVip-1.5.85-release.apk. Uid: 10146
+11-21 16:28:08.525  5477  5477 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:08.582  5516  5516 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:08.669  5474  5474 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:08.706  5477  5477 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: momo.gram attached to momo.gram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~Gmtp9aiK1Pd_bbpcmdOqGg==/io.github.re_televip.televip-DEGgRoDz7xjlaudo9hsuLA==/base.apk
+11-21 16:28:08.745  5516  5516 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: nu.gpu.nagram attached to nu.gpu.nagram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~Gmtp9aiK1Pd_bbpcmdOqGg==/io.github.re_televip.televip-DEGgRoDz7xjlaudo9hsuLA==/base.apk
+11-21 16:28:08.827  5474  5474 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: ir.ilmili.telegraph attached to ir.ilmili.telegraph | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~Gmtp9aiK1Pd_bbpcmdOqGg==/io.github.re_televip.televip-DEGgRoDz7xjlaudo9hsuLA==/base.apk
+11-21 16:28:08.989  5545  5545 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:09.050  5644  5644 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:09.165  5691  5691 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:09.178  5545  5545 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.forkgram.classic attached to org.forkgram.classic | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~Gmtp9aiK1Pd_bbpcmdOqGg==/io.github.re_televip.televip-DEGgRoDz7xjlaudo9hsuLA==/base.apk
+11-21 16:28:09.215  5752  5752 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:09.297  5731  5731 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:09.346  5708  5708 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:09.452  5731  5731 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: uz.unnarsx.cherrygram attached to uz.unnarsx.cherrygram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~Gmtp9aiK1Pd_bbpcmdOqGg==/io.github.re_televip.televip-DEGgRoDz7xjlaudo9hsuLA==/base.apk
+11-21 16:28:09.455  5644  5644 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.plus attached to org.telegram.plus | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~Gmtp9aiK1Pd_bbpcmdOqGg==/io.github.re_televip.televip-DEGgRoDz7xjlaudo9hsuLA==/base.apk
+11-21 16:28:09.534  5691  5691 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram attached to tw.nekomimi.nekogram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~Gmtp9aiK1Pd_bbpcmdOqGg==/io.github.re_televip.televip-DEGgRoDz7xjlaudo9hsuLA==/base.apk
+11-21 16:28:09.562  5752  5752 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram attached to xyz.nextalone.nagram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~Gmtp9aiK1Pd_bbpcmdOqGg==/io.github.re_televip.televip-DEGgRoDz7xjlaudo9hsuLA==/base.apk
+11-21 16:28:09.799  5557  5557 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:09.932  5708  5708 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: ua.entaytion.entinygram attached to ua.entaytion.entinygram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~Gmtp9aiK1Pd_bbpcmdOqGg==/io.github.re_televip.televip-DEGgRoDz7xjlaudo9hsuLA==/base.apk
+11-21 16:28:10.118  5563  5563 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:28:10.512  5557  5557 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger attached to org.telegram.messenger | backend=modern-102 | framework=LSPatch 1.2 (api 102) | modulePath=/data/user/0/org.telegram.messenger/cache/lspatch/io.github.re_televip.televip/1284098118.apk
+11-21 16:28:10.794  5563  5563 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web attached to org.telegram.messenger.web | backend=modern-102 | framework=LSPatch 1.2 (api 102) | modulePath=/data/user/0/org.telegram.messenger.web/cache/lspatch/io.github.re_televip.televip/1284098118.apk
+11-21 16:28:19.411  5329  5383 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/TeleVip-1.5.86-release.apk. Uid: 10146
+11-21 16:28:19.418  5329  5383 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/TeleVip-1.5.85-release.apk. Uid: 10146
+11-21 16:29:43.713 10121 10121 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:29:43.771 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram attached to tw.nekomimi.nekogram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~F1NJghFuk0er_1MxJr55iA==/io.github.re_televip.televip-4HK3ken4s52Jkx6jk2UtlA==/base.apk
+11-21 16:29:43.931 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram client Nekogram is 13.2.2 (73030), checked build is 12.10.6 (71120) - names are being resolved from the running APK
+11-21 16:29:43.931 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram obfuscation: build 73030, resolved 427 symbols from the APK in 0 ms (cached)
+11-21 16:29:44.022 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram RecyclerView layout crash guard installed on org.telegram.ui.Components.RecyclerListView (ww8)
+11-21 16:29:44.031 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram hide seen: mention reads go through (h3)
+11-21 16:29:44.032 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram topic reads: keeping topics' read positions while Hide seen is on (u)
+11-21 16:29:44.037 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram phone guard: typed messages are asked about before they are made (wt9#q0)
+11-21 16:29:44.071 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: watching 1 putMessages(ArrayList, ...) overload(s) for your own edits
+11-21 16:29:44.075 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram Secret media buttons: watching for the view-once voice and round video player
+11-21 16:29:44.083 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] not in this build (fallback in use): SecretMediaViewer#openMedia
+11-21 16:29:44.091 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram liquid glass: watching power saving's switches (nu0#u)
+11-21 16:29:44.093 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram glass bubbles: message bubbles follow their switch (wv6, 2 draw methods)
+11-21 16:29:44.094 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram l7c has no constructor in this build; its empty answer is made without one
+11-21 16:29:44.095 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram feb has no constructor in this build; its empty answer is made without one
+11-21 16:29:44.102 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram chat glass: clarity follows its slider (ui0#w)
+11-21 16:29:44.103 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram chat glass: blur follows its slider (ge3#c, 2)
+11-21 16:29:44.104 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram chat glass: sharp wallpaper follows its switch (zwe#a)
+11-21 16:29:44.107 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram Not in this build: org.telegram.ui.SettingsActivity$SettingCell (only paints the app icon on TeleVip's row)
+11-21 16:29:44.113 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram update compatibility check: 2 update taps watched
+11-21 16:29:44.114 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram hook health: 33 resolved, 0 drifted, 0 missing, 2 not in this build (fallback in use)
+11-21 16:29:44.114 10121 10121 I TeleVip :   not in this build (covered another way): SecretMediaViewer#openMedia, org.telegram.ui.SettingsActivity$SettingCell
+11-21 16:29:44.218 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram liquid glass: on, with the chat blur it is drawn on
+11-21 16:29:44.920 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram liquid glass: the tab bar's glass is recorded again when the chat list's glass areas move (ie3#g)
+11-21 16:29:44.921 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram liquid glass: 2 glass surface(s) on screen, 2 recording(s) made again after the screen came up; Android 34, canBlurChat=false, chatBlurEnabled=false, power saving=0x7091c; 1058x132@409/0 tint=d9ffffff 904x189@0/2 tint=d9ffffff
+11-21 16:30:53.201 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram deleted message menu: hid 2 option(s) that need the message on the server
+11-21 16:31:13.006 10409 10409 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:31:13.089 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram attached to xyz.nextalone.nagram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~F1NJghFuk0er_1MxJr55iA==/io.github.re_televip.televip-4HK3ken4s52Jkx6jk2UtlA==/base.apk
+11-21 16:31:13.235 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram client Nagram is 13.2.2 (1260), checked build is 12.10.1 (1248) - names are being resolved from the running APK
+11-21 16:31:13.237 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram obfuscation: build 1260, resolved 439 symbols from the APK in 0 ms (cached)
+11-21 16:31:13.311 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram RecyclerView layout crash guard installed on org.telegram.ui.Components.RecyclerListView (org.telegram.ui.Components.mk0)
+11-21 16:31:13.320 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram hide seen: mention reads go through (r3)
+11-21 16:31:13.320 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram topic reads: keeping topics' read positions while Hide seen is on (u)
+11-21 16:31:13.325 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram phone guard: typed messages are asked about before they are made (org.telegram.messenger.m00#s0)
+11-21 16:31:13.336 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram read time: messagesRead is renamed in this build, watching outbox read updates instead
+11-21 16:31:13.341 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram edit history: watching 1 putMessages(ArrayList, ...) overload(s) for your own edits
+11-21 16:31:13.344 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram Secret media buttons: watching for the view-once voice and round video player
+11-21 16:31:13.346 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] not in this build (fallback in use): SecretMediaViewer#openMedia
+11-21 16:31:13.348 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram Not in this build: MessagesController#getSponsoredMessages (Nagram and NagramX return no sponsored posts from it themselves, which R8 leaves nothing of; the ad requests and their answers are still blocked)
+11-21 16:31:13.358 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram content saving: private chats with Disable Sharing are unlocked too (O2)
+11-21 16:31:13.362 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram content saving: clearing noforwards as messages are built (10 MessageObject constructors) and Disable Sharing as profiles are read (1 readers)
+11-21 16:31:13.366 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram liquid glass: watching power saving's switches (org.telegram.messenger.nd#d)
+11-21 16:31:13.367 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram chat glass: clarity follows its slider (sj.f#updateColors)
+11-21 16:31:13.368 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram chat glass: blur follows its slider (qj.d#c, 2)
+11-21 16:31:13.371 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram chat glass: sharp wallpaper follows its switch (w0.b#a)
+11-21 16:31:13.374 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram Not in this build: org.telegram.ui.SettingsActivity$SettingCell (only paints the app icon on TeleVip's row)
+11-21 16:31:13.378 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram update compatibility check: 3 update taps watched
+11-21 16:31:13.378 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram hook health: 44 resolved, 0 drifted, 0 missing, 3 not in this build (fallback in use)
+11-21 16:31:13.378 10409 10409 I TeleVip :   not in this build (covered another way): SecretMediaViewer#openMedia, MessagesController#getSponsoredMessages, org.telegram.ui.SettingsActivity$SettingCell
+11-21 16:31:31.402 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram deleted message menu: hid 3 option(s) that need the message on the server
+11-21 16:31:44.882 10658 10658 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:31:45.128 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web attached to org.telegram.messenger.web | backend=modern-102 | framework=LSPatch 1.2 (api 102) | modulePath=/data/user/0/org.telegram.messenger.web/cache/lspatch/io.github.re_televip.televip/2943670822.apk
+11-21 16:31:45.183 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web client TelegramWeb is 13.3.0 (73419), checked build is 12.10.6 (71129) - names are being resolved from the running APK
+11-21 16:31:45.678 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web obfuscation: build 73419, resolved 437 symbols from the APK in 494 ms - 212 by real name, 225 by fingerprint, 1 refused as ambiguous, 66 not found
+11-21 16:31:45.759 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web RecyclerView layout crash guard installed on org.telegram.ui.Components.RecyclerListView (org.telegram.ui.Components.sk0)
+11-21 16:31:45.766 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web hide seen: mention reads go through (u3)
+11-21 16:31:45.767 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web topic reads: keeping topics' read positions while Hide seen is on (u)
+11-21 16:31:45.769 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web phone guard: typed messages are asked about before they are made (org.telegram.messenger.pz#r0)
+11-21 16:31:45.801 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web Secret media buttons: watching for the view-once voice and round video player
+11-21 16:31:45.803 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] not in this build (fallback in use): SecretMediaViewer#openMedia
+11-21 16:31:45.810 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web liquid glass: watching power saving's switches (org.telegram.messenger.mc#d)
+11-21 16:31:45.811 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web chat glass: clarity follows its slider (bg.g#updateColors)
+11-21 16:31:45.815 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web chat glass: blur follows its slider (zf.d#c, 2)
+11-21 16:31:45.816 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web chat glass: sharp wallpaper follows its switch (dg.b#b)
+11-21 16:31:45.819 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web Not in this build: org.telegram.ui.SettingsActivity$SettingCell (only paints the app icon on TeleVip's row)
+11-21 16:31:45.828 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web update compatibility check: 3 update taps watched
+11-21 16:31:45.837 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web hook health: 37 resolved, 0 drifted, 0 missing, 2 not in this build (fallback in use)
+11-21 16:31:45.837 10658 10658 I TeleVip :   not in this build (covered another way): SecretMediaViewer#openMedia, org.telegram.ui.SettingsActivity$SettingCell
+11-21 16:31:47.201 10658 10712 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web update compatibility check: 13.3.1 is UNKNOWN
+11-21 16:31:52.625 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web Not in this build: org.telegram.messenger.R$drawable (stripped by some builds; icons are looked up in the resource table)
+11-21 16:31:52.637 10658 10658 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web menu clicks: hooked org.telegram.ui.fj for org.telegram.ui.on
+11-21 16:31:54.114 10883 10883 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:31:54.295 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web attached to org.telegram.messenger.web | backend=modern-102 | framework=LSPatch 1.2 (api 102) | modulePath=/data/user/0/org.telegram.messenger.web/cache/lspatch/io.github.re_televip.televip/2943670822.apk
+11-21 16:31:58.394 10409 10409 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram build identity: pkg=io.github.re_televip.televip cert=044e2c8aade4dbda44a2d9c40826ce1a33821fde51ade86bf0a80cad7d35c0bf
+11-21 16:32:05.184 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web client TelegramWeb is 13.3.0 (73419), checked build is 12.10.6 (71129) - names are being resolved from the running APK
+11-21 16:32:05.184 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web obfuscation: build 73419, resolved 437 symbols from the APK in 0 ms (cached)
+11-21 16:32:05.211 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web RecyclerView layout crash guard installed on org.telegram.ui.Components.RecyclerListView (org.telegram.ui.Components.sk0)
+11-21 16:32:05.220 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web hide seen: mention reads go through (u3)
+11-21 16:32:05.220 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web topic reads: keeping topics' read positions while Hide seen is on (u)
+11-21 16:32:05.223 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web phone guard: typed messages are asked about before they are made (org.telegram.messenger.pz#r0)
+11-21 16:32:05.235 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web Secret media buttons: watching for the view-once voice and round video player
+11-21 16:32:05.237 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] not in this build (fallback in use): SecretMediaViewer#openMedia
+11-21 16:32:05.238 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web liquid glass: watching power saving's switches (org.telegram.messenger.mc#d)
+11-21 16:32:05.239 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web chat glass: clarity follows its slider (bg.g#updateColors)
+11-21 16:32:05.239 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web chat glass: blur follows its slider (zf.d#c, 2)
+11-21 16:32:05.240 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web chat glass: sharp wallpaper follows its switch (dg.b#b)
+11-21 16:32:05.241 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web Not in this build: org.telegram.ui.SettingsActivity$SettingCell (only paints the app icon on TeleVip's row)
+11-21 16:32:05.244 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web update compatibility check: 3 update taps watched
+11-21 16:32:05.244 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web hook health: 37 resolved, 0 drifted, 0 missing, 2 not in this build (fallback in use)
+11-21 16:32:05.244 10883 10883 I TeleVip :   not in this build (covered another way): SecretMediaViewer#openMedia, org.telegram.ui.SettingsActivity$SettingCell
+11-21 16:32:14.706 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web Not in this build: org.telegram.messenger.R$drawable (stripped by some builds; icons are looked up in the resource table)
+11-21 16:32:14.716 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web menu clicks: hooked org.telegram.ui.fj for org.telegram.ui.on
+11-21 16:32:55.977 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web menu clicks: org.telegram.ui.on shares listener org.telegram.ui.fj; its entries are routed too
+11-21 16:33:08.321 10883 10883 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web deleted message menu: hid 3 option(s) that need the message on the server
+11-21 16:33:22.152 10121 10202 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: kept the earlier text of message 42018 in chat -2338414262
+11-21 16:33:22.246 10121 10202 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: kept the earlier text of message 38220 in chat -1626824086
+11-21 16:33:24.407 10121 10202 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: kept the earlier text of message 38220 in chat -1626824086
+11-21 16:33:25.063 10121 10202 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: kept the earlier text of message 38220 in chat -1626824086
+11-21 16:33:25.690 10121 10202 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: kept the earlier text of message 38220 in chat -1626824086
+11-21 16:33:44.716 10121 10202 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: kept the earlier text of message 38220 in chat -1626824086
+11-21 16:33:45.878 10121 10121 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram Not in this build: org.telegram.messenger.R$drawable (stripped by some builds; icons are looked up in the resource table)
+11-21 16:33:59.970 10121 10153 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram topic reads: kept read position 5367 of topic 5362 in group 3926145902 (Hide seen held the read back)
+11-21 16:33:59.971 10121 10202 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: kept the earlier text of message 38220 in chat -1626824086
+11-21 16:35:44.270 11612 11612 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:35:44.456 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web attached to org.telegram.messenger.web | backend=modern-102 | framework=LSPatch 1.2 (api 102) | modulePath=/data/user/0/org.telegram.messenger.web/cache/lspatch/io.github.re_televip.televip/2943670822.apk
+11-21 16:35:44.502 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web client TelegramWeb is 13.3.0 (73419), checked build is 12.10.6 (71129) - names are being resolved from the running APK
+11-21 16:35:44.502 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web obfuscation: build 73419, resolved 437 symbols from the APK in 0 ms (cached)
+11-21 16:35:44.596 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web RecyclerView layout crash guard installed on org.telegram.ui.Components.RecyclerListView (org.telegram.ui.Components.sk0)
+11-21 16:35:44.612 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web hide seen: mention reads go through (u3)
+11-21 16:35:44.612 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web topic reads: keeping topics' read positions while Hide seen is on (u)
+11-21 16:35:44.616 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web phone guard: typed messages are asked about before they are made (org.telegram.messenger.pz#r0)
+11-21 16:35:44.637 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web Secret media buttons: watching for the view-once voice and round video player
+11-21 16:35:44.639 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] not in this build (fallback in use): SecretMediaViewer#openMedia
+11-21 16:35:44.641 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web liquid glass: watching power saving's switches (org.telegram.messenger.mc#d)
+11-21 16:35:44.642 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web chat glass: clarity follows its slider (bg.g#updateColors)
+11-21 16:35:44.643 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web chat glass: blur follows its slider (zf.d#c, 2)
+11-21 16:35:44.643 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web chat glass: sharp wallpaper follows its switch (dg.b#b)
+11-21 16:35:44.645 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web Not in this build: org.telegram.ui.SettingsActivity$SettingCell (only paints the app icon on TeleVip's row)
+11-21 16:35:44.652 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web update compatibility check: 3 update taps watched
+11-21 16:35:44.653 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web hook health: 37 resolved, 0 drifted, 0 missing, 2 not in this build (fallback in use)
+11-21 16:35:44.653 11612 11612 I TeleVip :   not in this build (covered another way): SecretMediaViewer#openMedia, org.telegram.ui.SettingsActivity$SettingCell
+11-21 16:35:56.085 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web Not in this build: org.telegram.messenger.R$drawable (stripped by some builds; icons are looked up in the resource table)
+11-21 16:35:56.096 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web menu clicks: hooked org.telegram.ui.fj for org.telegram.ui.on
+11-21 16:36:01.948 11612 11612 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: org.telegram.messenger.web menu clicks: org.telegram.ui.on shares listener org.telegram.ui.fj; its entries are routed too
+11-21 16:36:13.829 11784 11784 V VectorModuleManager: Loading class class com.my.televip.xposed.TeleVipModule
+11-21 16:36:13.860 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram attached to xyz.nextalone.nagram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~F1NJghFuk0er_1MxJr55iA==/io.github.re_televip.televip-4HK3ken4s52Jkx6jk2UtlA==/base.apk
+11-21 16:36:13.973 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram client Nagram is 13.2.2 (1260), checked build is 12.10.1 (1248) - names are being resolved from the running APK
+11-21 16:36:13.974 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram obfuscation: build 1260, resolved 439 symbols from the APK in 0 ms (cached)
+11-21 16:36:14.039 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram RecyclerView layout crash guard installed on org.telegram.ui.Components.RecyclerListView (org.telegram.ui.Components.mk0)
+11-21 16:36:14.046 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram hide seen: mention reads go through (r3)
+11-21 16:36:14.047 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram topic reads: keeping topics' read positions while Hide seen is on (u)
+11-21 16:36:14.049 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram phone guard: typed messages are asked about before they are made (org.telegram.messenger.m00#s0)
+11-21 16:36:14.061 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram read time: messagesRead is renamed in this build, watching outbox read updates instead
+11-21 16:36:14.063 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram edit history: watching 1 putMessages(ArrayList, ...) overload(s) for your own edits
+11-21 16:36:14.067 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram Secret media buttons: watching for the view-once voice and round video player
+11-21 16:36:14.068 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] not in this build (fallback in use): SecretMediaViewer#openMedia
+11-21 16:36:14.070 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram Not in this build: MessagesController#getSponsoredMessages (Nagram and NagramX return no sponsored posts from it themselves, which R8 leaves nothing of; the ad requests and their answers are still blocked)
+11-21 16:36:14.078 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram content saving: private chats with Disable Sharing are unlocked too (O2)
+11-21 16:36:14.083 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram content saving: clearing noforwards as messages are built (10 MessageObject constructors) and Disable Sharing as profiles are read (1 readers)
+11-21 16:36:14.089 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram liquid glass: watching power saving's switches (org.telegram.messenger.nd#d)
+11-21 16:36:14.090 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram chat glass: clarity follows its slider (sj.f#updateColors)
+11-21 16:36:14.091 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram chat glass: blur follows its slider (qj.d#c, 2)
+11-21 16:36:14.092 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram chat glass: sharp wallpaper follows its switch (w0.b#a)
+11-21 16:36:14.093 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram Not in this build: org.telegram.ui.SettingsActivity$SettingCell (only paints the app icon on TeleVip's row)
+11-21 16:36:14.098 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram update compatibility check: 3 update taps watched
+11-21 16:36:14.098 11784 11784 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram hook health: 44 resolved, 0 drifted, 0 missing, 3 not in this build (fallback in use)
+11-21 16:36:14.098 11784 11784 I TeleVip :   not in this build (covered another way): SecretMediaViewer#openMedia, MessagesController#getSponsoredMessages, org.telegram.ui.SettingsActivity$SettingCell
+11-21 16:36:15.342 11784 11859 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram edit history: kept the earlier text of message 42018 in chat -2338414262
+11-21 16:36:37.841 11784 11818 I TeleVip : io.github.re_televip.televip: [TeleVip] pkgName: xyz.nextalone.nagram topic reads: kept read position 5367 of topic 5362 in group 3926145902 (Hide seen held the read back)

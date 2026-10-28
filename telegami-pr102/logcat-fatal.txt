@@ -1,0 +1,164 @@
+--------- beginning of crash
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: FATAL EXCEPTION: main
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: Process: momo.gram:widgets:org.telegram.utils.twidget.WidgetEngineService, PID: 3356
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: java.lang.RuntimeException: Unable to create service org.telegram.utils.twidget.WidgetEngineService: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4664)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2264)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: Caused by: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at rp.m(R8$$SyntheticClass:3)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at org.telegram.utils.twidget.WidgetEngineService.onCreate(WidgetEngineService.java:121)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4651)
+11-21 16:27:57.337  3356  3356 E AndroidRuntime: 	... 9 more
+11-21 16:27:57.338  3356  3356 E nekox   : from Thread[main,5,main]
+11-21 16:27:57.338  3356  3356 E nekox   : java.lang.RuntimeException: Unable to create service org.telegram.utils.twidget.WidgetEngineService: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:27:57.338  3356  3356 E nekox   : 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4664)
+11-21 16:27:57.338  3356  3356 E nekox   : 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+11-21 16:27:57.338  3356  3356 E nekox   : 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2264)
+11-21 16:27:57.338  3356  3356 E nekox   : 	at android.os.Handler.dispatchMessage(Handler.java:106)
+11-21 16:27:57.338  3356  3356 E nekox   : 	at android.os.Looper.loopOnce(Looper.java:205)
+11-21 16:27:57.338  3356  3356 E nekox   : 	at android.os.Looper.loop(Looper.java:294)
+11-21 16:27:57.338  3356  3356 E nekox   : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-21 16:27:57.338  3356  3356 E nekox   : 	at java.lang.reflect.Method.invoke(Native Method)
+11-21 16:27:57.338  3356  3356 E nekox   : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-21 16:27:57.338  3356  3356 E nekox   : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-21 16:27:57.338  3356  3356 E nekox   : Caused by: java.lang.IllegalStateException: libtwidget is missing
+--
+11-21 16:28:16.183  7393  7393 D AndroidRuntime: Shutting down VM
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: FATAL EXCEPTION: main
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: Process: momo.gram:widgets:org.telegram.utils.twidget.WidgetEngineService, PID: 7393
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: java.lang.RuntimeException: Unable to create service org.telegram.utils.twidget.WidgetEngineService: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4664)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2264)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: Caused by: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at rp.m(R8$$SyntheticClass:3)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at org.telegram.utils.twidget.WidgetEngineService.onCreate(WidgetEngineService.java:121)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4651)
+11-21 16:28:16.183  7393  7393 E AndroidRuntime: 	... 9 more
+11-21 16:28:16.183  7393  7393 E nekox   : from Thread[main,5,main]
+11-21 16:28:16.183  7393  7393 E nekox   : java.lang.RuntimeException: Unable to create service org.telegram.utils.twidget.WidgetEngineService: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:28:16.183  7393  7393 E nekox   : 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4664)
+11-21 16:28:16.183  7393  7393 E nekox   : 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+11-21 16:28:16.183  7393  7393 E nekox   : 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2264)
+11-21 16:28:16.183  7393  7393 E nekox   : 	at android.os.Handler.dispatchMessage(Handler.java:106)
+11-21 16:28:16.183  7393  7393 E nekox   : 	at android.os.Looper.loopOnce(Looper.java:205)
+11-21 16:28:16.183  7393  7393 E nekox   : 	at android.os.Looper.loop(Looper.java:294)
+11-21 16:28:16.183  7393  7393 E nekox   : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-21 16:28:16.183  7393  7393 E nekox   : 	at java.lang.reflect.Method.invoke(Native Method)
+11-21 16:28:16.183  7393  7393 E nekox   : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-21 16:28:16.183  7393  7393 E nekox   : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-21 16:28:16.183  7393  7393 E nekox   : Caused by: java.lang.IllegalStateException: libtwidget is missing
+--
+11-21 16:31:37.252 10624 10624 D AndroidRuntime: Shutting down VM
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: FATAL EXCEPTION: main
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: Process: momo.gram:widgets:org.telegram.utils.twidget.WidgetEngineService, PID: 10624
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: java.lang.RuntimeException: Unable to create service org.telegram.utils.twidget.WidgetEngineService: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4664)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2264)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: Caused by: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at rp.m(R8$$SyntheticClass:3)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at org.telegram.utils.twidget.WidgetEngineService.onCreate(WidgetEngineService.java:121)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4651)
+11-21 16:31:37.253 10624 10624 E AndroidRuntime: 	... 9 more
+11-21 16:31:37.253 10624 10624 E nekox   : from Thread[main,5,main]
+11-21 16:31:37.253 10624 10624 E nekox   : java.lang.RuntimeException: Unable to create service org.telegram.utils.twidget.WidgetEngineService: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:31:37.253 10624 10624 E nekox   : 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4664)
+11-21 16:31:37.253 10624 10624 E nekox   : 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+11-21 16:31:37.253 10624 10624 E nekox   : 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2264)
+11-21 16:31:37.253 10624 10624 E nekox   : 	at android.os.Handler.dispatchMessage(Handler.java:106)
+11-21 16:31:37.253 10624 10624 E nekox   : 	at android.os.Looper.loopOnce(Looper.java:205)
+11-21 16:31:37.253 10624 10624 E nekox   : 	at android.os.Looper.loop(Looper.java:294)
+11-21 16:31:37.253 10624 10624 E nekox   : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-21 16:31:37.253 10624 10624 E nekox   : 	at java.lang.reflect.Method.invoke(Native Method)
+11-21 16:31:37.253 10624 10624 E nekox   : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-21 16:31:37.253 10624 10624 E nekox   : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-21 16:31:37.253 10624 10624 E nekox   : Caused by: java.lang.IllegalStateException: libtwidget is missing
+--
+11-21 16:31:52.669 10658 10658 E Vector  : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: FATAL EXCEPTION: main
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: Process: org.telegram.messenger.web, PID: 10658
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: android.view.ViewRootImpl$CalledFromWrongThreadException: Only the original thread that created a view hierarchy can touch its views. Expected: imageLoadQueue Calling: main
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.view.ViewRootImpl.checkThread(ViewRootImpl.java:9994)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.view.ViewRootImpl.invalidateChildInParent(ViewRootImpl.java:2128)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.view.ViewRootImpl.invalidateChild(ViewRootImpl.java:2123)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.view.View.invalidateInternal(View.java:19995)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.view.View.invalidate(View.java:19955)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.view.View.invalidate(View.java:19937)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.telegram.ui.ActionBar.x6.b(r8-map-id-ad9db918978fad2d328b506b721ae174292ed994e420226feb7a9c1bb6ce1db2:87)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.telegram.ui.ActionBar.y6.a0(r8-map-id-ad9db918978fad2d328b506b721ae174292ed994e420226feb7a9c1bb6ce1db2:37)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.telegram.ui.LaunchActivity.didReceivedNotification(r8-map-id-ad9db918978fad2d328b506b721ae174292ed994e420226feb7a9c1bb6ce1db2:1031)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.telegram.messenger.ss.l(r8-map-id-ad9db918978fad2d328b506b721ae174292ed994e420226feb7a9c1bb6ce1db2:118)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.telegram.messenger.ss.k(r8-map-id-ad9db918978fad2d328b506b721ae174292ed994e420226feb7a9c1bb6ce1db2:169)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.matrix.vector.nativebridge.HookBridge.invokeOriginalMethod(Native Method)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.matrix.vector.impl.hooks.VectorNativeHooker.invokeOriginalSafely(VectorNativeHooker.kt:236)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.matrix.vector.impl.hooks.VectorNativeHooker.callback$lambda$0(VectorNativeHooker.kt:185)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.matrix.vector.impl.hooks.VectorNativeHooker$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.matrix.vector.impl.hooks.VectorChain.internalProceed(VectorChain.kt:69)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.matrix.vector.impl.hooks.VectorChain.proceed(VectorChain.kt:57)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at com.my.televip.xposed.ModernBackend$Interceptor.intercept(r8-map-id-7e21d06f38dff85525aa174c6caa7e58d7f2d49969a060b97628a1c1fa2d2feb:57)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.matrix.vector.impl.hooks.VectorChain.internalProceed(VectorChain.kt:79)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.matrix.vector.impl.hooks.VectorChain.proceed(VectorChain.kt:55)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.matrix.vector.impl.hooks.VectorNativeHooker.callback(VectorNativeHooker.kt:191)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at LSPatch_.k(Dobby)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at org.telegram.messenger.x8.run(r8-map-id-ad9db918978fad2d328b506b721ae174292ed994e420226feb7a9c1bb6ce1db2:29)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+11-21 16:31:52.669 10658 10658 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+--
+11-21 16:34:58.395 11491 11491 D AndroidRuntime: Shutting down VM
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: FATAL EXCEPTION: main
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: Process: momo.gram:widgets:org.telegram.utils.twidget.WidgetEngineService, PID: 11491
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: java.lang.RuntimeException: Unable to create service org.telegram.utils.twidget.WidgetEngineService: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4664)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2264)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: Caused by: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at rp.m(R8$$SyntheticClass:3)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at org.telegram.utils.twidget.WidgetEngineService.onCreate(WidgetEngineService.java:121)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4651)
+11-21 16:34:58.395 11491 11491 E AndroidRuntime: 	... 9 more
+11-21 16:34:58.395 11491 11491 E nekox   : from Thread[main,5,main]
+11-21 16:34:58.395 11491 11491 E nekox   : java.lang.RuntimeException: Unable to create service org.telegram.utils.twidget.WidgetEngineService: java.lang.IllegalStateException: libtwidget is missing
+11-21 16:34:58.395 11491 11491 E nekox   : 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4664)
+11-21 16:34:58.395 11491 11491 E nekox   : 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+11-21 16:34:58.395 11491 11491 E nekox   : 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2264)
+11-21 16:34:58.395 11491 11491 E nekox   : 	at android.os.Handler.dispatchMessage(Handler.java:106)
+11-21 16:34:58.395 11491 11491 E nekox   : 	at android.os.Looper.loopOnce(Looper.java:205)
+11-21 16:34:58.395 11491 11491 E nekox   : 	at android.os.Looper.loop(Looper.java:294)
+11-21 16:34:58.395 11491 11491 E nekox   : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-21 16:34:58.395 11491 11491 E nekox   : 	at java.lang.reflect.Method.invoke(Native Method)
+11-21 16:34:58.395 11491 11491 E nekox   : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-21 16:34:58.395 11491 11491 E nekox   : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-21 16:34:58.395 11491 11491 E nekox   : Caused by: java.lang.IllegalStateException: libtwidget is missing

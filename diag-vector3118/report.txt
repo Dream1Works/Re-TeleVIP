@@ -1,0 +1,38 @@
+Re: TeleVIP / Vector canary 3118 / org.telegram.messenger - diagnosis run 2026-11-13
+==================================================================================
+Result: NO DATA COLLECTED - no device or emulator was connected.
+
+1. adb devices -l (~/Library/Android/sdk/platform-tools/adb; adb is not on PATH)
+   -> "List of devices attached" (empty). The adb daemon was not running and was started by this check.
+   No qemu/emulator process was running. No Android phone showed up on USB.
+   So steps 1-2 (getprop, dumpsys package, Vector logs, logcat) could not be run.
+
+2. Offline context (read only, nothing changed):
+   - Local AVDs: ~/.android/avd/usee-api37 (not TeleVIP's); TeleVIP emulators live in
+     ~/Documents/televip-emulator/avd.nosync (root AVD port 5580, non-root "tvplay" port 5582).
+   - Vector on the TeleVIP root emulator is v2.2 build 3080 (downloads.nosync/vector.zip,
+     logs/vector-install.log), NOT canary 3118. The emulator's org.telegram.messenger.web is an
+     LSPatch build (not in Vector scope), and "tvplay" is non-root with an LSPatched Play Telegram.
+     So no local setup reproduces "Play Telegram + Vector 3118".
+   - Module scope list (Re-TeleVIP-dev app/src/main/resources/META-INF/xposed/scope.list) does
+     include org.telegram.messenger (first entry); java_init.list = com.my.televip.xposed.TeleVipModule.
+     So the package is declared; the failure is not a missing scope entry in the APK.
+
+3. Needed to continue: plug in the device that shows the problem (USB debugging on, with
+   root/su allowed for the shell), or OK to boot an emulator and install Vector 3118 there
+   (that would change the emulator, which this read-only brief did not allow).
+
+=== Update 2026-11-13 (fix request) ===
+Video: Vector manager home shows "2.2 (3080)" (stable), not 3118. Re: TeleVIP 1.5.88 enabled, scope
+ticks Telegram (org.telegram.messenger), Telegram web, Telegram X. The video shows only settings, no failure.
+
+Reproduction attempts (all PASS: module attaches, hook health 28 resolved / 0 missing):
+- Android 17 AVD (emulator-5584), Vector canary 3112, original Play Telegram 13.2.0 (72791, splits), module 1.5.88 release.
+- Same AVD, Vector canary 3118 Release (sha256 3f660203...b85d3a, verified against the GitHub digest), Play Telegram 13.2.0.
+- Same AVD + 3118, Telegram 13.2.2 (73039, telegram.org, released 2026-11-12).
+- Android 14 TeleVIP AVD (emulator-5580), Vector 3118, Nekogram 13.1.1.
+- Offline resolver (ClientApkTest): Play 13.2.0, web 13.2.0 and web 13.2.2 all report "Every feature reaches its code".
+
+Conclusion: not reproducible; nothing in the module to change yet. Need the failing phone's logs.
+State left behind: TeleVIP AVD now runs Vector 3118 (was 3080); the Android 17 AVD runs 3118 (was 3112)
+and has Play Telegram 13.2.0 + Telegram web 13.2.2 + Re: TeleVIP 1.5.88 installed and scoped.

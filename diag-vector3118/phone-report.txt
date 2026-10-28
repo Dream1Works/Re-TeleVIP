@@ -1,0 +1,214 @@
+Generated Fri Nov 13 14:50:41 UTC 2026
+=== 1. device ===
+List of devices attached
+65161JEA313132         device usb:1048576X product:stallion model:Pixel_10a device:stallion transport_id:6
+
+17
+google/stallion/stallion:17/CP3A.261005.005/16271449:user/release-keys
+Users:
+	UserInfo{0:Faisal:4c13} running
+
+=== 2. packages ===
+--- org.telegram.messenger
+package:org.telegram.messenger uid:10406
+--- org.telegram.messenger.web
+--- org.thunderdog.challegram
+--- org.telegram.plus
+package:org.telegram.plus uid:10401
+--- cmd package list (telegram)
+package:org.telegram.plus versionCode:22700 uid:10401
+package:tw.nekomimi.nekogram versionCode:73030 uid:10398
+package:org.telegram.messenger versionCode:73031 uid:10406
+--- dumpsys org.telegram.messenger
+    codePath=/data/app/~~u_6f-gSySpTwQPOASRnXLA==/org.telegram.messenger-aANWyxCJYBvuNTq54B7pgQ==
+    versionCode=73031 minSdk=23 targetSdk=36
+    versionName=13.2.2
+    splits=[base, config.arm64_v8a, config.xxhdpi]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    installerPackageName=com.android.vending
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    User 0: ceDataInode=349203 deDataInode=63368 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    User 0:
+--- dumpsys org.telegram.messenger.web
+--- dumpsys org.thunderdog.challegram
+--- dumpsys org.telegram.plus
+    codePath=/data/app/~~FtNt2ZDfs2fjIvZ6eXODVA==/org.telegram.plus-CfHR5VElXkxmN0i-ThsgYQ==
+    versionCode=22700 minSdk=23 targetSdk=36
+    versionName=13.2.2.0
+    splits=[base, config.arm64_v8a, config.xxhdpi]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    installerPackageName=com.android.vending
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION LARGE_HEAP ]
+    User 0: ceDataInode=476465 deDataInode=341385 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    User 0:
+
+=== 3. vector manager / HMA ===
+package:com.tsng.hidemyapplist uid:10407
+--- su check
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+
+=== 4. HMA ===
+drwx------  3 system       system            3452 2026-11-08 12:10 hide_my_applist_sgscxwoowceskplm
+/data/misc/systemkeys/hide_my_applist_ghcgjenvunobkidl
+/data/misc/profiles/ref/com.tsng.hidemyapplist
+/data/misc/56d3445d-2b17-4afd-ab7c-490d1762e7f3/lib/com.tsng.hidemyapplist
+/data/misc/hide_my_applist_sgscxwoowceskplm
+/data/misc/f9c0f04c-02c8-4940-93cf-c88aab91a6f6/lib/com.tsng.hidemyapplist
+/data/system/package_cache/08cb2fe12fa9cb8ac1898fed184415c7abfe4b8a/com.tsng.hidemyapplist-Lu2e_ZCpeXyYpO2xy4SjrQ==-0-1736158393
+total 613
+drwx------  3 system system   3452 2026-11-08 12:10 .
+drwxrwx--t 70 system misc     3452 2026-11-06 01:49 ..
+-rw-r--r--  1 system system 155779 2026-11-08 11:58 config.json
+-rw-------  1 system system   1051 2026-11-08 12:06 filter_count.json
+drwx------  2 system system   3452 2026-11-08 12:10 log
+-r--------  1 system system 424440 2026-11-08 12:10 maps_module_thread.txt
+-rw-------  1 system system  22405 2026-11-08 12:10 preset_cache_v2.json
+-rw-------  1 system system     33 2026-11-08 12:10 status.json
+--- /data/adb
+total 5899
+drwx------ 18 root   root      3452 2026-11-13 17:27 .
+drwxrwx--x 51 system system    4096 2026-11-11 11:48 ..
+-rw-------  1 root   root        14 2026-09-09 22:09 .privacykit_trial_start
+drwxr-xr-x  6 root   root      3452 2026-11-13 17:34 Box-Brain
+drwx------  2 root   root      3452 2026-11-07 22:33 HMA
+drwx------  3 root   root      3452 2026-08-29 21:18 Vault
+drwxr-xr-x  2 root   root      3452 2026-09-10 11:41 display
+drwx------  7 root   root      3452 2026-11-11 11:48 ksu
+-rwxr-xr-x  1 root   root   5970920 2026-11-13 17:27 ksud
+drwx------  6 root   root      3452 2026-11-11 11:48 lspd
+drwxr-xr-x 11 root   root      3452 2026-11-10 21:49 modules
+drwx------  2 root   root      3452 2026-11-10 21:49 modules_update
+drwxr-xr-x  2 root   root      3452 2026-08-14 18:33 post-fs-data.d
+drwxrwxrwx  2 root   root      3452 2026-08-14 00:03 recovery_backups
+drwxr-xr-x  3 root   root      3452 2026-11-10 21:49 rvhc
+drwxr-xr-x  2 root   root      3452 2026-09-04 18:28 service.d
+drwx------  4 root   root      3452 2026-11-13 17:50 teesim
+drwxr-xr-x  3 root   root      3452 2026-11-08 19:20 tricky_store
+drwxr-xr-x  2 root   root      3452 2026-08-11 10:07 zygisk-detach
+drwxr-xr-x  2 root   root      3452 2026-11-11 11:48 zygisksu
+total 33
+drwxr-xr-x 11 root root 3452 2026-11-10 21:49 .
+drwx------ 18 root root 3452 2026-11-13 17:27 ..
+drwxr-xr-x  4 root root 3452 2026-09-10 11:41 Kryptonite
+drwxr-xr-x  3 root root 3452 2026-08-14 18:24 abootloop
+drwxr-xr-x  2 root root 3452 2026-11-10 21:49 music-morphe-jhc-arm64
+drwxr-xr-x  4 root root 3452 2026-11-08 19:21 playintegrityfix
+drwxr-xr-x  4 root root 3452 2026-10-24 18:25 teesim
+drwxr-xr-x  2 root root 3452 2026-11-10 21:48 youtube-morphe-jhc
+drwxr-xr-x  5 root root 3452 2026-09-22 00:27 zygisk-detach
+drwxr-xr-x  6 root root 3452 2026-11-11 11:48 zygisk_vector
+drwxr-xr-x  5 root root 3452 2026-11-07 20:48 zygisksu
+--- /data/adb/lspd
+
+-rwx------ 1 root root  676 2026-11-11 11:48 /data/adb/lspd/cli
+-rw------- 1 root root    0 2026-08-14 18:38 /data/adb/lspd/lock
+
+/data/adb/lspd:
+total 22
+drwx------  6 root root 3452 2026-11-11 11:48 .
+drwx------ 18 root root 3452 2026-11-13 17:27 ..
+srwxrwxrwx  1 root root    0 2026-11-11 11:48 .cli_sock
+-rwx------  1 root root  676 2026-11-11 11:48 cli
+drwxrwxrwx  2 root root 3452 2026-11-11 11:48 config
+-rw-------  1 root root    0 2026-08-14 18:38 lock
+drwxrwxrwx  2 root root 3452 2026-11-11 11:48 log
+drwxrwxrwx  2 root root 3452 2026-11-10 11:07 log.old
+drwxrwxrwx  3 root root 3452 2026-09-09 12:12 modules
+
+/data/adb/lspd/config:
+total 546
+drwxrwxrwx 2 root root   3452 2026-11-11 11:48 .
+drwx------ 6 root root   3452 2026-11-11 11:48 ..
+-rw-rw---- 1 root root  73728 2026-11-12 11:35 modules_config.db
+-rw------- 1 root root      0 2026-08-14 18:38 modules_config.db-journal
+-rw-rw---- 1 root root  32768 2026-11-13 17:28 modules_config.db-shm
+-rw-rw---- 1 root root 444992 2026-11-13 17:28 modules_config.db-wal
+
+/data/adb/lspd/log:
+total 1054
+drwxrwxrwx 2 root root   3452 2026-11-11 11:48 .
+drwx------ 6 root root   3452 2026-11-11 11:48 ..
+-rw-rw-rw- 1 root root 836199 2026-11-11 11:48 kmsg.log
+-rwxrwx--- 1 root root 100118 2026-11-13 17:50 modules_2026-11-11T11:48:10.74471.log
+-rw-rw-rw- 1 root root  38733 2026-11-11 11:48 props.txt
+-rwxrwx--- 1 root root  89764 2026-11-13 17:50 verbose_2026-11-11T11:48:10.742532.log
+
+/data/adb/lspd/log.old:
+total 1714
+drwxrwxrwx 2 root root   3452 2026-11-10 11:07 .
+drwx------ 6 root root   3452 2026-11-11 11:48 ..
+-rw-rw-rw- 1 root root 836202 2026-11-10 11:07 kmsg.log
+-rwxrwx--- 1 root root  56108 2026-11-11 11:47 modules_2026-11-10T11:07:37.48251.log
+-rw-rw-rw- 1 root root  38733 2026-11-10 11:07 props.txt
+-rwxrwx--- 1 root root 808574 2026-11-10 14:45 verbose_2026-11-10T11:07:37.476857.log
+
+/data/adb/lspd/modules:
+total 9
+drwxrwxrwx 3 root root 3452 2026-09-09 12:12 .
+drwx------ 6 root root 3452 2026-11-11 11:48 ..
+drwxrwxrwx 3 root root 3452 2026-09-09 12:12 0
+
+=== 6. Vector CLI (read-only) ===
+Vector CLI 2.2
+Framework Version: 2.2
+Version Code: 3118
+API Version: 102
+Enabled Modules: 9
+Status Notification: false
+PACKAGE                           UID    STATUS 
+------------------------------------------------
+com.keshav.capturesposed          10369  enabled
+com.noobexon.xposedfakelocation   10368  enabled
+com.tsng.hidemyapplist            10407  enabled
+com.waenhancer                    10389  enabled
+io.github.auag0.hidemocklocation  10321  enabled
+io.github.i2B4G10.NoLockQS        10362  enabled
+io.github.re_televip.televip      10403  enabled
+one.dot.rex                       10376  enabled
+ps.reso.instaeclipse              10240  enabled
+APP_PACKAGE           USER_ID
+-----------------------------
+org.telegram.plus     0      
+tw.nekomimi.nekogram  0      
+{
+  "data": [
+    {
+      "APP_PACKAGE": "org.telegram.plus",
+      "USER_ID": 0
+    },
+    {
+      "APP_PACKAGE": "tw.nekomimi.nekogram",
+      "USER_ID": 0
+    }
+  ],
+  "isFdAttached": false,
+  "success": true
+}
+APP_PACKAGE  USER_ID
+--------------------
+system       0      
+
+=== 4b. HMA details (files pulled to ./hma/) ===
+HMA package com.tsng.hidemyapplist 3.8.3.r520 uid 10407, installed 2026-11-08 12:49:35.
+HMA data dir /data/misc/hide_my_applist_sgscxwoowceskplm:
+  status.json = {"workMode":1,"managerUid":10406}   <-- 10406 is NOW org.telegram.messenger's uid
+  runtime.log/old.log last written 2026-11-08 12:05 / 12:10, both say
+  "The manager app signature is verified successfully, uid: 10406" (the HMA install that existed before the 12:49 reinstall).
+  Nothing written since: no HMA log for the 2026-11-10 or 2026-11-11 boots, though Vector loaded
+  com.tsng.hidemyapplist into system_server on 11-10 ("Loaded module ... successfully").
+Telegram (org.telegram.messenger) installed 2026-11-11 11:20:20 and got the freed uid 10406.
+config.json (configVersion 94): Telegram is a HMA *target* (scope entry org.telegram.messenger -> hide root/xposed apps FROM Telegram).
+  Telegram is NOT in "Meow Blacklist 9.0" (it does list com.my.televip and org.lsposed.manager).
+  Telegram IS in "Meow Whitelist 9.0", which applies only to net.one97.paytm.
+  No scope entry for com.android.shell, android, systemui or any Vector/LSPosed package.
+Vector scope for com.tsng.hidemyapplist: system/0.
+
+=== 5b. Visibility checks ===
+shell uid (2000) pm list packages --user 0: 446 pkgs, includes org.telegram.messenger
+root pm list packages --user 0: 446 pkgs, includes org.telegram.messenger
+VectorManager (runs as uid 2000) 2026-11-13 17:36:19: "modules: scanned 446 packages in 7ms, opened 35"
+  -> same count as pm, so the manager's getInstalledPackages result does include Telegram.
+Vector daemon (root, pid 1571) ConfigCache warnings: only "PackageParser failed ... using fallback ApplicationInfo"
+  for capturesposed, hidemocklocation, NoLockQS, hidemyapplist. No error mentioning Telegram.
+Vector DB (pulled to ./vdb/): televip mid=12 enabled, scope = org.telegram.plus/0, tw.nekomimi.nekogram/0 only. auto_include empty.
+KSU allowlist: no profile for org.telegram.messenger (televip module has one).

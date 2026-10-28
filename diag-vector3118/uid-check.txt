@@ -1,0 +1,27 @@
+=== uid follow-up Fri Nov 13 14:59:22 UTC 2026 ===
+--- 1
+/system/bin/sh: syntax error: unexpected 'do'
+--- 2 user_de
+drwx------  4 10407 10407 3452 2026-11-08 12:49 com.tsng.hidemyapplist
+drwx------  5 10406 10406 3452 2026-11-11 11:20 org.telegram.messenger
+--- 2 user
+drwx------  6 10407 10407 3452 2026-11-08 12:55 com.tsng.hidemyapplist
+drwx------ 10 10406 10406 3452 2026-11-11 11:20 org.telegram.messenger
+--- 3
+    appId=10407
+    codePath=/data/app/~~MO7Zc1_ChOm_yCCLbClf-A==/com.tsng.hidemyapplist-Lu2e_ZCpeXyYpO2xy4SjrQ==
+    lastUpdateTime=2026-11-08 12:49:35
+      firstInstallTime=2026-11-08 12:49:35
+--- 4
+/system/bin/sh: 10407: inaccessible or not found
+--- 5 other dirs owned by 10406
+--- 1 (per path)
+10407:10407 /data/user_de/0/com.tsng.hidemyapplist
+10407:10407 /data/user/0/com.tsng.hidemyapplist
+10407:10407 /data/data/com.tsng.hidemyapplist
+10406:10406 /data/user_de/0/org.telegram.messenger
+10406:10406 /data/user/0/org.telegram.messenger
+--- 4
+org.telegram.messenger 10406 0 /data/user/0/org.telegram.messenger default:targetSdkVersion=36 3002,3003 0 73031 1 com.android.vending
+com.tsng.hidemyapplist 10407 0 /data/user/0/com.tsng.hidemyapplist default:targetSdkVersion=37 3003 0 520 1 com.google.android.packageinstaller
+--- 5 (wider)

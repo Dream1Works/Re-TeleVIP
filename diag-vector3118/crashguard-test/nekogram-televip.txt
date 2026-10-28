@@ -1,0 +1,28 @@
+11-13 18:53:13.074 V/VectorModuleManager(17951): Loading class class com.my.televip.xposed.TeleVipModule
+11-13 18:53:13.105 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram attached to tw.nekomimi.nekogram | backend=modern-102 | framework=Vector 2.2 (api 102) | modulePath=/data/app/~~5iJHwFmxLhLPz3YkON5Rbg==/io.github.re_televip.televip-7qymH9Kdgf93qibVzWN68g==/base.apk
+11-13 18:53:13.203 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram client Nekogram is 13.2.2 (73030), checked build is 12.10.6 (71120) - names are being resolved from the running APK
+11-13 18:53:13.203 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram obfuscation: build 73030, resolved 418 symbols from the APK in 0 ms (cached)
+11-13 18:53:13.269 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram Not in this build: org.telegram.ui.Components.RecyclerListView (only the Telegram 13.2.2 RecyclerView crash guard looks it up; builds that rename the list class skip the guard and keep the client's own list behaviour)
+11-13 18:53:13.277 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram hide seen: mention reads go through (h3)
+11-13 18:53:13.277 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram topic reads: keeping topics' read positions while Hide seen is on (u)
+11-13 18:53:13.295 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram edit history: watching 1 putMessages(ArrayList, ...) overload(s) for your own edits
+11-13 18:53:13.299 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] not in this build (fallback in use): SecretMediaViewer#openMedia
+11-13 18:53:13.302 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram liquid glass: watching power saving's switches (nu0#u)
+11-13 18:53:13.303 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram chat glass: clarity follows its slider (ui0#w)
+11-13 18:53:13.304 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram chat glass: blur follows its slider (ie3#c, 2)
+11-13 18:53:13.304 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram chat glass: sharp wallpaper follows its switch (awe#c)
+11-13 18:53:13.305 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram profile tab: preload follows its switch (org.telegram.ui.MainTabsActivity)
+11-13 18:53:13.306 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram o7c has no constructor in this build; its empty answer is made without one
+11-13 18:53:13.313 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram jeb has no constructor in this build; its empty answer is made without one
+11-13 18:53:13.319 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram content saving: private chats with Disable Sharing are unlocked too (B2)
+11-13 18:53:13.325 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram content saving: clearing noforwards as messages are built (10 MessageObject constructors) and Disable Sharing as profiles are read (1 readers)
+11-13 18:53:13.327 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram Telegram Premium: story posting goes as the account (3)
+11-13 18:53:13.333 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram Not in this build: org.telegram.ui.SettingsActivity$SettingCell (only paints the app icon on TeleVip's row)
+11-13 18:53:13.338 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram update compatibility check: 2 update taps watched
+11-13 18:53:13.339 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram hook health: 39 resolved, 0 drifted, 0 missing, 3 not in this build (fallback in use)
+11-13 18:53:13.339 I/TeleVip (17951):   not in this build (covered another way): org.telegram.ui.Components.RecyclerListView, SecretMediaViewer#openMedia, org.telegram.ui.SettingsActivity$SettingCell
+11-13 18:53:13.379 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram liquid glass: on, with the chat blur it is drawn on
+11-13 18:53:13.379 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram liquid glass: on, with the chat blur it is drawn on
+11-13 18:53:13.410 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] [Warning] pkgName: tw.nekomimi.nekogram Not found org.telegram.ui.ActionBar.ActionBar, org.telegram.ui.ActionBar.ActionBar Your Telegram client may be an incompatible version with TeleVip. Please download the latest version that is compatible with TeleVip.
+11-13 18:53:13.876 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram suspend updates: weekly client check list fetched
+11-13 18:53:16.542 I/TeleVip (17951): io.github.re_televip.televip: [TeleVip] pkgName: tw.nekomimi.nekogram profile tab: the tab pager was not recognised, so the tab is built when opened
