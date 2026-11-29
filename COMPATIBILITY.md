@@ -3,7 +3,7 @@
 <!-- compat:start -->
 ### 📱 Supported clients
 
-Newest version of each client that every feature was checked against (checked 2026-11-28):
+Newest version of each client that every feature was checked against (checked 2026-11-29):
 
 | Client | Newest supported |
 |---|---|
