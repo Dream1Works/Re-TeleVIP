@@ -3,14 +3,14 @@
 <!-- compat:start -->
 ### 📱 Supported clients
 
-Newest version of each client that every feature was checked against (checked 2026-11-29):
+Newest version of each client that every feature was checked against (checked 2026-11-30):
 
 | Client | Newest supported |
 |---|---|
-| Telegram | `13.3.1` |
+| Telegram | `13.4.0` |
 | Nekogram | `13.2.2` |
 | Cherrygram | `13.2.2` |
-| Nagram | `13.1.1` |
+| Nagram | `13.2.2` |
 | NagramX | `12.9.2` |
 | Forkgram | `13.2.3.0` |
 | Forkgram Classic | `13.1.6.0` |
