@@ -3,12 +3,12 @@
 <!-- compat:start -->
 ### 📱 Supported clients
 
-Newest version of each client that every feature was checked against (checked 2026-11-30):
+Newest version of each client that every feature was checked against (checked 2026-12-04):
 
 | Client | Newest supported |
 |---|---|
-| Telegram | `13.4.0` |
-| Nekogram | `13.2.2` |
+| Telegram | `13.4.4` |
+| Nekogram | `13.4.1` |
 | Cherrygram | `13.2.2` |
 | Nagram | `13.2.2` |
 | NagramX | `12.9.2` |
@@ -18,7 +18,7 @@ Newest version of each client that every feature was checked against (checked 20
 | Momogram | `13.2.2` |
 | Plus Messenger | `13.2.2.2` |
 | Graph Messenger | `13.2.2.2` |
-| EntinyGram | `13.2.2` |
+| EntinyGram | `13.4.0` |
 
 <sub>Updated automatically after every release, every Monday and every Thursday.</sub>
 <!-- compat:end -->

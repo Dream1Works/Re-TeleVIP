@@ -1,6 +1,6 @@
 {
-  "checked": "2026-11-30",
-  "module": "1.8.2",
+  "checked": "2026-12-04",
+  "module": "1.8.3",
   "clients": {
     "ir.ilmili.telegraph": {
       "ok": [
@@ -16,7 +16,7 @@
     },
     "momo.gram": {
       "ok": [
-        "13.2.2-4b55244698"
+        "13.2.2-0e54809927"
       ],
       "broken": []
     },
@@ -52,7 +52,7 @@
     },
     "org.telegram.messenger.web": {
       "ok": [
-        "13.4.0"
+        "13.4.4"
       ],
       "broken": []
     },
@@ -64,13 +64,13 @@
     },
     "tw.nekomimi.nekogram": {
       "ok": [
-        "13.2.2"
+        "13.4.1"
       ],
       "broken": []
     },
     "ua.entaytion.entinygram": {
       "ok": [
-        "13.2.2-7a55404"
+        "13.4.0-b68565d"
       ],
       "broken": []
     },
