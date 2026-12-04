@@ -1,9 +1,9 @@
 {
-  "version": "1.8.2",
-  "apk": "TeleVip-1.8.2-release.apk",
-  "sha256": "677d08bdb6b42ba8d9deb6c1bf67c07f6f4bca6b3363d0365433a33e5e43a7ac",
+  "version": "1.8.3",
+  "apk": "TeleVip-1.8.3-release.apk",
+  "sha256": "46881064e9b3097f099bfde2d188e70fd120ddbb74888455fd0700405a85935f",
   "telegram": {
     "channel": "Revived_TeleVIP",
-    "post": 240
+    "post": 247
   }
 }
