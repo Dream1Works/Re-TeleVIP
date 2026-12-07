@@ -15,7 +15,7 @@ Newest version of each client that every feature was checked against (checked 20
 | iMe | `13.2.2` |
 | Mercurygram | `13.2.2.1` |
 | Momogram | `13.4.4` |
-| Nagram | `13.2.2` |
+| Nagram | `13.4.4` |
 | NagramX | `12.9.2` |
 | Nekogram | `13.4.4` |
 | Nicegram | `1.66.1` |

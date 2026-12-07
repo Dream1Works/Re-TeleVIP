@@ -9,10 +9,10 @@
       "broken": []
     },
     "com.iMe.android": {
-      "ok": [
-        "13.2.2"
-      ],
-      "broken": []
+      "ok": [],
+      "broken": [
+        "13.4.4"
+      ]
     },
     "com.xplus.messenger": {
       "ok": [
@@ -106,7 +106,7 @@
     },
     "xyz.nextalone.nagram": {
       "ok": [
-        "13.2.2"
+        "13.4.4"
       ],
       "broken": []
     }
