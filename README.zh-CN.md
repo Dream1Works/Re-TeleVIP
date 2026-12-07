@@ -178,6 +178,12 @@
   <td align="center" valign="top" width="150"><img src=".github/assets/clients/graph.png" width="56" height="56" alt=""><br><b>Graph Messenger</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fir.ilmili.telegraph" alt="已检查的最新版本"></td>
   <td align="center" valign="top" width="150"><img src=".github/assets/clients/entinygram.png" width="56" height="56" alt=""><br><b>EntinyGram</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fua.entaytion.entinygram" alt="已检查的最新版本"></td>
 </tr>
+<tr>
+  <td align="center" valign="top" width="150"><img src=".github/assets/clients/nicegram.png" width="56" height="56" alt=""><br><b>Nicegram</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fapp.nicegram" alt="已检查的最新版本"></td>
+  <td align="center" valign="top" width="150"><img src=".github/assets/clients/ime.png" width="56" height="56" alt=""><br><b>iMe</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fcom.iMe.android" alt="已检查的最新版本"></td>
+  <td align="center" valign="top" width="150"><img src=".github/assets/clients/turrit.png" width="56" height="56" alt=""><br><b>Turrit</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Forg.telegram.group" alt="已检查的最新版本"></td>
+  <td align="center" valign="top" width="150"><img src=".github/assets/clients/xplus.png" width="56" height="56" alt=""><br><b>XPlus</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fcom.xplus.messenger" alt="已检查的最新版本"></td>
+</tr>
 </table>
 
 <sub>完整列表见 [COMPATIBILITY.md](COMPATIBILITY.md)，每个版本的发布说明末尾也附有该列表。应用图标归各自项目所有，仅用于识别。</sub>

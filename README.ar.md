@@ -180,6 +180,12 @@
   <td align="center" valign="top" width="150"><img src=".github/assets/clients/graph.png" width="56" height="56" alt=""><br><b>Graph Messenger</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fir.ilmili.telegraph" alt="أحدث إصدار تم فحصه"></td>
   <td align="center" valign="top" width="150"><img src=".github/assets/clients/entinygram.png" width="56" height="56" alt=""><br><b>EntinyGram</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fua.entaytion.entinygram" alt="أحدث إصدار تم فحصه"></td>
 </tr>
+<tr>
+  <td align="center" valign="top" width="150"><img src=".github/assets/clients/nicegram.png" width="56" height="56" alt=""><br><b>Nicegram</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fapp.nicegram" alt="أحدث إصدار تم فحصه"></td>
+  <td align="center" valign="top" width="150"><img src=".github/assets/clients/ime.png" width="56" height="56" alt=""><br><b>iMe</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fcom.iMe.android" alt="أحدث إصدار تم فحصه"></td>
+  <td align="center" valign="top" width="150"><img src=".github/assets/clients/turrit.png" width="56" height="56" alt=""><br><b>Turrit</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Forg.telegram.group" alt="أحدث إصدار تم فحصه"></td>
+  <td align="center" valign="top" width="150"><img src=".github/assets/clients/xplus.png" width="56" height="56" alt=""><br><b>XPlus</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fcom.xplus.messenger" alt="أحدث إصدار تم فحصه"></td>
+</tr>
 </table>
 
 <sub>القائمة الكاملة: [COMPATIBILITY.md](COMPATIBILITY.md)، وتجدها أيضًا في نهاية ملاحظات كل إصدار. أيقونات التطبيقات ملك لمشاريعها، وتُعرض للتعريف بها فقط.</sub>
