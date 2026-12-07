@@ -1,7 +1,25 @@
 {
-  "checked": "2026-12-04",
-  "module": "1.8.3",
+  "checked": "2026-12-07",
+  "module": "1.9",
   "clients": {
+    "app.nicegram": {
+      "ok": [
+        "1.66.1"
+      ],
+      "broken": []
+    },
+    "com.iMe.android": {
+      "ok": [
+        "13.2.2"
+      ],
+      "broken": []
+    },
+    "com.xplus.messenger": {
+      "ok": [
+        "13.3.2"
+      ],
+      "broken": []
+    },
     "ir.ilmili.telegraph": {
       "ok": [
         "13.2.2.2"
@@ -16,7 +34,7 @@
     },
     "momo.gram": {
       "ok": [
-        "13.2.2-0e54809927"
+        "13.4.4-97800d2"
       ],
       "broken": []
     },
@@ -34,13 +52,19 @@
     },
     "org.forkgram.classic": {
       "ok": [
-        "13.1.6.0"
+        "13.3.1.0"
       ],
       "broken": []
     },
     "org.forkgram.messenger": {
       "ok": [
         "13.2.3.0"
+      ],
+      "broken": []
+    },
+    "org.telegram.group": {
+      "ok": [
+        "1.9.0.4.9"
       ],
       "broken": []
     },
@@ -52,7 +76,7 @@
     },
     "org.telegram.messenger.web": {
       "ok": [
-        "13.4.4"
+        "13.4.6"
       ],
       "broken": []
     },
@@ -64,7 +88,7 @@
     },
     "tw.nekomimi.nekogram": {
       "ok": [
-        "13.4.1"
+        "13.4.4"
       ],
       "broken": []
     },
