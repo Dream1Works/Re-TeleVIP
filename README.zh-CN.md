@@ -26,7 +26,7 @@
 
 <a href="https://re-televip.cc"><img src=".github/assets/website.jpg" width="820" alt="Re: TeleVIP 官网 re-televip.cc"></a>
 
-<sub>功能介绍、高级版和安装指南（中文、English、العربية）请访问 <b><a href="https://re-televip.cc">re-televip.cc</a></b>。</sub>
+<sub>功能介绍、高级版和安装指南（22 种语言）请访问 <b><a href="https://re-televip.cc">re-televip.cc</a></b>。</sub>
 
 </div>
 
@@ -72,9 +72,14 @@
   <td align="center">关闭动态</td>
   <td align="center">消息详情 ⭐</td>
 </tr>
+<tr>
+  <td align="center">隐藏底栏标签</td>
+  <td align="center">自动翻译聊天 ⭐</td>
+  <td align="center">导出全部聊天 ⭐</td>
+</tr>
 </table>
 
-<sub>⭐ = 高级版功能，其余全部免费。从 1.7 起，“解锁受限聊天的保存”和本地 Telegram Premium 均免费。所有设置都在客户端自带<b>设置</b>页顶部的 <b>Re: TeleVIP 设置 🛸</b> 中，支持 22 种语言。</sub>
+<sub>⭐ = 高级版功能，其余全部免费。所有设置都在客户端自带<b>设置</b>页顶部的 <b>Re: TeleVIP 设置 🛸</b> 中，支持 22 种语言。</sub>
 
 <br>
 
@@ -84,9 +89,9 @@
 
 | 💎 新增内容 | 💵 价格 |
 |---|---|
-| 已删除消息的加密云备份 · 实时广告和诈骗名单 · 不限量保留已删除消息（免费版：50 MB）· 隐藏我的号码 · 保存阅后即焚媒体 · 消息详情 · 导出设置，以及更多 | **$1.99**/月 · **$9.99**/6 个月 · **$17.99**/年 · **$19.99** 一年，一次性付款<br><sub>支持银行卡、PayPal、Apple/Google Pay、微信支付或 USDT（TRC20 或 TON）</sub> |
+| 已删除消息的加密云备份 · 实时广告和诈骗名单 · 不限量保留已删除消息（免费版：50 MB）· 隐藏我的号码 · 保存阅后即焚媒体 · 导出全部聊天 · 自动翻译 · 消息详情 · 导出设置，以及更多 | **$1.99**/月 · **$9.99**/6 个月 · **$17.99**/年<br><sub>一次性付款，不会自动续费。支持加密货币（USDT、USDC、BTC、ETH、SOL、TON 或 TRX，8 条网络），6 个月和年度方案也可用银行卡支付</sub> |
 
-可在 **Re: TeleVIP → 高级版** 或 **[re-televip.cc](https://re-televip.cc/#pricing)** 购买。一份订阅对应一部手机。随时可以取消，14 天内全额退款。<br>
+可在 **Re: TeleVIP → 高级版** 或 **[re-televip.cc](https://re-televip.cc/#pricing)** 购买。一份方案对应一部手机，最多 4 个 Telegram 账号，应用数量不限。14 天内全额退款。<br>
 📄 [条款](https://re-televip.cc/terms) · [隐私](https://re-televip.cc/privacy) · [退款](https://re-televip.cc/refunds)
 
 <br>
@@ -157,7 +162,7 @@
 ## 📱 支持的应用
 
 与应用内的列表相同，实时更新：每个徽章显示通过我们检查的最新版本。<br>
-每个应用每周检查两次新版本，每次 Re: TeleVIP 发布后也会检查。
+每个应用的新版本每周检查一次；Re: TeleVIP 的每项改动在发布前也会针对所有应用进行检查。
 
 <table>
 <tr>
