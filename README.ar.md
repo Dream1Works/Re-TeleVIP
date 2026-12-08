@@ -181,7 +181,7 @@
 </tr>
 <tr>
   <td align="center" valign="top" width="150"><img src=".github/assets/clients/nagram.png" width="56" height="56" alt=""><br><b>Nagram</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fxyz.nextalone.nagram" alt="أحدث إصدار تم فحصه"></td>
-  <td align="center" valign="top" width="150"><img src=".github/assets/clients/nagramx.png" width="56" height="56" alt=""><br><b>Nagram X</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fnu.gpu.nagram" alt="أحدث إصدار تم فحصه"></td>
+  <td align="center" valign="top" width="150"><img src=".github/assets/clients/nagramx.png" width="56" height="56" alt=""><br><b>NagramX</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fnu.gpu.nagram" alt="أحدث إصدار تم فحصه"></td>
   <td align="center" valign="top" width="150"><img src=".github/assets/clients/nekogram.png" width="56" height="56" alt=""><br><b>Nekogram</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Ftw.nekomimi.nekogram" alt="أحدث إصدار تم فحصه"></td>
   <td align="center" valign="top" width="150"><img src=".github/assets/clients/nicegram.png" width="56" height="56" alt=""><br><b>Nicegram</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fapp.nicegram" alt="أحدث إصدار تم فحصه"></td>
 </tr>
