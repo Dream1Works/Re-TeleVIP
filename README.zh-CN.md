@@ -77,6 +77,11 @@
   <td align="center">自动翻译聊天 ⭐</td>
   <td align="center">导出全部聊天 ⭐</td>
 </tr>
+<tr>
+  <td align="center">无需付费验证码登录 ⭐</td>
+  <td align="center"></td>
+  <td align="center"></td>
+</tr>
 </table>
 
 <sub>⭐ = 高级版功能，其余全部免费。所有设置都在客户端自带<b>设置</b>页顶部的 <b>Re: TeleVIP 设置 🛸</b> 中，支持 22 种语言。</sub>
@@ -89,7 +94,7 @@
 
 | 💎 新增内容 | 💵 价格 |
 |---|---|
-| 已删除消息的加密云备份 · 实时广告和诈骗名单 · 不限量保留已删除消息（免费版：50 MB）· 隐藏我的号码 · 保存阅后即焚媒体 · 导出全部聊天 · 自动翻译 · 消息详情 · 导出设置，以及更多 | **$1.99**/月 · **$9.99**/6 个月 · **$17.99**/年<br><sub>一次性付款，不会自动续费。支持加密货币（USDT、USDC、BTC、ETH、SOL、TON 或 TRX，8 条网络），6 个月和年度方案也可用银行卡支付</sub> |
+| 已删除消息的加密云备份 · 实时广告和诈骗名单 · 不限量保留已删除消息（免费版：50 MB）· 隐藏我的号码 · 保存阅后即焚媒体 · 无需付费验证码登录 · 导出全部聊天 · 自动翻译 · 消息详情 · 导出设置，以及更多 | **$1.99**/月 · **$9.99**/6 个月 · **$17.99**/年<br><sub>一次性付款，不会自动续费。支持加密货币（USDT、USDC、BTC、ETH、SOL、TON 或 TRX，8 条网络），6 个月和年度方案也可用银行卡支付</sub> |
 
 可在 **Re: TeleVIP → 高级版** 或 **[re-televip.cc](https://re-televip.cc/#pricing)** 购买。一份方案对应一部手机，最多 4 个 Telegram 账号，应用数量不限。14 天内全额退款。<br>
 📄 [条款](https://re-televip.cc/terms) · [隐私](https://re-televip.cc/privacy) · [退款](https://re-televip.cc/refunds)
