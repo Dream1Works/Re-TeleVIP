@@ -150,9 +150,14 @@
 
 1. 安装 **Re: TeleVIP** 和 **LSPatch** 管理器。
 2. 在 LSPatch 中点 **+**，选择你的 Telegram 客户端并选择修补模式：
-   - **本地模式**（Local）：由 LSPatch 提供模块。更新 Re: TeleVIP 后只需重启客户端。
-   - **集成模式**（Integrated）：勾选 **嵌入模块**（Embed modules）→ **Re: TeleVIP**。修补后的应用可以独立运行，但每次更新 Re: TeleVIP 都要重新修补。
+   - **本地模式**（Local，更易保持更新）：由 LSPatch 提供模块——请保持 LSPatch 管理器和 Re: TeleVIP 处于安装状态。
+   - **集成模式**（Integrated）：勾选 **嵌入模块**（Embed modules）→ **Re: TeleVIP**。修补后的应用可以独立运行，模块内置其中。
 3. 修补完成后安装生成的应用。如果是本地模式，还要在 LSPatch 的客户端页面里勾选 Re: TeleVIP。
+4. **Play Protect** 可能提示修补后的客户端“不安全”——它由你的 LSPatch 密钥签名，Google 不认识这个签名。点 **更多详情** → **仍然安装**。
+
+**保持更新：**
+- **Re: TeleVIP**：本地模式下，像普通更新一样安装新的 [APK](../../releases/latest)，然后**强制停止**客户端并重新打开——无需重新修补。集成模式下需要重新修补客户端；模块是内置的。
+- **Telegram 客户端**：每个新版本都要重新修补（Play 商店或客户端自带更新程序的更新无法覆盖修补后的应用）。新修补的版本可以直接覆盖安装旧修补版——签名相同——登录状态和聊天都会保留。
 
 **使用 16 KB 内存页的新手机**（很多 Android 15 及更高版本的手机，以及 Pixel 11 及更新机型）：LSPatch 1.2 放置自身库文件的方式会被这些手机拒绝，所以修补后的客户端一打开就会关闭。打开 **Re: TeleVIP** 应用（它有自己的图标，只在手机上装有 LSPatch 时显示；也可以点 LSPatch 中 Re: TeleVIP 旁边的 **Settings**），点你的客户端旁边的 **为这台手机修复**，Android 询问时点 **更新**。客户端会原地更新：聊天、设置和登录状态都会保留。这个按钮只在需要修复时出现，而且只适用于用 LSPatch 默认密钥修补的客户端；用你自己的密钥库修补的客户端，需要等 LSPatch 加入修复后重新修补（[LSPatch #141](https://github.com/JingMatrix/LSPatch/pull/141)）。
 
