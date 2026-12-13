@@ -40,7 +40,7 @@
 <g filter="url(#shadow)" transform="translate(44.5 57.5) scale(2.6)">
 <g clip-path="url(#squircle)">
     <rect x="0" y="0" width="108" height="108" fill="#FFD500"/>
-    <path d="M89,37 L78,85 L60,73 L51,83 L44,64 L34,55 Z" fill="#E8C000" stroke="#E8C000" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M89,37 L78,85 L60,73 L51,83 L44,64 L34,55 Z" fill="#D4A900" stroke="#D4A900" stroke-width="6" stroke-linejoin="round"/>
     <path d="M80,30 L69,78 L51,66 L42,76 L35,57 L25,48 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="11" stroke-linejoin="round"/>
     <path d="M25,48 L80,30 L35,57 Z" fill="#565A63"/>
     <path d="M35,57 L80,30 L42,76 Z" fill="#F99B1C"/>
