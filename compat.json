@@ -1,16 +1,16 @@
 {
-  "checked": "2026-12-11",
-  "module": "2.0",
+  "checked": "2026-12-13",
+  "module": "2.0.1",
   "clients": {
     "app.nicegram": {
       "ok": [
-        "1.67.0"
+        "1.67.1"
       ],
       "broken": []
     },
     "com.iMe.android": {
       "ok": [
-        "13.4.4"
+        "13.4.6"
       ],
       "broken": []
     },
@@ -22,7 +22,7 @@
     },
     "ir.ilmili.telegraph": {
       "ok": [
-        "13.2.2.2"
+        "13.4.6.1"
       ],
       "broken": []
     },
@@ -34,7 +34,7 @@
     },
     "momo.gram": {
       "ok": [
-        "13.4.4-97800d2"
+        "13.4.6-2173217"
       ],
       "broken": []
     },
@@ -100,7 +100,7 @@
     },
     "uz.unnarsx.cherrygram": {
       "ok": [
-        "13.2.2"
+        "13.4.6"
       ],
       "broken": []
     },
