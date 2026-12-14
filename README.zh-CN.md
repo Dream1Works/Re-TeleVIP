@@ -6,7 +6,7 @@
 
 <a href="https://re-televip.cc"><img src=".github/assets/banner.svg" width="100%" alt="Re: TeleVIP：为 Telegram 及其分支客户端提供隐私保护、广告屏蔽等功能"></a>
 
-**为 Telegram 及其分支客户端带来隐私保护、广告屏蔽和各种实用功能，<br>以 Vector / Xposed 模块的形式运行。**
+**理工科大学与培训中心的高级 Telegram 伴侣。<br>为 Telegram 及其分支客户端带来隐私保护、广告屏蔽和各种实用功能，以 Vector / Xposed 模块的形式运行。**
 
 [![版本](https://img.shields.io/github/v/release/Dream1Works/Re-TeleVIP?style=flat-square&label=release&color=FFD500&labelColor=1F2430)](../../releases/latest)
 [![下载量](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FDream1Works%2FRe-TeleVIP%2Fbadges%2Fdownloads.json&style=flat-square&labelColor=1F2430)](../../releases)
@@ -29,6 +29,8 @@
 <sub>功能介绍、高级版和安装指南（22 种语言）请访问 <b><a href="https://re-televip.cc">re-televip.cc</a></b>。</sub>
 
 </div>
+
+**Re: TeleVIP** 是 **Dream1Works** 出品的理工科大学高级工具：专为培训中心和技术教育打造的 Telegram 伴侣，由网络安全测试人员授权付费使用。它的所有功能都在你自己的手机上、针对你收到的消息和媒体运行 —— 与广告拦截器同属运行在用户设备上的工具 —— 其中的每一个选项，无论隐私、保存还是实用功能，都由你自己开启。
 
 <br>
 
@@ -94,7 +96,7 @@
 
 | 💎 新增内容 | 💵 价格 |
 |---|---|
-| 已删除消息的加密云备份 · 实时广告和诈骗名单 · 不限量保留已删除消息（免费版：50 MB）· 隐藏我的号码 · 保存阅后即焚媒体 · 无需付费验证码登录 · 导出全部聊天 · 自动翻译 · 消息详情 · 导出设置，以及更多 | **$1.99**/月 · **$9.99**/6 个月 · **$17.99**/年<br><sub>一次性付款，不会自动续费。支持加密货币（USDT、USDC、BTC、ETH、SOL、TON 或 TRX，8 条网络），6 个月和年度方案也可用银行卡支付</sub> |
+| 已删除消息的加密云备份 · 实时广告和诈骗名单 · 不限量保留已删除消息（免费版：50 MB）· 隐藏我的号码 · 保存阅后即焚媒体 · 无需付费验证码登录 · 导出全部聊天 · 自动翻译 · 消息详情 · 导出设置，以及更多 | **$1.99**/月 · **$9.99**/6 个月 · **$17.99**/年<br><sub>一次性付款，不会自动续费。支持加密货币（USDT、USDC、BTC、ETH、SOL、TON 或 TRX，8 条网络），6 个月和年度方案也可用银行卡、PayPal、Apple Pay、Google Pay、支付宝或微信支付</sub> |
 
 可在 **Re: TeleVIP → 高级版** 或 **[re-televip.cc](https://re-televip.cc/#pricing)** 购买。一份方案对应一部手机，最多 4 个 Telegram 账号，应用数量不限。14 天内全额退款。<br>
 📄 [条款](https://re-televip.cc/terms) · [隐私](https://re-televip.cc/privacy) · [退款](https://re-televip.cc/refunds)
@@ -135,6 +137,8 @@
 <div align="left">
 
 - <b>Vector 里看不到从 Google Play 安装的 Telegram，或者加载后没有效果？</b>Google Play 可能以流式（“incremental”）方式安装，而 Vector 不会把模块加载到这种安装中。请使用 <a href="https://telegram.org/android">telegram.org</a> 提供的 Telegram，或者用普通方式重新安装同样的文件：用 <code>adb shell pm path org.telegram.messenger</code> 查到路径，再用 <code>adb pull</code> 复制到电脑，然后用 <code>adb install-multiple -r --no-incremental</code> 安装。聊天记录和登录状态都会保留。之后 Play 的更新可能会让问题再次出现。
+
+- 有功能不如预期？**工具 → 帮助与支持 → 发送日志**会把 Re: TeleVIP 自身错误和应用内崩溃的简短记录发送到你选择的任意聊天或应用（同时复制到剪贴板），方便根据实际情况排查问题。
 
 - 从 1.0.x 升级？包名在 1.1.0 中已更改：安装新版本，卸载旧的 <i>TeleVip</i>（<code>com.my.televip</code>），然后在 Vector 中启用 <i>Re: TeleVIP</i>。
 
