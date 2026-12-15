@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-15",
-  "module": "2.0.1",
+  "module": "2.0.11",
   "clients": {
     "app.nicegram": {
       "ok": [
