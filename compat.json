@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13",
+  "checked": "2026-12-15",
   "module": "2.0.1",
   "clients": {
     "app.nicegram": {
@@ -58,13 +58,13 @@
     },
     "org.forkgram.messenger": {
       "ok": [
-        "13.4.5.0"
+        "13.4.7.0"
       ],
       "broken": []
     },
     "org.telegram.group": {
       "ok": [
-        "1.9.0.5.0"
+        "1.9.0.5.1"
       ],
       "broken": []
     },
@@ -94,7 +94,7 @@
     },
     "ua.entaytion.entinygram": {
       "ok": [
-        "13.4.6-71ffa46"
+        "13.4.6-c402281"
       ],
       "broken": []
     },
