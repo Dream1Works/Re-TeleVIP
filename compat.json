@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-15",
-  "module": "2.0.11",
+  "checked": "2026-12-16",
+  "module": "2.1.1",
   "clients": {
     "app.nicegram": {
       "ok": [
@@ -22,7 +22,7 @@
     },
     "ir.ilmili.telegraph": {
       "ok": [
-        "13.4.6.1"
+        "13.4.6.2"
       ],
       "broken": []
     },
