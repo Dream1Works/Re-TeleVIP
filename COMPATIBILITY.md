@@ -3,14 +3,14 @@
 <!-- compat:start -->
 ### 📱 Supported clients
 
-Newest version of each client that every feature was checked against (checked 2026-12-16):
+Newest version of each client that every feature was checked against (checked 2026-12-17):
 
 | Client | Newest supported |
 |---|---|
 | Cherrygram | `13.4.6` |
 | EntinyGram | `13.4.6` |
 | Forkgram | `13.4.7.0` |
-| Forkgram Classic | `13.3.5.0` |
+| Forkgram Classic | `13.3.10.0` |
 | Graph Messenger | `13.4.6.2` |
 | iMe | `13.4.6` |
 | Mercurygram | `13.2.2.1` |

@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-16",
-  "module": "2.1.1",
+  "checked": "2026-12-17",
+  "module": "2.2.0",
   "clients": {
     "app.nicegram": {
       "ok": [
@@ -52,7 +52,7 @@
     },
     "org.forkgram.classic": {
       "ok": [
-        "13.3.5.0"
+        "13.3.10.0"
       ],
       "broken": []
     },
