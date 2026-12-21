@@ -1,9 +1,15 @@
 name: Download count
 
-# Adds up the release downloads here and in the Xposed Modules Repo mirror (where most installs come
-# from) and keeps the total in downloads.json on the badges branch, which the Downloads badge in the
-# README reads through shields.io. Runs once a day and when a release is published; the branch holds a
-# single commit that is replaced each time, and only when the total changed.
+# Keeps a running total of the release downloads here and in the Xposed Modules Repo mirror (where
+# most installs come from), for the Downloads badge in the README (read through shields.io).
+#
+# GitHub drops an asset's download count when its release is deleted, so a plain sum falls every
+# time old releases are cleaned up. Instead, ledger.json on the badges branch keeps the highest
+# count ever seen for each asset, and the total is the sum of the ledger plus RETIRED_DOWNLOADS.
+# Deleted releases stay in the ledger, so the total never goes down.
+#
+# Runs once a day and when a release is published; the badges branch holds a single commit that is
+# replaced each time, and only when something changed.
 on:
   schedule:
     - cron: '17 3 * * *'   # daily, 03:17 UTC (06:17 Riyadh)
@@ -25,44 +31,83 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       MIRROR: Xposed-Modules-Repo/io.github.re_televip.televip
+      # Downloads of the releases deleted on 2026-12-17, before the ledger existed. Taken from the
+      # badge of 2026-12-14 (146.4k), so it is a floor: downloads in the three days after it are lost.
+      RETIRED_DOWNLOADS: '146400'
     steps:
       - name: Count the downloads
         run: |
-          total=0
+          set -euo pipefail
+          mkdir old badge
+
+          # Last published files; a missing file is fine (first run), any other error stops the run.
+          fetch() {
+            if ! gh api "repos/$GITHUB_REPOSITORY/contents/$1?ref=badges" --jq .content 2>err.txt \
+                | base64 -d > "old/$1"; then
+              grep -q 'HTTP 404' err.txt || { cat err.txt; exit 1; }
+              rm -f "old/$1"
+            fi
+          }
+          fetch ledger.json
+          fetch downloads.json
+
+          : > assets.tsv
           for repo in "$GITHUB_REPOSITORY" "$MIRROR"; do
-            n=$(gh api --paginate "repos/$repo/releases?per_page=100" \
-                --jq '[.[].assets[].download_count] | add // 0' | awk '{ s += $1 } END { print s + 0 }')
-            echo "$repo: $n" | tee -a "$GITHUB_STEP_SUMMARY"
-            total=$((total + n))
+            gh api --paginate "repos/$repo/releases?per_page=100" \
+                --jq '.[].assets[] | "\(.id)\t\(.download_count)"' \
+              | sed "s|^|$repo\t|" >> assets.tsv
           done
-          echo "Total: $total" | tee -a "$GITHUB_STEP_SUMMARY"
-          mkdir badge
-          TOTAL=$total python3 - <<'PY'
+
+          python3 - <<'PY'
           import json, os
-          n = int(os.environ["TOTAL"])
-          message = str(n)
+
+          try:
+              ledger = json.load(open("old/ledger.json"))
+          except FileNotFoundError:
+              ledger = {}
+          before = int(os.environ["RETIRED_DOWNLOADS"]) + sum(ledger.values())
+
+          live = {}
+          for line in open("assets.tsv"):
+              repo, asset, count = line.rstrip("\n").split("\t")
+              key = f"{repo}#{asset}"
+              live[repo] = live.get(repo, 0) + int(count)
+              ledger[key] = max(ledger.get(key, 0), int(count))
+          total = int(os.environ["RETIRED_DOWNLOADS"]) + sum(ledger.values())
+          assert total >= before, f"total fell from {before} to {total}"
+
+          summary = open(os.environ["GITHUB_STEP_SUMMARY"], "a")
+          for repo, count in live.items():
+              print(f"{repo}: {count} on live releases", file=summary)
+          print(f"Retired before the ledger: {os.environ['RETIRED_DOWNLOADS']}", file=summary)
+          print(f"Total: {total}", file=summary)
+          print(f"Total: {total}")
+
+          message = str(total)
           for size, suffix in ((1_000_000, "M"), (1_000, "k")):
-              if n >= size:
-                  message = f"{n / size:.1f}".removesuffix(".0") + suffix
+              if total >= size:
+                  message = f"{total / size:.1f}".removesuffix(".0") + suffix
                   break
           badge = {"schemaVersion": 1, "label": "downloads", "message": message,
                    "color": "2AABEE", "cacheSeconds": 3600}
-          open("badge/downloads.json", "w").write(json.dumps(badge, indent=2) + "\n")
+          json.dump(badge, open("badge/downloads.json", "w"), indent=2)
+          json.dump(dict(sorted(ledger.items())), open("badge/ledger.json", "w"), indent=2)
+          json.dump({"total": total}, open("badge/total.json", "w"))
+          for name in ("downloads.json", "ledger.json", "total.json"):
+              open(f"badge/{name}", "a").write("\n")
           PY
           cat badge/downloads.json
 
       - name: Publish to the badges branch
-        working-directory: badge
         run: |
-          current=$(gh api "repos/$GITHUB_REPOSITORY/contents/downloads.json?ref=badges" \
-              --jq .content 2>/dev/null | base64 -d 2>/dev/null || true)
-          if [ "$current" = "$(cat downloads.json)" ]; then
+          if cmp -s old/ledger.json badge/ledger.json && cmp -s old/downloads.json badge/downloads.json; then
             echo "Unchanged."
             exit 0
           fi
+          cd badge
           git init -q -b badges
           git config user.name "github-actions[bot]"
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add downloads.json
+          git add downloads.json ledger.json total.json
           git commit -qm "Update the download count"
           git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" HEAD:badges
