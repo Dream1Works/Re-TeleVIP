@@ -92,7 +92,8 @@ jobs:
                    "color": "2AABEE", "cacheSeconds": 3600}
           json.dump(badge, open("badge/downloads.json", "w"), indent=2)
           json.dump(dict(sorted(ledger.items())), open("badge/ledger.json", "w"), indent=2)
-          json.dump({"total": total}, open("badge/total.json", "w"))
+          covers = [os.environ["GITHUB_REPOSITORY"], os.environ["MIRROR"]]
+          json.dump({"total": total, "covers": covers}, open("badge/total.json", "w"))
           for name in ("downloads.json", "ledger.json", "total.json"):
               open(f"badge/{name}", "a").write("\n")
           PY
